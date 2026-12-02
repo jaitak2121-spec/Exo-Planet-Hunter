@@ -1,0 +1,9 @@
+# Literature verification
+
+Hippke, David, Mulders & Heller discuss constant, mirrored and truncated treatment of edges, gap segmentation, and performance of robust detrenders in Wōtan. Their experiments cover real and injected planetary signals. This directly establishes prior investigation of the underlying issue. Our narrower result is a paired per-star attenuation measurement for a specified filter window, gap definition and TESS cadence. [Wōtan, section II.11](https://arxiv.org/abs/1906.00966)
+
+Batalha et al. describe odd-even comparisons, secondary eclipses, centroid shifts and difference-image localization for Kepler vetting. The same observational ambiguities motivate our diagnostics. A centroid offset from aperture-integrated photometry is weaker evidence than a spatially localized eclipse. [Pre-spectroscopic false-positive elimination](https://doi.org/10.1088/2041-8205/713/2/L103)
+
+TIaRA measures TESS recoverability using real light curves with injected transits. Christiansen et al. measured end-to-end Kepler completeness using pixel-level injections. RAVEN additionally models false-positive scenarios for TESS vetting. Their work illustrates why PDCSAP injection recovery and a TOI-disposition match have narrower interpretations than survey completeness or independent validation. [TIaRA](https://doi.org/10.1093/mnras/stae474) · [Kepler DR25](https://doi.org/10.3847/1538-3881/abab0b) · [RAVEN](https://doi.org/10.1093/rasti/rzag080)
+
+The narrower open question is how often a method changes localized depth and candidate disposition across a much larger set of independent hosts, with variable transit duration, window size and correlated noise. The six-host experiment motivates that comparison. Priority or novelty remains unestablished. [Prior literature matrix](../../docs/LITERATURE_REVIEW.md)

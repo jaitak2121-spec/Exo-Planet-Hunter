@@ -27,3 +27,7 @@ See the [quickstart](QUICKSTART.md) for raw-only plotting, offline replay, and t
 
 ## Contributing
 Keep raw products immutable, record data sources, and include a synthetic regression test for changes to scientific assumptions. See [CONTRIBUTING.md](CONTRIBUTING.md). The [MIT license](LICENSE) covers ExoHunter's original code.
+
+## Phase 4 candidate vetting
+
+The [vetting report and 22 dossiers](reports/phase4/VETTING.md) apply photometric, centroid and catalogue checks to the frozen benchmark. The [six-star audit](reports/phase4/AUDIT.md) measures paired depth preservation and host sensitivity. See the [preliminary grant evidence](reports/phase4/EVIDENCE.md) for findings and limitations.
