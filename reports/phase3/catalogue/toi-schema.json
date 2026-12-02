@@ -1,0 +1,6 @@
+{
+  "query": "SELECT column_name,unit FROM TAP_SCHEMA.columns WHERE table_name='toi'",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+column_name%2Cunit+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27toi%27&format=csv",
+  "retrieved_at": "2026-12-02T18:08:52.017530+00:00",
+  "sha256": "b29ed992316d0954d69d014014d7f5bab53848eb425aeecf00e5163699fed6bb"
+}

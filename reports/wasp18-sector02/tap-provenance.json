@@ -1,0 +1,10 @@
+{
+  "retrieved_at_utc": "2026-12-02T17:35:58.124834+00:00",
+  "tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "SELECT pl_name,tic_id,default_flag,tran_flag,pl_orbper,pl_tranmid,pl_tsystemref,pl_trandur,pl_trandep,pl_refname FROM ps WHERE pl_name='WASP-18 b' AND default_flag=1 AND tran_flag=1",
+  "source_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Ctic_id%2Cdefault_flag%2Ctran_flag%2Cpl_orbper%2Cpl_tranmid%2Cpl_tsystemref%2Cpl_trandur%2Cpl_trandep%2Cpl_refname+FROM+ps+WHERE+pl_name%3D%27WASP-18+b%27+AND+default_flag%3D1+AND+tran_flag%3D1&format=csv",
+  "schema_query": "SELECT column_name,unit FROM TAP_SCHEMA.columns WHERE table_name='ps'",
+  "schema_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+column_name%2Cunit+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27ps%27&format=csv",
+  "schema_sha256": "980059cd62f5be143ecc865948526b360ab4be152c462efc9de798d4128004f6",
+  "snapshot_sha256": "997d30105f6706afc991361285ebd7486a7134109977f5aa3da890854282508a"
+}

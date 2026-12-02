@@ -1,0 +1,8 @@
+{
+  "query": "SELECT pl_name,tic_id,default_flag,tran_flag,pl_orbper,pl_tranmid,pl_tsystemref,pl_trandur,pl_trandep,pl_refname,sy_tmag,pl_pubdate,rowupdate FROM ps WHERE pl_name IN ('HD 15337 b','HD 21749 c','HD 219134 b','L 98-59 b','LHS 3844 b','LTT 1445 A b','TOI-178 b','TOI-270 b','TOI-700 d','WASP-121 b','WASP-19 b','WASP-4 b','WASP-43 b','WASP-62 b','WASP-96 b','pi Men c') AND tran_flag=1",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Ctic_id%2Cdefault_flag%2Ctran_flag%2Cpl_orbper%2Cpl_tranmid%2Cpl_tsystemref%2Cpl_trandur%2Cpl_trandep%2Cpl_refname%2Csy_tmag%2Cpl_pubdate%2Crowupdate+FROM+ps+WHERE+pl_name+IN+%28%27HD+15337+b%27%2C%27HD+21749+c%27%2C%27HD+219134+b%27%2C%27L+98-59+b%27%2C%27LHS+3844+b%27%2C%27LTT+1445+A+b%27%2C%27TOI-178+b%27%2C%27TOI-270+b%27%2C%27TOI-700+d%27%2C%27WASP-121+b%27%2C%27WASP-19+b%27%2C%27WASP-4+b%27%2C%27WASP-43+b%27%2C%27WASP-62+b%27%2C%27WASP-96+b%27%2C%27pi+Men+c%27%29+AND+tran_flag%3D1&format=csv",
+  "retrieved_at": "2026-12-02T18:10:33.676665+00:00",
+  "sha256": "d0b315adf396e94ce3e85ea7652f1cc88dd541c725a202d4bb9ff0d645b1ccd8",
+  "primary_snapshot_sha256": "2d3cdd965a277bdc86f3f9838587562d5e430ed299c0e016898475703b130893",
+  "protocol_sha256": "24d7cf9f5b8a78160a9dd21e4e708b0ef4819de0337e552fdfb4fd9d058799cf"
+}

@@ -1,0 +1,21 @@
+[observation]
+tic = 100100827
+sector = 2
+cadence_seconds = 120
+product = "tess2018234235059-s0002-0000000100100827-0121-s_lc.fits"
+
+[search]
+flux = "PDCSAP_FLUX"
+gap_factor = 5.0
+trend_window_days = 0.75
+period_min_days = 0.35
+period_max_days = 8.0
+frequency_factor = 3.0
+durations_hours = [0.75, 1.25, 1.75, 2.25, 2.75, 3.25]
+minimum_cadences_per_event = 5
+minimum_transits = 3
+
+[reference]
+planet = "WASP-18 b"
+period_relative_tolerance = 0.005
+epoch_tolerance_durations = 0.5

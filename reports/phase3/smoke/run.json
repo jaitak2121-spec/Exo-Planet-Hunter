@@ -1,0 +1,40 @@
+{
+  "stage": "smoke",
+  "started_at": "2026-12-02T18:08:43.298396+00:00",
+  "freeze": {
+    "frozen_at_utc": "2026-12-02T18:05:31.519200+00:00",
+    "sha256": {
+      "configs/phase3.toml": "43eac6bb8c646ff92b995fcfcbcb3fb08c0ca0d1532b5a32b22130514157f43e",
+      "experiments/phase3/targets.json": "b51ad3b1a67eb16981f7c6e03b537a0508a8d6a3529000dd1de1f3a1991ac970",
+      "experiments/phase3/PROTOCOL.md": "cd2abf1d43c975cd01f4d6d24c2a25c51f714b0c17a52d6c2e2fb55d0ad5b36b"
+    }
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.7",
+  "versions": {
+    "astropy": "7.2.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "science_code_sha256": {
+    "science/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/__main__.py": "439b16bf138c673ecc126085515374ce32ab6c1c767193a335aed0c0a64f245f",
+    "science/benchmark/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/benchmark/injections.py": "d699dafa1b9bf9e91acc625634bac967184f160f539798e5a3ddcdca48c500ee",
+    "science/benchmark/metrics.py": "4310e44d80e150c6c6cb147361ecfd6528da8e83230407269e9a7f180508ef29",
+    "science/benchmark/run.py": "5cd95bcaea5a59f2aea9bd9f221c23ad44dc88ad6f9b1dde6312dfbbd1aad403",
+    "science/catalogues/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/catalogues/nasa.py": "777a7f47a3c7546279145b3ae9f1be8f38f6eb4f2b85ff1c6d67759f2772b842",
+    "science/data_access/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/data_access/tess.py": "cbf0d4bb6ff897dc761ff8f120d8715a18de88e0e41cb4a980c180249bcca9f8",
+    "science/detection/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/detection/bls.py": "cc596b253043e1dbe129b0516c16ce53b0ca7b4e04d13c3e3a2af0a2cb015fea",
+    "science/preprocessing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/preprocessing/local_trends.py": "3ab8a9ebd260d9e7890fadf0de00ce80c0ba5ed5728a21bcf9a45d7e1b063afc",
+    "science/preprocessing/photometry.py": "2cbbd3d605cf812211009b85ef903c5251d3b73f6dc8925765d79519edde954c",
+    "science/reporting/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "science/reporting/plots.py": "27775cec60da0e0a52b7cb0008429f3482cbe3d06e3f7a6386eff27eea8575b1",
+    "science/storage.py": "38a848e082d8677aefb2bad0b4eee672c6c8bc64653a614ed44fde7f8c90c4db"
+  },
+  "workers": 3
+}

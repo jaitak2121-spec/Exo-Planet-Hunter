@@ -1,0 +1,6 @@
+{
+  "query": "SELECT toi,tid,tfopwg_disp,pl_orbper FROM toi WHERE toi IN (133.01,137.01,146.01,147.01,151.01,203.01)",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+toi%2Ctid%2Ctfopwg_disp%2Cpl_orbper+FROM+toi+WHERE+toi+IN+%28133.01%2C137.01%2C146.01%2C147.01%2C151.01%2C203.01%29&format=csv",
+  "retrieved_at": "2026-12-02T18:08:53.536120+00:00",
+  "sha256": "506b01056bc9c443cae752cd5a946ef8da1fd24a7243b9d6ca233735fabdec84"
+}

@@ -1,0 +1,6 @@
+{
+  "query": "SELECT column_name,unit FROM TAP_SCHEMA.columns WHERE table_name='ps'",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+column_name%2Cunit+FROM+TAP_SCHEMA.columns+WHERE+table_name%3D%27ps%27&format=csv",
+  "retrieved_at": "2026-12-02T18:08:48.301009+00:00",
+  "sha256": "980059cd62f5be143ecc865948526b360ab4be152c462efc9de798d4128004f6"
+}

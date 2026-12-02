@@ -1,0 +1,14 @@
+{
+  "started_at_utc": "2026-12-02T17:35:52.381010+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.7",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "astropy": "7.2.4",
+    "astroquery": "0.4.12",
+    "lightkurve": "2.6.0",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  }
+}

@@ -1,0 +1,23 @@
+[project]
+name = "exohunter"
+version = "0.1.0"
+description = "Reproducible archival transit searches"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "astropy>=7.1,<8",
+    "astroquery>=0.4.10,<0.5",
+    "lightkurve>=2.5,<3",
+    "matplotlib>=3.10,<4",
+    "numpy>=2,<3",
+    "requests>=2.32,<3",
+    "scipy>=1.15,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["network: requires public MAST and NASA endpoints"]
+addopts = "-m 'not network'"

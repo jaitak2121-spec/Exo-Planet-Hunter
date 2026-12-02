@@ -1,0 +1,14 @@
+{
+  "planet": "WASP-18 b",
+  "catalogue_period_days": 0.94145223,
+  "relative_period_error": 6.710875942927963e-05,
+  "period_match": true,
+  "catalogue_time_standard": "BJD-TDB",
+  "epoch_residual_minutes": 3.020459961044253,
+  "epoch_match": true,
+  "classification": "known confirmed planet match",
+  "catalogue_epoch_btjd": -259.1943999999203,
+  "catalogue_epoch_propagated_btjd": 1354.4547222200797,
+  "meets_smoke_test_recovery_criteria": true,
+  "elapsed_seconds_including_archive_and_plots": 1.6542303750029532
+}

@@ -1,0 +1,300 @@
+[
+  {
+    "tic": 120896927,
+    "sector": 3,
+    "product": "tess2018263035959-s0003-0000000120896927-0123-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "HD 15337 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 8.3157
+  },
+  {
+    "tic": 279741379,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000279741379-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "HD 21749 c",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 6.9934
+  },
+  {
+    "tic": 283722336,
+    "sector": 17,
+    "product": "tess2019279210107-s0017-0000000283722336-0161-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "HD 219134 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 4.6278
+  },
+  {
+    "tic": 307210830,
+    "sector": 2,
+    "product": "tess2018234235059-s0002-0000000307210830-0121-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "L 98-59 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 9.41242
+  },
+  {
+    "tic": 410153553,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000410153553-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "LHS 3844 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 11.9238
+  },
+  {
+    "tic": 98796344,
+    "sector": 4,
+    "product": "tess2018292075959-s0004-0000000098796344-0124-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "LTT 1445 A b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 8.84294
+  },
+  {
+    "tic": 251848941,
+    "sector": 2,
+    "product": "tess2018234235059-s0002-0000000251848941-0121-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "TOI-178 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 10.42
+  },
+  {
+    "tic": 259377017,
+    "sector": 3,
+    "product": "tess2018263035959-s0003-0000000259377017-0123-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "TOI-270 b",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 10.4981
+  },
+  {
+    "tic": 150428135,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000150428135-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "TOI-700 d",
+    "selection_reason": "Long-period single-sector coverage challenge",
+    "tmag": 10.9102
+  },
+  {
+    "tic": 22529346,
+    "sector": 7,
+    "product": "tess2019006130736-s0007-0000000022529346-0131-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-121 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 10.056
+  },
+  {
+    "tic": 35516889,
+    "sector": 9,
+    "product": "tess2019058134432-s0009-0000000035516889-0139-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-19 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 11.6044
+  },
+  {
+    "tic": 402026209,
+    "sector": 2,
+    "product": "tess2018234235059-s0002-0000000402026209-0121-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-4 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 11.8295
+  },
+  {
+    "tic": 36734222,
+    "sector": 9,
+    "product": "tess2019058134432-s0009-0000000036734222-0139-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-43 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 11.1184
+  },
+  {
+    "tic": 149603524,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000149603524-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-62 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 9.7109
+  },
+  {
+    "tic": 160148385,
+    "sector": 2,
+    "product": "tess2018234235059-s0002-0000000160148385-0121-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "WASP-96 b",
+    "selection_reason": "Strong giant-planet positive control",
+    "tmag": 11.9116
+  },
+  {
+    "tic": 261136679,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "confirmed",
+    "name": "pi Men c",
+    "selection_reason": "Small-planet challenge",
+    "tmag": 5.1054
+  },
+  {
+    "tic": 219338557,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000219338557-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 133.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "133.01",
+    "selection_disposition": "FP"
+  },
+  {
+    "tic": 176957796,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000176957796-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 137.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "137.01",
+    "selection_disposition": "FA"
+  },
+  {
+    "tic": 355636844,
+    "sector": 29,
+    "product": "tess2020238165205-s0029-0000000355636844-0193-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 146.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "146.01",
+    "selection_disposition": "FP"
+  },
+  {
+    "tic": 220435095,
+    "sector": 13,
+    "product": "tess2019169103026-s0013-0000000220435095-0146-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 147.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "147.01",
+    "selection_disposition": "FP"
+  },
+  {
+    "tic": 382302241,
+    "sector": 29,
+    "product": "tess2020238165205-s0029-0000000382302241-0193-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 151.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "151.01",
+    "selection_disposition": "FP"
+  },
+  {
+    "tic": 259962054,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000259962054-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "catalogue_control",
+    "name": "TOI 203.01",
+    "selection_reason": "First unique archived control in disposition stratum by TOI number",
+    "toi": "203.01",
+    "selection_disposition": "FA"
+  },
+  {
+    "tic": 55399276,
+    "sector": 1,
+    "product": "tess2018206045859-s0001-0000000055399276-0120-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "development",
+    "name": "TIC 55399276",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 254300544,
+    "sector": 2,
+    "product": "tess2018234235059-s0002-0000000254300544-0121-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "development",
+    "name": "TIC 254300544",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 266783926,
+    "sector": 3,
+    "product": "tess2018263035959-s0003-0000000266783926-0123-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 266783926",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 101101390,
+    "sector": 4,
+    "product": "tess2018292075959-s0004-0000000101101390-0124-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 101101390",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 300658296,
+    "sector": 7,
+    "product": "tess2019006130736-s0007-0000000300658296-0131-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 300658296",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 53933768,
+    "sector": 9,
+    "product": "tess2019058134432-s0009-0000000053933768-0139-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 53933768",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 441795983,
+    "sector": 17,
+    "product": "tess2019279210107-s0017-0000000441795983-0161-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 441795983",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  },
+  {
+    "tic": 197788558,
+    "sector": 29,
+    "product": "tess2020238165205-s0029-0000000197788558-0193-s_lc.fits",
+    "cadence_seconds": 120,
+    "role": "held_out",
+    "name": "TIC 197788558",
+    "selection_reason": "Seeded archive-product ordering; astrophysical status unverified"
+  }
+]

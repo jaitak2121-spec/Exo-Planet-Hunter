@@ -1,0 +1,2 @@
+pl_name,tic_id,default_flag,tran_flag,pl_orbper,pl_tranmid,pl_tsystemref,pl_trandur,pl_trandep,pl_refname
+"WASP-18 b","TIC 100100827",1,1,0.94145223000,2456740.80560000,"BJD-TDB",2.2100000,1.04100000,"<a refstr=CORT_EACUTE_S_ZULETA_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020A&A...636A..98C/abstract target=ref>Cort&eacute;s-Zuleta et al. 2020</a>"

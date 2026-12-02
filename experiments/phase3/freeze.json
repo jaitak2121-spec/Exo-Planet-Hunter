@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-12-02T18:05:31.519200+00:00",
+  "sha256": {
+    "configs/phase3.toml": "43eac6bb8c646ff92b995fcfcbcb3fb08c0ca0d1532b5a32b22130514157f43e",
+    "experiments/phase3/targets.json": "b51ad3b1a67eb16981f7c6e03b537a0508a8d6a3529000dd1de1f3a1991ac970",
+    "experiments/phase3/PROTOCOL.md": "cd2abf1d43c975cd01f4d6d24c2a25c51f714b0c17a52d6c2e2fb55d0ad5b36b"
+  }
+}

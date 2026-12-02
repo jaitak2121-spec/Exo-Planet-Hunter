@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite ExoHunter and acknowledge the original datasets and catalogue references described in docs/DATA_SOURCES.md."
+type: software
+title: ExoHunter
+version: 0.1.0
+authors:
+  - name: ExoHunter contributors
+license: MIT
