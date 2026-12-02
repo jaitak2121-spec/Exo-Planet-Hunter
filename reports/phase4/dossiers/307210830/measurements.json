@@ -1,0 +1,86 @@
+{
+  "target": "L 98-59 b",
+  "tic": 307210830,
+  "sector": 2,
+  "sha256": "516d3ee2210ba33214026ac1255d06e112723c6053f5a33872f457b0526ba8d4",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0003/0721/0830/tess2018234235059-s0002-0000000307210830-0121-s_lc.fits",
+  "period_days": 3.692059996275445,
+  "epoch_btjd": 1356.1995988410245,
+  "duration_hours": 1.2750000000000001,
+  "classification": "incorrect_period",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 2.2531154,
+  "reference_epoch_error_minutes": 1593.0947947314555,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.0015875178119307831
+    ],
+    [
+      1,
+      0.001488018365681576
+    ],
+    [
+      2,
+      0.0017613320250012832
+    ],
+    [
+      4,
+      0.001589586385863817
+    ],
+    [
+      5,
+      0.0016251231864867766
+    ],
+    [
+      6,
+      0.001634850851270686
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 4,
+  "secondary_z": -0.34335711839438215,
+  "secondary_events": 8,
+  "secondary_depth_fraction": -2.0839837842401288e-05,
+  "first_half_depth": 0.0015875178119307831,
+  "second_half_depth": 0.0016251231864867766,
+  "sap_depth": 0.0016518149120036685,
+  "pdcsap_depth": 0.0016073547861752968,
+  "paired_events": 6,
+  "wing_to_core_depth": 0.7659358723484619,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 2.8757974746440595e-05,
+    "MOM_CENTR2": 0.00034907700757003113
+  },
+  "crowdsap": 0.99693292,
+  "trend_p95_minus_p05": 0.000445568385011641,
+  "competing_peaks": [
+    {
+      "period": 3.692059996275445,
+      "relative_power": 1.0
+    },
+    {
+      "period": 7.384072098819418,
+      "relative_power": 0.6035512454882895
+    },
+    {
+      "period": 1.845117104872034,
+      "relative_power": 0.42099919335090735
+    },
+    {
+      "period": 1.2302835272250918,
+      "relative_power": 0.35014559282106134
+    },
+    {
+      "period": 0.9223304983682207,
+      "relative_power": 0.3158860044153458
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.42099919335090735,
+    "2": 0.6035512454882895
+  },
+  "flags": []
+}

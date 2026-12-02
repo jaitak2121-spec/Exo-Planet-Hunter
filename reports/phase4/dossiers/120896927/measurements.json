@@ -1,0 +1,78 @@
+{
+  "target": "HD 15337 b",
+  "tic": 120896927,
+  "sector": 3,
+  "sha256": "21dd5dec27fba1a5e3368bd74430d2451cc2783c5856b532a89fb716eaf3a2b1",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0001/2089/6927/tess2018263035959-s0003-0000000120896927-0123-s_lc.fits",
+  "period_days": 4.759804751823358,
+  "epoch_btjd": 1387.6729590211419,
+  "duration_hours": 2.475,
+  "classification": "recovered",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 4.75642,
+  "reference_epoch_error_minutes": -0.2757242715502173,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.0001453154323382
+    ],
+    [
+      1,
+      0.000352970188886359
+    ],
+    [
+      2,
+      0.00012283423674797067
+    ],
+    [
+      3,
+      0.0002699755430558559
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 2,
+  "secondary_z": -3.4244469457215088,
+  "secondary_events": 3,
+  "secondary_depth_fraction": -9.433540921954808e-05,
+  "first_half_depth": 0.0002491428106122795,
+  "second_half_depth": 0.0001964048899019133,
+  "sap_depth": 0.0002511426405708561,
+  "pdcsap_depth": 0.00020764548769702795,
+  "paired_events": 4,
+  "wing_to_core_depth": 0.9767421824783556,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": -0.0004448473214893056,
+    "MOM_CENTR2": 0.00044772664716674626
+  },
+  "crowdsap": 0.99945235,
+  "trend_p95_minus_p05": 0.0002673996994807526,
+  "competing_peaks": [
+    {
+      "period": 4.759804751823358,
+      "relative_power": 1.0
+    },
+    {
+      "period": 9.684195607038637,
+      "relative_power": 0.9981608672931137
+    },
+    {
+      "period": 9.557427562745199,
+      "relative_power": 0.7672302029420641
+    },
+    {
+      "period": 4.920183059380875,
+      "relative_power": 0.7584252536593519
+    },
+    {
+      "period": 8.167536742644954,
+      "relative_power": 0.7406558427462072
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.6381971125275578,
+    "2": 0.7672302029420641
+  },
+  "flags": []
+}

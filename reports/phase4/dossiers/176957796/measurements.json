@@ -1,0 +1,74 @@
+{
+  "target": "TOI 137.01",
+  "tic": 176957796,
+  "sector": 1,
+  "sha256": "e05374a9ce28459ed0ac44a22acbdaa117c2ec544f61ac273f9ef337343d1e30",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/7695/7796/tess2018206045859-s0001-0000000176957796-0120-s_lc.fits",
+  "period_days": 9.993867040520353,
+  "epoch_btjd": 1328.3486092928606,
+  "duration_hours": 6.0,
+  "classification": "inconclusive control peak",
+  "catalogue_disposition": "FA",
+  "reference_period_days": 4.8173797,
+  "reference_epoch_error_minutes": null,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      4.987268847989057e-05
+    ],
+    [
+      1,
+      0.002338077980677866
+    ],
+    [
+      2,
+      0.0008337010574852588
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 1,
+  "even_events": 2,
+  "secondary_z": null,
+  "secondary_events": 2,
+  "secondary_depth_fraction": 1.4954032981684406e-05,
+  "first_half_depth": 4.987268847989057e-05,
+  "second_half_depth": 0.0015858895190815625,
+  "sap_depth": -0.00027553361100363105,
+  "pdcsap_depth": 0.0008337010574852588,
+  "paired_events": 3,
+  "wing_to_core_depth": 2.174934501482046,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": -0.00015744259235361824,
+    "MOM_CENTR2": -5.758635552410851e-06
+  },
+  "crowdsap": 0.89855069,
+  "trend_p95_minus_p05": 0.004013634298993152,
+  "competing_peaks": [
+    {
+      "period": 9.490539690395858,
+      "relative_power": 0.8972462516323912
+    },
+    {
+      "period": 9.804778712040134,
+      "relative_power": 0.891223507230334
+    },
+    {
+      "period": 9.36194833544757,
+      "relative_power": 0.862482327743037
+    },
+    {
+      "period": 9.425805457104955,
+      "relative_power": 0.8572478833191873
+    },
+    {
+      "period": 9.645100389783417,
+      "relative_power": 0.8448166084088773
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.5055234072187277,
+    "2": null
+  },
+  "flags": []
+}

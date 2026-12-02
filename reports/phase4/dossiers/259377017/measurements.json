@@ -1,0 +1,70 @@
+{
+  "target": "TOI-270 b",
+  "tic": 259377017,
+  "sector": 3,
+  "sha256": "edaa0de029f6fde3d045352887ef1a2950bb9b38fc18075066c81d7638feb695",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0002/5937/7017/tess2018263035959-s0003-0000000259377017-0123-s_lc.fits",
+  "period_days": 5.656975056594021,
+  "epoch_btjd": 1389.5045148281822,
+  "duration_hours": 1.2750000000000001,
+  "classification": "incorrect_period",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 3.360156,
+  "reference_epoch_error_minutes": -2895.8084859362793,
+  "threshold_crossing": false,
+  "primary_events": [
+    [
+      0,
+      0.0034379279111054206
+    ],
+    [
+      2,
+      0.0037346158164964782
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 0,
+  "even_events": 2,
+  "secondary_z": 0.6372489372452519,
+  "secondary_events": 4,
+  "secondary_depth_fraction": 0.00011734668764085132,
+  "first_half_depth": 0.0034379279111054206,
+  "second_half_depth": 0.0037346158164964782,
+  "sap_depth": 0.0036279025733466086,
+  "pdcsap_depth": 0.0035862718638009494,
+  "paired_events": 2,
+  "wing_to_core_depth": 0.9355992416483682,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 0.0002644279391006421,
+    "MOM_CENTR2": -0.00022174574837663386
+  },
+  "crowdsap": 0.99203557,
+  "trend_p95_minus_p05": 0.00046484918964506683,
+  "competing_peaks": [
+    {
+      "period": 5.656975056594021,
+      "relative_power": 1.0
+    },
+    {
+      "period": 5.776321158974445,
+      "relative_power": 0.9650344057431401
+    },
+    {
+      "period": 5.686346836357693,
+      "relative_power": 0.8918993899038555
+    },
+    {
+      "period": 5.570652510647721,
+      "relative_power": 0.8836403648717889
+    },
+    {
+      "period": 3.8481677454043823,
+      "relative_power": 0.4013396181080146
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.36228157699376506,
+    "2": null
+  },
+  "flags": []
+}

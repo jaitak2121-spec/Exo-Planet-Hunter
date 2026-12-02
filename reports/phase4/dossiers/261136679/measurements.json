@@ -1,0 +1,82 @@
+{
+  "target": "pi Men c",
+  "tic": 261136679,
+  "sector": 1,
+  "sha256": "1eecffff3afa7e8c4ad763b6907e62447bacf339968292d86be45acd9bf1d609",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/6113/6679/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+  "period_days": 6.266254598556115,
+  "epoch_btjd": 1325.5078979950604,
+  "duration_hours": 2.475,
+  "classification": "recovered",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 6.2678293,
+  "reference_epoch_error_minutes": 1.1711404721818042,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.00031045177267496893
+    ],
+    [
+      1,
+      0.0002691977546169788
+    ],
+    [
+      2,
+      0.00028798347810821134
+    ],
+    [
+      3,
+      0.000309035938059643
+    ],
+    [
+      4,
+      0.0003185818680928598
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 3,
+  "secondary_z": -0.42080453561404474,
+  "secondary_events": 4,
+  "secondary_depth_fraction": -5.195339567221069e-06,
+  "first_half_depth": 0.00028982476364597387,
+  "second_half_depth": 0.000309035938059643,
+  "sap_depth": 0.0002870737933392542,
+  "pdcsap_depth": 0.000309035938059643,
+  "paired_events": 5,
+  "wing_to_core_depth": 1.0402028593237127,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 0.0001886259485672781,
+    "MOM_CENTR2": 0.0005266998521733512
+  },
+  "crowdsap": 0.99965841,
+  "trend_p95_minus_p05": 0.000112061141514741,
+  "competing_peaks": [
+    {
+      "period": 6.266254598556115,
+      "relative_power": 1.0
+    },
+    {
+      "period": 3.134490997806055,
+      "relative_power": 0.549461454519729
+    },
+    {
+      "period": 2.08996388521412,
+      "relative_power": 0.33139477572822945
+    },
+    {
+      "period": 1.566994114765207,
+      "relative_power": 0.3282822711060385
+    },
+    {
+      "period": 1.2537446329679733,
+      "relative_power": 0.2893997745247677
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.549461454519729,
+    "2": null
+  },
+  "flags": []
+}

@@ -1,0 +1,2692 @@
+[
+  {
+    "target": "HD 15337 b",
+    "tic": 120896927,
+    "sector": 3,
+    "sha256": "21dd5dec27fba1a5e3368bd74430d2451cc2783c5856b532a89fb716eaf3a2b1",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0001/2089/6927/tess2018263035959-s0003-0000000120896927-0123-s_lc.fits",
+    "period_days": 4.759804751823358,
+    "epoch_btjd": 1387.6729590211419,
+    "duration_hours": 2.475,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 4.75642,
+    "reference_epoch_error_minutes": -0.2757242715502173,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0001453154323382
+      ],
+      [
+        1,
+        0.000352970188886359
+      ],
+      [
+        2,
+        0.00012283423674797067
+      ],
+      [
+        3,
+        0.0002699755430558559
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 2,
+    "secondary_z": -3.4244469457215088,
+    "secondary_events": 3,
+    "secondary_depth_fraction": -9.433540921954808e-05,
+    "first_half_depth": 0.0002491428106122795,
+    "second_half_depth": 0.0001964048899019133,
+    "sap_depth": 0.0002511426405708561,
+    "pdcsap_depth": 0.00020764548769702795,
+    "paired_events": 4,
+    "wing_to_core_depth": 0.9767421824783556,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -0.0004448473214893056,
+      "MOM_CENTR2": 0.00044772664716674626
+    },
+    "crowdsap": 0.99945235,
+    "trend_p95_minus_p05": 0.0002673996994807526,
+    "competing_peaks": [
+      {
+        "period": 4.759804751823358,
+        "relative_power": 1.0
+      },
+      {
+        "period": 9.684195607038637,
+        "relative_power": 0.9981608672931137
+      },
+      {
+        "period": 9.557427562745199,
+        "relative_power": 0.7672302029420641
+      },
+      {
+        "period": 4.920183059380875,
+        "relative_power": 0.7584252536593519
+      },
+      {
+        "period": 8.167536742644954,
+        "relative_power": 0.7406558427462072
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.6381971125275578,
+      "2": 0.7672302029420641
+    },
+    "flags": []
+  },
+  {
+    "target": "HD 21749 c",
+    "tic": 279741379,
+    "sector": 1,
+    "sha256": "5ee950aa2c6babcd4cc617ce488b9789f12d6c69d8427121e68795c4deeb8454",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/7974/1379/tess2018206045859-s0001-0000000279741379-0120-s_lc.fits",
+    "period_days": 7.891931652388169,
+    "epoch_btjd": 1326.632700962542,
+    "duration_hours": 3.5250000000000004,
+    "classification": "incorrect_period",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 7.789787,
+    "reference_epoch_error_minutes": 3379.841664893293,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0004718139960736556
+      ],
+      [
+        1,
+        4.045048154210917e-06
+      ],
+      [
+        2,
+        0.00012669315781999035
+      ],
+      [
+        3,
+        0.0013344864248814314
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 2,
+    "secondary_z": null,
+    "secondary_events": 2,
+    "secondary_depth_fraction": 1.815001588917342e-05,
+    "first_half_depth": 0.00023792952211393326,
+    "second_half_depth": 0.0007305897913507109,
+    "sap_depth": 8.604272737039453e-05,
+    "pdcsap_depth": 0.000299253576946823,
+    "paired_events": 4,
+    "wing_to_core_depth": 0.7162492355640973,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -8.737136795389233e-06,
+      "MOM_CENTR2": 0.00023137918327620355
+    },
+    "crowdsap": 0.89698178,
+    "trend_p95_minus_p05": 0.0010892795803018052,
+    "competing_peaks": [
+      {
+        "period": 7.891931652388169,
+        "relative_power": 1.0
+      },
+      {
+        "period": 8.577718584905224,
+        "relative_power": 0.9019895018350177
+      },
+      {
+        "period": 9.545435735031932,
+        "relative_power": 0.8538526910186751
+      },
+      {
+        "period": 8.631292537698389,
+        "relative_power": 0.8139539350956623
+      },
+      {
+        "period": 8.667381846784751,
+        "relative_power": 0.8003050893077364
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.4894055298874125,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "HD 219134 b",
+    "tic": 283722336,
+    "sector": 17,
+    "sha256": "c6afe0f3937fd5d220bbb1cf22f6a28b71c9b97fde187956007d383cdca1805a",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0017/0000/0002/8372/2336/tess2019279210107-s0017-0000000283722336-0161-s_lc.fits",
+    "period_days": 3.0939280595465477,
+    "epoch_btjd": 1765.9533598346568,
+    "duration_hours": 0.75,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 3.0929338,
+    "reference_epoch_error_minutes": 4.621640987302733,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.00028949877293649173
+      ],
+      [
+        1,
+        0.00022455233932416885
+      ],
+      [
+        2,
+        0.0002355378054994528
+      ],
+      [
+        3,
+        0.0002332355236184247
+      ],
+      [
+        4,
+        0.00026649869540107396
+      ],
+      [
+        5,
+        0.00023729542537298531
+      ],
+      [
+        6,
+        0.0002494361793440314
+      ],
+      [
+        7,
+        0.0002153007209472202
+      ]
+    ],
+    "odd_even_z": -1.8394508107429235,
+    "odd_events": 4,
+    "even_events": 4,
+    "secondary_z": -0.6888997596636647,
+    "secondary_events": 6,
+    "secondary_depth_fraction": -1.3696839314625286e-05,
+    "first_half_depth": 0.00023438666455893875,
+    "second_half_depth": 0.00024336580235850835,
+    "sap_depth": 0.00021817792288891802,
+    "pdcsap_depth": 0.00023641661543621906,
+    "paired_events": 8,
+    "wing_to_core_depth": 0.9759546716366052,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00013709760673918936,
+      "MOM_CENTR2": 4.282832605184694e-05
+    },
+    "crowdsap": 0.99753571,
+    "trend_p95_minus_p05": 0.00034491978755835095,
+    "competing_peaks": [
+      {
+        "period": 3.0939280595465477,
+        "relative_power": 1.0
+      },
+      {
+        "period": 6.77058716731403,
+        "relative_power": 0.7131345021921255
+      },
+      {
+        "period": 1.5469229642450193,
+        "relative_power": 0.5917414886865237
+      },
+      {
+        "period": 3.3812630784446887,
+        "relative_power": 0.5336313164164443
+      },
+      {
+        "period": 1.0312728508133968,
+        "relative_power": 0.49100043921119557
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.5917414886865237,
+      "2": 0.47361542084584346
+    },
+    "flags": []
+  },
+  {
+    "target": "L 98-59 b",
+    "tic": 307210830,
+    "sector": 2,
+    "sha256": "516d3ee2210ba33214026ac1255d06e112723c6053f5a33872f457b0526ba8d4",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0003/0721/0830/tess2018234235059-s0002-0000000307210830-0121-s_lc.fits",
+    "period_days": 3.692059996275445,
+    "epoch_btjd": 1356.1995988410245,
+    "duration_hours": 1.2750000000000001,
+    "classification": "incorrect_period",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 2.2531154,
+    "reference_epoch_error_minutes": 1593.0947947314555,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0015875178119307831
+      ],
+      [
+        1,
+        0.001488018365681576
+      ],
+      [
+        2,
+        0.0017613320250012832
+      ],
+      [
+        4,
+        0.001589586385863817
+      ],
+      [
+        5,
+        0.0016251231864867766
+      ],
+      [
+        6,
+        0.001634850851270686
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 4,
+    "secondary_z": -0.34335711839438215,
+    "secondary_events": 8,
+    "secondary_depth_fraction": -2.0839837842401288e-05,
+    "first_half_depth": 0.0015875178119307831,
+    "second_half_depth": 0.0016251231864867766,
+    "sap_depth": 0.0016518149120036685,
+    "pdcsap_depth": 0.0016073547861752968,
+    "paired_events": 6,
+    "wing_to_core_depth": 0.7659358723484619,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 2.8757974746440595e-05,
+      "MOM_CENTR2": 0.00034907700757003113
+    },
+    "crowdsap": 0.99693292,
+    "trend_p95_minus_p05": 0.000445568385011641,
+    "competing_peaks": [
+      {
+        "period": 3.692059996275445,
+        "relative_power": 1.0
+      },
+      {
+        "period": 7.384072098819418,
+        "relative_power": 0.6035512454882895
+      },
+      {
+        "period": 1.845117104872034,
+        "relative_power": 0.42099919335090735
+      },
+      {
+        "period": 1.2302835272250918,
+        "relative_power": 0.35014559282106134
+      },
+      {
+        "period": 0.9223304983682207,
+        "relative_power": 0.3158860044153458
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.42099919335090735,
+      "2": 0.6035512454882895
+    },
+    "flags": []
+  },
+  {
+    "target": "LHS 3844 b",
+    "tic": 410153553,
+    "sector": 1,
+    "sha256": "8484c32c7ed43da7f8f190685b89f49b81369f56a42944b27371aa6936c11bdb",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0004/1015/3553/tess2018206045859-s0001-0000000410153553-0120-s_lc.fits",
+    "period_days": 0.4629059937990577,
+    "epoch_btjd": 1325.721013379482,
+    "duration_hours": 0.75,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 0.46292964,
+    "reference_epoch_error_minutes": -7.885998913866201,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0033786774309646495
+      ],
+      [
+        1,
+        0.0022368633215748
+      ],
+      [
+        2,
+        0.0031680839855282583
+      ],
+      [
+        3,
+        0.003599297889101294
+      ],
+      [
+        4,
+        0.003373816776244931
+      ],
+      [
+        5,
+        0.0029189207180281285
+      ],
+      [
+        6,
+        0.004305222890199412
+      ],
+      [
+        7,
+        0.002720492086190407
+      ],
+      [
+        8,
+        0.003976238449461489
+      ],
+      [
+        9,
+        0.0027834101055539406
+      ],
+      [
+        10,
+        0.0017132858921469207
+      ],
+      [
+        11,
+        0.0032456207441884377
+      ],
+      [
+        12,
+        0.002098896875347811
+      ],
+      [
+        13,
+        0.001983818553271899
+      ],
+      [
+        14,
+        0.0035471915533537013
+      ],
+      [
+        15,
+        0.0020273813779397853
+      ],
+      [
+        16,
+        0.0034934088907969674
+      ],
+      [
+        17,
+        0.0036284892148668035
+      ],
+      [
+        18,
+        0.002224206916760063
+      ],
+      [
+        19,
+        0.0021373262830364226
+      ],
+      [
+        20,
+        0.002796562280056203
+      ],
+      [
+        21,
+        0.002818688349462195
+      ],
+      [
+        22,
+        0.0022127094003324688
+      ],
+      [
+        23,
+        0.003154198218219939
+      ],
+      [
+        24,
+        0.0013552866948465248
+      ],
+      [
+        25,
+        0.003928179948806898
+      ],
+      [
+        26,
+        0.0032842875598337873
+      ],
+      [
+        27,
+        0.0036978290147304804
+      ],
+      [
+        31,
+        0.0022127001094921495
+      ],
+      [
+        32,
+        0.0021599978088596705
+      ],
+      [
+        33,
+        0.0029994348598580967
+      ],
+      [
+        34,
+        0.0038722393937720145
+      ],
+      [
+        35,
+        0.0026779849582602155
+      ],
+      [
+        36,
+        0.001882605617732569
+      ],
+      [
+        37,
+        0.0021506740308649963
+      ],
+      [
+        38,
+        0.001592924119589778
+      ],
+      [
+        39,
+        0.0025801683202433257
+      ],
+      [
+        40,
+        0.0025330937502772155
+      ],
+      [
+        41,
+        0.002002082689318896
+      ],
+      [
+        42,
+        0.003454641606593367
+      ],
+      [
+        43,
+        0.0028748261257218743
+      ],
+      [
+        44,
+        0.003539770631661998
+      ],
+      [
+        45,
+        0.0016007973430548494
+      ],
+      [
+        46,
+        0.0029289721535690205
+      ],
+      [
+        47,
+        0.005713620411004983
+      ],
+      [
+        48,
+        0.0028778567222498275
+      ],
+      [
+        49,
+        0.0005792755313974718
+      ],
+      [
+        50,
+        0.003215983149517987
+      ],
+      [
+        52,
+        0.003778930563831717
+      ],
+      [
+        53,
+        0.00304624642806528
+      ],
+      [
+        54,
+        0.005746131995215231
+      ],
+      [
+        55,
+        0.0037084844090535807
+      ],
+      [
+        56,
+        0.0035684191833499357
+      ],
+      [
+        57,
+        0.002500633051763179
+      ],
+      [
+        58,
+        0.0022413412124335785
+      ],
+      [
+        59,
+        0.0044839523900970235
+      ]
+    ],
+    "odd_even_z": -1.2081608471014815,
+    "odd_events": 28,
+    "even_events": 28,
+    "secondary_z": 0.02630461021721147,
+    "secondary_events": 56,
+    "secondary_depth_fraction": 4.470406061218846e-06,
+    "first_half_depth": 0.0030365594681240338,
+    "second_half_depth": 0.002876341423985851,
+    "sap_depth": 0.0028840672616485263,
+    "pdcsap_depth": 0.002898388720138978,
+    "paired_events": 56,
+    "wing_to_core_depth": 0.5536966129260213,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -5.4557600265070505e-05,
+      "MOM_CENTR2": 0.00033331517489187945
+    },
+    "crowdsap": 0.97791952,
+    "trend_p95_minus_p05": 0.0007436519684661524,
+    "competing_peaks": [
+      {
+        "period": 0.4629059937990577,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.9258450241588608,
+        "relative_power": 0.4877190321422994
+      },
+      {
+        "period": 0.4618745266094753,
+        "relative_power": 0.45150151931932087
+      },
+      {
+        "period": 1.3889721996738482,
+        "relative_power": 0.3220599043845342
+      },
+      {
+        "period": 1.850995384408929,
+        "relative_power": 0.27180345649092136
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": null,
+      "2": 0.4877190321422994
+    },
+    "flags": []
+  },
+  {
+    "target": "LTT 1445 A b",
+    "tic": 98796344,
+    "sector": 4,
+    "sha256": "8a43412e9f76e4964f7f0ad1be38d319eb91292a0a85eb7d694c89cf28732925",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0004/0000/0000/9879/6344/tess2018292075959-s0004-0000000098796344-0124-s_lc.fits",
+    "period_days": 1.3919409884405747,
+    "epoch_btjd": 1411.5074322514597,
+    "duration_hours": 6.0,
+    "classification": "incorrect_period",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 5.3587635,
+    "reference_epoch_error_minutes": -827.5195977810266,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.000958798484173462
+      ],
+      [
+        1,
+        0.0007220582116329588
+      ],
+      [
+        2,
+        0.001120481496454384
+      ],
+      [
+        3,
+        0.0011490690456612551
+      ],
+      [
+        4,
+        0.002994623392642448
+      ],
+      [
+        10,
+        0.0010027946642512386
+      ],
+      [
+        11,
+        0.0008735891746967095
+      ],
+      [
+        12,
+        0.0010166483140480187
+      ],
+      [
+        13,
+        0.00041847656761828667
+      ],
+      [
+        14,
+        0.0015346706333363436
+      ],
+      [
+        15,
+        0.0010313834098955033
+      ],
+      [
+        16,
+        0.00047850673431737434
+      ],
+      [
+        17,
+        0.0008900270230152163
+      ]
+    ],
+    "odd_even_z": -0.33328154256403936,
+    "odd_events": 6,
+    "even_events": 7,
+    "secondary_z": -8.295659031261692,
+    "secondary_events": 15,
+    "secondary_depth_fraction": -0.0007733108016032553,
+    "first_half_depth": 0.0010616380803528114,
+    "second_half_depth": 0.0008900270230152163,
+    "sap_depth": 0.0003916636667763429,
+    "pdcsap_depth": 0.0010027946642512386,
+    "paired_events": 13,
+    "wing_to_core_depth": 0.947434662507245,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 4.8605578399474325e-05,
+      "MOM_CENTR2": 0.00014075050393103083
+    },
+    "crowdsap": 0.41978914,
+    "trend_p95_minus_p05": 0.005244362206068276,
+    "competing_peaks": [
+      {
+        "period": 1.3919409884405747,
+        "relative_power": 1.0
+      },
+      {
+        "period": 1.4081918067529555,
+        "relative_power": 0.7590249716615453
+      },
+      {
+        "period": 1.4167472011633289,
+        "relative_power": 0.6562643650787419
+      },
+      {
+        "period": 1.4150278159192478,
+        "relative_power": 0.6539142964205612
+      },
+      {
+        "period": 2.7828252854659166,
+        "relative_power": 0.6068918805802233
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.18774524613756371,
+      "2": 0.6068918805802233
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI-178 b",
+    "tic": 251848941,
+    "sector": 2,
+    "sha256": "49647ea17936186db1ebac8b6db7a1332729f855dce4f8d1e49b00b5ef7dd5d1",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0002/5184/8941/tess2018234235059-s0002-0000000251848941-0121-s_lc.fits",
+    "period_days": 6.555248255590365,
+    "epoch_btjd": 1360.248785580591,
+    "duration_hours": 1.725,
+    "classification": "incorrect_period",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 1.914558,
+    "reference_epoch_error_minutes": 606.0986440691007,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0010512591108321478
+      ],
+      [
+        1,
+        0.0016991840154763072
+      ],
+      [
+        2,
+        0.001406477408777862
+      ],
+      [
+        3,
+        0.0013323403496552366
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 2,
+    "secondary_z": -5.226009885827932,
+    "secondary_events": 4,
+    "secondary_depth_fraction": -0.0002504743488128125,
+    "first_half_depth": 0.0013752215631542275,
+    "second_half_depth": 0.0013694088792165493,
+    "sap_depth": 0.001232042104205966,
+    "pdcsap_depth": 0.0013694088792165493,
+    "paired_events": 4,
+    "wing_to_core_depth": 1.2079203150077058,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00013540788302179863,
+      "MOM_CENTR2": 0.0005530493233010247
+    },
+    "crowdsap": 0.96905285,
+    "trend_p95_minus_p05": 0.00039139237001706295,
+    "competing_peaks": [
+      {
+        "period": 6.555248255590365,
+        "relative_power": 1.0
+      },
+      {
+        "period": 7.514409814331168,
+        "relative_power": 0.5618771270012255
+      },
+      {
+        "period": 6.124298080439257,
+        "relative_power": 0.5372429827731744
+      },
+      {
+        "period": 2.184080802066867,
+        "relative_power": 0.4510006961137268
+      },
+      {
+        "period": 2.1864650662893914,
+        "relative_power": 0.44505021424375474
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.41910686921083634,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI-270 b",
+    "tic": 259377017,
+    "sector": 3,
+    "sha256": "edaa0de029f6fde3d045352887ef1a2950bb9b38fc18075066c81d7638feb695",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0002/5937/7017/tess2018263035959-s0003-0000000259377017-0123-s_lc.fits",
+    "period_days": 5.656975056594021,
+    "epoch_btjd": 1389.5045148281822,
+    "duration_hours": 1.2750000000000001,
+    "classification": "incorrect_period",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 3.360156,
+    "reference_epoch_error_minutes": -2895.8084859362793,
+    "threshold_crossing": false,
+    "primary_events": [
+      [
+        0,
+        0.0034379279111054206
+      ],
+      [
+        2,
+        0.0037346158164964782
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 0,
+    "even_events": 2,
+    "secondary_z": 0.6372489372452519,
+    "secondary_events": 4,
+    "secondary_depth_fraction": 0.00011734668764085132,
+    "first_half_depth": 0.0034379279111054206,
+    "second_half_depth": 0.0037346158164964782,
+    "sap_depth": 0.0036279025733466086,
+    "pdcsap_depth": 0.0035862718638009494,
+    "paired_events": 2,
+    "wing_to_core_depth": 0.9355992416483682,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.0002644279391006421,
+      "MOM_CENTR2": -0.00022174574837663386
+    },
+    "crowdsap": 0.99203557,
+    "trend_p95_minus_p05": 0.00046484918964506683,
+    "competing_peaks": [
+      {
+        "period": 5.656975056594021,
+        "relative_power": 1.0
+      },
+      {
+        "period": 5.776321158974445,
+        "relative_power": 0.9650344057431401
+      },
+      {
+        "period": 5.686346836357693,
+        "relative_power": 0.8918993899038555
+      },
+      {
+        "period": 5.570652510647721,
+        "relative_power": 0.8836403648717889
+      },
+      {
+        "period": 3.8481677454043823,
+        "relative_power": 0.4013396181080146
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.36228157699376506,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI-700 d",
+    "tic": 150428135,
+    "sector": 1,
+    "sha256": "4b2aa5d5584b4cc3f4e56eb6d39476ceb3d9176921d5074915f6dd70e189487e",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/5042/8135/tess2018206045859-s0001-0000000150428135-0120-s_lc.fits",
+    "period_days": 8.71142972722145,
+    "epoch_btjd": 1331.3720575150028,
+    "duration_hours": 1.2750000000000001,
+    "classification": "outside_grid",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 37.42396,
+    "reference_epoch_error_minutes": 1279.2060219324776,
+    "threshold_crossing": false,
+    "primary_events": [
+      [
+        0,
+        0.0007646604685316305
+      ],
+      [
+        1,
+        0.0021068344044526954
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 1,
+    "even_events": 1,
+    "secondary_z": 0.7312543937682167,
+    "secondary_events": 3,
+    "secondary_depth_fraction": 5.6909515967484836e-05,
+    "first_half_depth": 0.0007646604685316305,
+    "second_half_depth": 0.0021068344044526954,
+    "sap_depth": 0.001439438236209123,
+    "pdcsap_depth": 0.001435747436492163,
+    "paired_events": 2,
+    "wing_to_core_depth": 1.1409404647249484,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.0004313504913397992,
+      "MOM_CENTR2": -0.0004178517742730037
+    },
+    "crowdsap": 0.99761242,
+    "trend_p95_minus_p05": 0.00038639365378334567,
+    "competing_peaks": [
+      {
+        "period": 8.71142972722145,
+        "relative_power": 1.0
+      },
+      {
+        "period": 7.65041982519706,
+        "relative_power": 0.9801248703312815
+      },
+      {
+        "period": 8.067260586933807,
+        "relative_power": 0.9325374394123608
+      },
+      {
+        "period": 7.721666915391418,
+        "relative_power": 0.8930772062001232
+      },
+      {
+        "period": 8.227359113661768,
+        "relative_power": 0.8896151959134351
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.4355697062094611,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "WASP-121 b",
+    "tic": 22529346,
+    "sector": 7,
+    "sha256": "86407888e3eab94b7a6afec7a70592d0490445e0dbf19fe9425103d60c21a6e1",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0007/0000/0000/2252/9346/tess2019006130736-s0007-0000000022529346-0131-s_lc.fits",
+    "period_days": 1.2749993975481104,
+    "epoch_btjd": 1491.9985637649636,
+    "duration_hours": 2.475,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 1.274924762,
+    "reference_epoch_error_minutes": 0.641996169312602,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.015539629080530415
+      ],
+      [
+        1,
+        0.015585331901283639
+      ],
+      [
+        2,
+        0.016168249918598998
+      ],
+      [
+        3,
+        0.015428964113266108
+      ],
+      [
+        4,
+        0.015840903790915406
+      ],
+      [
+        5,
+        0.0160685734557513
+      ],
+      [
+        6,
+        0.015687910789692783
+      ],
+      [
+        7,
+        0.015289966310134129
+      ],
+      [
+        8,
+        0.015014896847474368
+      ],
+      [
+        11,
+        0.015485970026616114
+      ],
+      [
+        12,
+        0.015176476896515023
+      ],
+      [
+        13,
+        0.015485943714849126
+      ],
+      [
+        14,
+        0.015619481869717178
+      ],
+      [
+        15,
+        0.015606837335176427
+      ],
+      [
+        16,
+        0.01589051408527431
+      ],
+      [
+        17,
+        0.015837392202578515
+      ],
+      [
+        18,
+        0.01608231475375521
+      ]
+    ],
+    "odd_even_z": -0.7818511415687713,
+    "odd_events": 8,
+    "even_events": 9,
+    "secondary_z": 4.219763520394174,
+    "secondary_events": 18,
+    "secondary_depth_fraction": 0.000503574081803515,
+    "first_half_depth": 0.01563662134548821,
+    "second_half_depth": 0.015606837335176427,
+    "sap_depth": 0.014356192430903136,
+    "pdcsap_depth": 0.015606837335176427,
+    "paired_events": 17,
+    "wing_to_core_depth": 0.8769188979116798,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00026433666155867286,
+      "MOM_CENTR2": -0.0001930173009441205
+    },
+    "crowdsap": 0.91131175,
+    "trend_p95_minus_p05": 0.0013567154782487822,
+    "competing_peaks": [
+      {
+        "period": 1.2749993975481104,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.637431035140782,
+        "relative_power": 0.53488352487331
+      },
+      {
+        "period": 2.5505482817142435,
+        "relative_power": 0.4890659619774593
+      },
+      {
+        "period": 0.4249953918543853,
+        "relative_power": 0.3340955701471625
+      },
+      {
+        "period": 3.826647007793414,
+        "relative_power": 0.3045305688914701
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.53488352487331,
+      "2": 0.4890659619774593
+    },
+    "flags": [
+      "phase-half dimming"
+    ]
+  },
+  {
+    "target": "WASP-19 b",
+    "tic": 35516889,
+    "sector": 9,
+    "sha256": "70a40881930e7b374632a7afabb34ba2b18ff81841f6a622f03cf1d0268a06c0",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0009/0000/0000/3551/6889/tess2019058134432-s0009-0000000035516889-0139-s_lc.fits",
+    "period_days": 0.7888758726257812,
+    "epoch_btjd": 1544.410593560177,
+    "duration_hours": 1.2750000000000001,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 0.78883852,
+    "reference_epoch_error_minutes": 2.4979637882100114,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.020908725003109696
+      ],
+      [
+        1,
+        0.0211639855706498
+      ],
+      [
+        2,
+        0.02021943306539964
+      ],
+      [
+        3,
+        0.021556875812574816
+      ],
+      [
+        4,
+        0.02129425854052036
+      ],
+      [
+        5,
+        0.01976495260256872
+      ],
+      [
+        6,
+        0.020491643787000635
+      ],
+      [
+        7,
+        0.021027696461400458
+      ],
+      [
+        8,
+        0.021247831649775173
+      ],
+      [
+        9,
+        0.020788621343669433
+      ],
+      [
+        10,
+        0.021687632479675978
+      ],
+      [
+        11,
+        0.02040332819000057
+      ],
+      [
+        12,
+        0.02037460013199599
+      ],
+      [
+        13,
+        0.019956742378785863
+      ],
+      [
+        14,
+        0.01984995959127489
+      ],
+      [
+        17,
+        0.020765087002219573
+      ],
+      [
+        18,
+        0.02053233345295391
+      ],
+      [
+        19,
+        0.021576736336523572
+      ],
+      [
+        20,
+        0.020859166022711206
+      ],
+      [
+        21,
+        0.020344099155750084
+      ],
+      [
+        22,
+        0.020490797208593592
+      ],
+      [
+        23,
+        0.02084389931958419
+      ],
+      [
+        24,
+        0.019470076904825828
+      ],
+      [
+        25,
+        0.020690108943236418
+      ],
+      [
+        26,
+        0.01968903985396242
+      ],
+      [
+        27,
+        0.021557919380857493
+      ],
+      [
+        28,
+        0.02057833652997465
+      ],
+      [
+        29,
+        0.021484899794343537
+      ],
+      [
+        30,
+        0.020417848267160754
+      ]
+    ],
+    "odd_even_z": 1.1668324807533497,
+    "odd_events": 14,
+    "even_events": 15,
+    "secondary_z": 3.8690325442302713,
+    "secondary_events": 27,
+    "secondary_depth_fraction": 0.0005194155351238017,
+    "first_half_depth": 0.020848673173389565,
+    "second_half_depth": 0.02057833652997465,
+    "sap_depth": 0.01834614365026166,
+    "pdcsap_depth": 0.020690108943236418,
+    "paired_events": 29,
+    "wing_to_core_depth": 0.7823871897132604,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00038114204505745874,
+      "MOM_CENTR2": 2.8725060317924545e-05
+    },
+    "crowdsap": 0.89860946,
+    "trend_p95_minus_p05": 0.006334096320631977,
+    "competing_peaks": [
+      {
+        "period": 0.7888758726257812,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.39443871382474954,
+        "relative_power": 0.535644919841909
+      },
+      {
+        "period": 1.5777455251934729,
+        "relative_power": 0.47449923097262303
+      },
+      {
+        "period": 2.366008150217627,
+        "relative_power": 0.3052054367324779
+      },
+      {
+        "period": 3.1570695324334386,
+        "relative_power": 0.23607573063443252
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.535644919841909,
+      "2": 0.47449923097262303
+    },
+    "flags": [
+      "phase-half dimming"
+    ]
+  },
+  {
+    "target": "WASP-4 b",
+    "tic": 402026209,
+    "sector": 2,
+    "sha256": "5fa487ee43dba32c196901277234570f781e3d6ff82b8b1cab777617e3f6a783",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0004/0202/6209/tess2018234235059-s0002-0000000402026209-0121-s_lc.fits",
+    "period_days": 1.3380942216103247,
+    "epoch_btjd": 1355.1863832447116,
+    "duration_hours": 1.725,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 1.338231395,
+    "reference_epoch_error_minutes": 0.597325495711658,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.02509061452544814
+      ],
+      [
+        1,
+        0.024068990931705447
+      ],
+      [
+        2,
+        0.026031529682918997
+      ],
+      [
+        3,
+        0.024076488258136464
+      ],
+      [
+        4,
+        0.025071523553125585
+      ],
+      [
+        5,
+        0.025713622997841745
+      ],
+      [
+        6,
+        0.024359830352816414
+      ],
+      [
+        7,
+        0.02574945940076101
+      ],
+      [
+        8,
+        0.02604557975657218
+      ],
+      [
+        11,
+        0.025434955797992043
+      ],
+      [
+        12,
+        0.025315597832524128
+      ],
+      [
+        13,
+        0.02444334392131664
+      ],
+      [
+        14,
+        0.024842897904300387
+      ],
+      [
+        15,
+        0.027252682368673842
+      ],
+      [
+        16,
+        0.025176606811437185
+      ],
+      [
+        17,
+        0.024734011503594777
+      ],
+      [
+        18,
+        0.024904957867646238
+      ],
+      [
+        19,
+        0.025395871026529626
+      ]
+    ],
+    "odd_even_z": 0.6356049109818861,
+    "odd_events": 9,
+    "even_events": 9,
+    "secondary_z": 0.8271113921416323,
+    "secondary_events": 20,
+    "secondary_depth_fraction": 0.0001169072748641864,
+    "first_half_depth": 0.02509061452544814,
+    "second_half_depth": 0.025176606811437185,
+    "sap_depth": 0.02493038839402556,
+    "pdcsap_depth": 0.025133610668442663,
+    "paired_events": 18,
+    "wing_to_core_depth": 0.8389448673678475,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -9.202868307056633e-05,
+      "MOM_CENTR2": -0.0001565208409601837
+    },
+    "crowdsap": 0.99282056,
+    "trend_p95_minus_p05": 0.001665496088571028,
+    "competing_peaks": [
+      {
+        "period": 1.3380942216103247,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.6691018535683972,
+        "relative_power": 0.4961336557778561
+      },
+      {
+        "period": 2.676644617542164,
+        "relative_power": 0.4829463960250648
+      },
+      {
+        "period": 0.44608006876462336,
+        "relative_power": 0.3313088330983895
+      },
+      {
+        "period": 4.015651421109232,
+        "relative_power": 0.31250681605534614
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.4961336557778561,
+      "2": 0.4829463960250648
+    },
+    "flags": []
+  },
+  {
+    "target": "WASP-43 b",
+    "tic": 36734222,
+    "sector": 9,
+    "sha256": "24e025d8efb700db1b83981d7d40d5145b116f06f3b387822e2f4af1fe136374",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0009/0000/0000/3673/4222/tess2019058134432-s0009-0000000036734222-0139-s_lc.fits",
+    "period_days": 0.8133982035274989,
+    "epoch_btjd": 1545.2312712024589,
+    "duration_hours": 0.75,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 0.81347407,
+    "reference_epoch_error_minutes": -0.1656216543477207,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.02360905099994859
+      ],
+      [
+        1,
+        0.025551596526082188
+      ],
+      [
+        2,
+        0.025214930250203937
+      ],
+      [
+        3,
+        0.025060164209802727
+      ],
+      [
+        4,
+        0.02501695690461525
+      ],
+      [
+        5,
+        0.024602023830510134
+      ],
+      [
+        6,
+        0.02550176552629213
+      ],
+      [
+        7,
+        0.024628214917956193
+      ],
+      [
+        8,
+        0.023927791682900712
+      ],
+      [
+        9,
+        0.025946702093799123
+      ],
+      [
+        10,
+        0.024045605485420785
+      ],
+      [
+        11,
+        0.024609293500613805
+      ],
+      [
+        12,
+        0.024804625392086388
+      ],
+      [
+        16,
+        0.0255119125113219
+      ],
+      [
+        17,
+        0.023676802588732282
+      ],
+      [
+        18,
+        0.02503268263491787
+      ],
+      [
+        19,
+        0.024939391136165057
+      ],
+      [
+        20,
+        0.02410728272191276
+      ],
+      [
+        21,
+        0.025105886108801823
+      ],
+      [
+        22,
+        0.025188102027829173
+      ],
+      [
+        23,
+        0.025248223924475455
+      ],
+      [
+        24,
+        0.025558973878344382
+      ],
+      [
+        25,
+        0.024653417210585893
+      ],
+      [
+        26,
+        0.02517274834516592
+      ],
+      [
+        27,
+        0.02397734500753712
+      ],
+      [
+        28,
+        0.02411574924995108
+      ]
+    ],
+    "odd_even_z": -0.7166571564688683,
+    "odd_events": 12,
+    "even_events": 14,
+    "secondary_z": 2.606736304566324,
+    "secondary_events": 27,
+    "secondary_depth_fraction": 0.00034880560853589593,
+    "first_half_depth": 0.024804625392086388,
+    "second_half_depth": 0.02503268263491787,
+    "sap_depth": 0.024796497518010663,
+    "pdcsap_depth": 0.024978174020390154,
+    "paired_events": 26,
+    "wing_to_core_depth": 0.8843775977834271,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -1.1872780291355411e-05,
+      "MOM_CENTR2": -7.541360378127138e-05
+    },
+    "crowdsap": 0.99919844,
+    "trend_p95_minus_p05": 0.0045964882868533286,
+    "competing_peaks": [
+      {
+        "period": 0.8133982035274989,
+        "relative_power": 1.0
+      },
+      {
+        "period": 1.626650231380501,
+        "relative_power": 0.5092277271670856
+      },
+      {
+        "period": 0.4067173761861319,
+        "relative_power": 0.5050101834148374
+      },
+      {
+        "period": 2.4404112662128745,
+        "relative_power": 0.33646856551723403
+      },
+      {
+        "period": 3.2527159176499527,
+        "relative_power": 0.2803561005210118
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.5050101834148374,
+      "2": 0.5092277271670856
+    },
+    "flags": []
+  },
+  {
+    "target": "WASP-62 b",
+    "tic": 149603524,
+    "sector": 1,
+    "sha256": "e28e4e84b0fa99bfb68bf1fcef32b5e3b8265c7c206b335600f5da0e14fdc766",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/4960/3524/tess2018206045859-s0001-0000000149603524-0120-s_lc.fits",
+    "period_days": 4.410117906463089,
+    "epoch_btjd": 1326.08464055538,
+    "duration_hours": 3.5250000000000004,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 4.41193868,
+    "reference_epoch_error_minutes": 0.7821426162325906,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.013037229277364393
+      ],
+      [
+        1,
+        0.012169580390044232
+      ],
+      [
+        2,
+        0.013154379991139109
+      ],
+      [
+        4,
+        0.012978421050071742
+      ],
+      [
+        5,
+        0.012486371768451132
+      ],
+      [
+        6,
+        0.012816533581159417
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 4,
+    "secondary_z": -0.5604570815440586,
+    "secondary_events": 6,
+    "secondary_depth_fraction": -2.7881324841161348e-05,
+    "first_half_depth": 0.013037229277364393,
+    "second_half_depth": 0.012816533581159417,
+    "sap_depth": 0.012620056520342093,
+    "pdcsap_depth": 0.01289747731561558,
+    "paired_events": 6,
+    "wing_to_core_depth": 0.828793300371223,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00018412687327895583,
+      "MOM_CENTR2": -0.0004683420619358003
+    },
+    "crowdsap": 0.98500991,
+    "trend_p95_minus_p05": 0.0010897963541274258,
+    "competing_peaks": [
+      {
+        "period": 4.410117906463089,
+        "relative_power": 1.0
+      },
+      {
+        "period": 8.819683147618017,
+        "relative_power": 0.7079629880603953
+      },
+      {
+        "period": 2.2063015707834577,
+        "relative_power": 0.48821297966202004
+      },
+      {
+        "period": 1.4706222021658795,
+        "relative_power": 0.32091174469091066
+      },
+      {
+        "period": 2.942226615065078,
+        "relative_power": 0.2769979495775726
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.48821297966202004,
+      "2": 0.7079629880603953
+    },
+    "flags": []
+  },
+  {
+    "target": "WASP-96 b",
+    "tic": 160148385,
+    "sector": 2,
+    "sha256": "c6f7473b65a80c7e05f59c040eef91b02f49cdf43c583f13fd41e68733d4f55f",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0001/6014/8385/tess2018234235059-s0002-0000000160148385-0121-s_lc.fits",
+    "period_days": 3.424805572608453,
+    "epoch_btjd": 1354.32027419618,
+    "duration_hours": 1.725,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 3.42525674,
+    "reference_epoch_error_minutes": -2.092915151398458,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.014088009207850472
+      ],
+      [
+        1,
+        0.013027509435753815
+      ],
+      [
+        2,
+        0.013280749647347045
+      ],
+      [
+        3,
+        0.01375872814779977
+      ],
+      [
+        5,
+        0.013161529307335162
+      ],
+      [
+        6,
+        0.012497438107077707
+      ],
+      [
+        7,
+        0.0133761141222134
+      ]
+    ],
+    "odd_even_z": -0.019577340218918736,
+    "odd_events": 4,
+    "even_events": 3,
+    "secondary_z": -1.6763179362193545,
+    "secondary_events": 8,
+    "secondary_depth_fraction": -0.00047042853317835753,
+    "first_half_depth": 0.013280749647347045,
+    "second_half_depth": 0.013268821714774282,
+    "sap_depth": 0.013629219202357379,
+    "pdcsap_depth": 0.013280749647347045,
+    "paired_events": 7,
+    "wing_to_core_depth": 0.9124562506402547,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -0.00026854589282265806,
+      "MOM_CENTR2": -0.00011420143323448428
+    },
+    "crowdsap": 0.99928695,
+    "trend_p95_minus_p05": 0.0009739170034966937,
+    "competing_peaks": [
+      {
+        "period": 3.424805572608453,
+        "relative_power": 1.0
+      },
+      {
+        "period": 6.852035713073971,
+        "relative_power": 0.5819703540823944
+      },
+      {
+        "period": 1.7128319851165288,
+        "relative_power": 0.4727663898833382
+      },
+      {
+        "period": 1.141657916965645,
+        "relative_power": 0.3136825799455067
+      },
+      {
+        "period": 0.8561571863799785,
+        "relative_power": 0.24524387321899543
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.4727663898833382,
+      "2": 0.5819703540823944
+    },
+    "flags": []
+  },
+  {
+    "target": "pi Men c",
+    "tic": 261136679,
+    "sector": 1,
+    "sha256": "1eecffff3afa7e8c4ad763b6907e62447bacf339968292d86be45acd9bf1d609",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/6113/6679/tess2018206045859-s0001-0000000261136679-0120-s_lc.fits",
+    "period_days": 6.266254598556115,
+    "epoch_btjd": 1325.5078979950604,
+    "duration_hours": 2.475,
+    "classification": "recovered",
+    "catalogue_disposition": "confirmed planet",
+    "reference_period_days": 6.2678293,
+    "reference_epoch_error_minutes": 1.1711404721818042,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.00031045177267496893
+      ],
+      [
+        1,
+        0.0002691977546169788
+      ],
+      [
+        2,
+        0.00028798347810821134
+      ],
+      [
+        3,
+        0.000309035938059643
+      ],
+      [
+        4,
+        0.0003185818680928598
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 3,
+    "secondary_z": -0.42080453561404474,
+    "secondary_events": 4,
+    "secondary_depth_fraction": -5.195339567221069e-06,
+    "first_half_depth": 0.00028982476364597387,
+    "second_half_depth": 0.000309035938059643,
+    "sap_depth": 0.0002870737933392542,
+    "pdcsap_depth": 0.000309035938059643,
+    "paired_events": 5,
+    "wing_to_core_depth": 1.0402028593237127,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.0001886259485672781,
+      "MOM_CENTR2": 0.0005266998521733512
+    },
+    "crowdsap": 0.99965841,
+    "trend_p95_minus_p05": 0.000112061141514741,
+    "competing_peaks": [
+      {
+        "period": 6.266254598556115,
+        "relative_power": 1.0
+      },
+      {
+        "period": 3.134490997806055,
+        "relative_power": 0.549461454519729
+      },
+      {
+        "period": 2.08996388521412,
+        "relative_power": 0.33139477572822945
+      },
+      {
+        "period": 1.566994114765207,
+        "relative_power": 0.3282822711060385
+      },
+      {
+        "period": 1.2537446329679733,
+        "relative_power": 0.2893997745247677
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.549461454519729,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI 133.01",
+    "tic": 219338557,
+    "sector": 1,
+    "sha256": "43108a91b2b10e98646949d4935dcc579707cb3520521196e0908465b47d762a",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/1933/8557/tess2018206045859-s0001-0000000219338557-0120-s_lc.fits",
+    "period_days": 8.207576005365503,
+    "epoch_btjd": 1327.2726910382798,
+    "duration_hours": 1.725,
+    "classification": "catalogue-assisted FP rejection",
+    "catalogue_disposition": "FP",
+    "reference_period_days": 8.1996639,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0007101023140672069
+      ],
+      [
+        1,
+        0.0009452570815950967
+      ],
+      [
+        2,
+        0.0007785600713650087
+      ],
+      [
+        3,
+        0.001121170332494259
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 2,
+    "secondary_z": null,
+    "secondary_events": 2,
+    "secondary_depth_fraction": -8.537685036580367e-05,
+    "first_half_depth": 0.0008276796978311518,
+    "second_half_depth": 0.0009498652019296339,
+    "sap_depth": 0.0008673659968668201,
+    "pdcsap_depth": 0.0008619085764800527,
+    "paired_events": 4,
+    "wing_to_core_depth": 1.0945430809605687,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 8.381422730963095e-06,
+      "MOM_CENTR2": 0.0006363635803836587
+    },
+    "crowdsap": 0.99283528,
+    "trend_p95_minus_p05": 0.0006513581873951457,
+    "competing_peaks": [
+      {
+        "period": 8.207576005365503,
+        "relative_power": 1.0
+      },
+      {
+        "period": 4.100206670650288,
+        "relative_power": 0.7947409220242577
+      },
+      {
+        "period": 2.0512369718784025,
+        "relative_power": 0.4922899497344666
+      },
+      {
+        "period": 2.7344786050004366,
+        "relative_power": 0.48871461236847513
+      },
+      {
+        "period": 1.1720817970705995,
+        "relative_power": 0.483362460631516
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.7947409220242577,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI 137.01",
+    "tic": 176957796,
+    "sector": 1,
+    "sha256": "e05374a9ce28459ed0ac44a22acbdaa117c2ec544f61ac273f9ef337343d1e30",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/7695/7796/tess2018206045859-s0001-0000000176957796-0120-s_lc.fits",
+    "period_days": 9.993867040520353,
+    "epoch_btjd": 1328.3486092928606,
+    "duration_hours": 6.0,
+    "classification": "inconclusive control peak",
+    "catalogue_disposition": "FA",
+    "reference_period_days": 4.8173797,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        4.987268847989057e-05
+      ],
+      [
+        1,
+        0.002338077980677866
+      ],
+      [
+        2,
+        0.0008337010574852588
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 1,
+    "even_events": 2,
+    "secondary_z": null,
+    "secondary_events": 2,
+    "secondary_depth_fraction": 1.4954032981684406e-05,
+    "first_half_depth": 4.987268847989057e-05,
+    "second_half_depth": 0.0015858895190815625,
+    "sap_depth": -0.00027553361100363105,
+    "pdcsap_depth": 0.0008337010574852588,
+    "paired_events": 3,
+    "wing_to_core_depth": 2.174934501482046,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -0.00015744259235361824,
+      "MOM_CENTR2": -5.758635552410851e-06
+    },
+    "crowdsap": 0.89855069,
+    "trend_p95_minus_p05": 0.004013634298993152,
+    "competing_peaks": [
+      {
+        "period": 9.490539690395858,
+        "relative_power": 0.8972462516323912
+      },
+      {
+        "period": 9.804778712040134,
+        "relative_power": 0.891223507230334
+      },
+      {
+        "period": 9.36194833544757,
+        "relative_power": 0.862482327743037
+      },
+      {
+        "period": 9.425805457104955,
+        "relative_power": 0.8572478833191873
+      },
+      {
+        "period": 9.645100389783417,
+        "relative_power": 0.8448166084088773
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.5055234072187277,
+      "2": null
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI 146.01",
+    "tic": 355636844,
+    "sector": 29,
+    "sha256": "6dd14fc9676a68b5b23908b6c483bb4ba6980706cc2fda268c8c31e115c0b4cf",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0029/0000/0003/5563/6844/tess2020238165205-s0029-0000000355636844-0193-s_lc.fits",
+    "period_days": 0.530117521108536,
+    "epoch_btjd": 2088.6217639043266,
+    "duration_hours": 6.0,
+    "classification": "inconclusive control peak",
+    "catalogue_disposition": "FP",
+    "reference_period_days": 6.30556,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": false,
+    "primary_events": [
+      [
+        0,
+        0.00024938338458180276
+      ],
+      [
+        1,
+        5.669121160123414e-05
+      ],
+      [
+        2,
+        -0.00016247619031317662
+      ],
+      [
+        3,
+        0.0002409992317018439
+      ],
+      [
+        4,
+        6.223539667615796e-06
+      ],
+      [
+        5,
+        0.00014511429882313465
+      ],
+      [
+        6,
+        0.00014908835369842333
+      ],
+      [
+        7,
+        -0.00039760437767810686
+      ],
+      [
+        8,
+        0.00031493129024440236
+      ],
+      [
+        9,
+        0.0006379267452858439
+      ],
+      [
+        10,
+        0.00021877808993564507
+      ],
+      [
+        11,
+        -0.00017110676339704423
+      ],
+      [
+        12,
+        3.3171062760462e-05
+      ],
+      [
+        13,
+        0.0003633514774277202
+      ],
+      [
+        14,
+        0.00017588595134054863
+      ],
+      [
+        15,
+        4.6430861356139275e-05
+      ],
+      [
+        16,
+        8.847229177011418e-05
+      ],
+      [
+        17,
+        -0.00011477031825424255
+      ],
+      [
+        18,
+        -0.00015936001351923856
+      ],
+      [
+        27,
+        0.000107780849168293
+      ],
+      [
+        28,
+        0.00017635516307679122
+      ],
+      [
+        29,
+        4.321982351340736e-05
+      ],
+      [
+        30,
+        7.25512598362954e-05
+      ],
+      [
+        31,
+        0.00031001200639679816
+      ],
+      [
+        32,
+        0.000503587901401259
+      ],
+      [
+        33,
+        5.9794365142917805e-05
+      ],
+      [
+        34,
+        2.0434633052346385e-07
+      ],
+      [
+        35,
+        0.0005752283602116215
+      ],
+      [
+        36,
+        0.0004904006723869259
+      ],
+      [
+        37,
+        -9.289098149167785e-05
+      ],
+      [
+        38,
+        0.0001559163598399138
+      ],
+      [
+        39,
+        -3.328489635556764e-05
+      ],
+      [
+        40,
+        0.0002222071502524514
+      ],
+      [
+        41,
+        -0.0001359491757713105
+      ],
+      [
+        42,
+        -5.383749690435202e-05
+      ],
+      [
+        43,
+        0.0003562983475492443
+      ],
+      [
+        44,
+        0.0001661153719876296
+      ]
+    ],
+    "odd_even_z": -1.0369229174349215,
+    "odd_events": 18,
+    "even_events": 19,
+    "secondary_z": -2.4446547783972274,
+    "secondary_events": 38,
+    "secondary_depth_fraction": -9.879363908643635e-05,
+    "first_half_depth": 0.00011679329529662441,
+    "second_half_depth": 0.000107780849168293,
+    "sap_depth": 9.776055587540355e-05,
+    "pdcsap_depth": 0.000107780849168293,
+    "paired_events": 37,
+    "wing_to_core_depth": 0.7590676002892286,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -6.645791543746782e-06,
+      "MOM_CENTR2": -4.687844852924172e-05
+    },
+    "crowdsap": 0.9959988,
+    "trend_p95_minus_p05": 0.00032926996045712364,
+    "competing_peaks": [
+      {
+        "period": 0.530117521108536,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.5298497580270047,
+        "relative_power": 0.9123348336964795
+      },
+      {
+        "period": 0.5304749598170604,
+        "relative_power": 0.8660343372543658
+      },
+      {
+        "period": 0.5322694080499969,
+        "relative_power": 0.8658792392306904
+      },
+      {
+        "period": 0.5314604062749458,
+        "relative_power": 0.8584751568409968
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": null,
+      "2": 0.4206799867051388
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI 147.01",
+    "tic": 220435095,
+    "sector": 13,
+    "sha256": "ac5d98f6decb5834e330588e1bdde08e22d8aa65a95a39203b9c457ec7f7598f",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0013/0000/0002/2043/5095/tess2019169103026-s0013-0000000220435095-0146-s_lc.fits",
+    "period_days": 3.423757560635114,
+    "epoch_btjd": 1658.6602546596203,
+    "duration_hours": 1.725,
+    "classification": "catalogue-assisted FP rejection",
+    "catalogue_disposition": "FP",
+    "reference_period_days": 3.4231002,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.006686953739543977
+      ],
+      [
+        1,
+        0.0067798505126317465
+      ],
+      [
+        2,
+        0.00660343884211656
+      ],
+      [
+        4,
+        0.005981697445733181
+      ],
+      [
+        5,
+        0.007213427960616636
+      ],
+      [
+        6,
+        0.006785722266717031
+      ]
+    ],
+    "odd_even_z": null,
+    "odd_events": 2,
+    "even_events": 4,
+    "secondary_z": 3.2742893106212616,
+    "secondary_events": 7,
+    "secondary_depth_fraction": 0.0008667576432830337,
+    "first_half_depth": 0.006686953739543977,
+    "second_half_depth": 0.006785722266717031,
+    "sap_depth": 0.0065062596278182006,
+    "pdcsap_depth": 0.006733402126087862,
+    "paired_events": 6,
+    "wing_to_core_depth": 0.5943965512961593,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 0.00012181448596493283,
+      "MOM_CENTR2": -0.0005652609549997578
+    },
+    "crowdsap": 0.99592233,
+    "trend_p95_minus_p05": 0.0029228806094775406,
+    "competing_peaks": [
+      {
+        "period": 3.423757560635114,
+        "relative_power": 1.0
+      },
+      {
+        "period": 1.7117652806925603,
+        "relative_power": 0.6508730099874367
+      },
+      {
+        "period": 6.848423298909994,
+        "relative_power": 0.636751399450273
+      },
+      {
+        "period": 0.8560682924295403,
+        "relative_power": 0.3474688248512927
+      },
+      {
+        "period": 0.8556403510830892,
+        "relative_power": 0.3389218568050713
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.6508730099874367,
+      "2": 0.636751399450273
+    },
+    "flags": [
+      "phase-half dimming"
+    ]
+  },
+  {
+    "target": "TOI 151.01",
+    "tic": 382302241,
+    "sector": 29,
+    "sha256": "a3bc88de16a5cdf1de353770d5eb0bb9eb4277418c17fc76866ffe372a6bb8e8",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0029/0000/0003/8230/2241/tess2020238165205-s0029-0000000382302241-0193-s_lc.fits",
+    "period_days": 1.5962055076140025,
+    "epoch_btjd": 2089.8070077411703,
+    "duration_hours": 2.475,
+    "classification": "catalogue-assisted FP rejection",
+    "catalogue_disposition": "FP",
+    "reference_period_days": 1.59782,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": true,
+    "primary_events": [
+      [
+        0,
+        0.0008738034100350678
+      ],
+      [
+        1,
+        8.339800751744342e-05
+      ],
+      [
+        2,
+        0.0014709692017293996
+      ],
+      [
+        3,
+        0.0002113037675391949
+      ],
+      [
+        4,
+        0.00041431795058621823
+      ],
+      [
+        8,
+        0.00032293720414466875
+      ],
+      [
+        9,
+        0.0006048066759510862
+      ],
+      [
+        10,
+        0.0010103963870078392
+      ],
+      [
+        11,
+        0.0008748814273739081
+      ],
+      [
+        12,
+        0.0005303056951848628
+      ],
+      [
+        13,
+        0.0010086048052517782
+      ]
+    ],
+    "odd_even_z": -0.30668489331736093,
+    "odd_events": 5,
+    "even_events": 6,
+    "secondary_z": 0.8318016757734114,
+    "secondary_events": 12,
+    "secondary_depth_fraction": 0.00012552857097170023,
+    "first_half_depth": 0.00041431795058621823,
+    "second_half_depth": 0.0007398440516624971,
+    "sap_depth": 0.0005430162745465594,
+    "pdcsap_depth": 0.0006048066759510862,
+    "paired_events": 11,
+    "wing_to_core_depth": 0.5236312977804018,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": -0.0005491264598731505,
+      "MOM_CENTR2": -3.192153258169128e-05
+    },
+    "crowdsap": 0.75933003,
+    "trend_p95_minus_p05": 0.0018692322762103863,
+    "competing_peaks": [
+      {
+        "period": 1.5962055076140025,
+        "relative_power": 1.0
+      },
+      {
+        "period": 1.6006268975182962,
+        "relative_power": 0.9585451226685447
+      },
+      {
+        "period": 0.7981236345573558,
+        "relative_power": 0.7910005591193603
+      },
+      {
+        "period": 0.7990064915597479,
+        "relative_power": 0.7878449981318942
+      },
+      {
+        "period": 3.195774855747514,
+        "relative_power": 0.7702530777222646
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": 0.7910005591193603,
+      "2": 0.7702530777222646
+    },
+    "flags": []
+  },
+  {
+    "target": "TOI 203.01",
+    "tic": 259962054,
+    "sector": 1,
+    "sha256": "60998f80fce0e038167237c87c20bf37b32d095c53202d48063618228d476423",
+    "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/5996/2054/tess2018206045859-s0001-0000000259962054-0120-s_lc.fits",
+    "period_days": 0.4033606541741946,
+    "epoch_btjd": 1325.5816129665043,
+    "duration_hours": 6.0,
+    "classification": "inconclusive control peak",
+    "catalogue_disposition": "FA",
+    "reference_period_days": 51.94509,
+    "reference_epoch_error_minutes": null,
+    "threshold_crossing": false,
+    "primary_events": [
+      [
+        0,
+        4.509641305983081e-05
+      ],
+      [
+        1,
+        0.0005555267707763045
+      ],
+      [
+        2,
+        -0.000356013654479459
+      ],
+      [
+        3,
+        0.00043424718188300737
+      ],
+      [
+        4,
+        0.001136362481724218
+      ],
+      [
+        5,
+        0.0017176556276359278
+      ],
+      [
+        6,
+        -0.000817731060186011
+      ],
+      [
+        7,
+        -0.0018063456321725235
+      ],
+      [
+        8,
+        0.0007252109773949744
+      ],
+      [
+        9,
+        6.683728475787021e-06
+      ],
+      [
+        10,
+        0.00025495773724737436
+      ],
+      [
+        11,
+        0.001485744565643099
+      ],
+      [
+        12,
+        0.0004181553798960902
+      ],
+      [
+        13,
+        -0.0004232566842357066
+      ],
+      [
+        14,
+        -0.0001355203011489392
+      ],
+      [
+        15,
+        0.002466657774801706
+      ],
+      [
+        16,
+        2.3984970884960433e-05
+      ],
+      [
+        17,
+        -0.0010156464654439423
+      ],
+      [
+        18,
+        0.0006537369148668093
+      ],
+      [
+        19,
+        0.0002894297608230234
+      ],
+      [
+        20,
+        0.001166166890442133
+      ],
+      [
+        21,
+        -0.0010691318986977283
+      ],
+      [
+        22,
+        0.00046854453513645034
+      ],
+      [
+        23,
+        -0.0005151766298409077
+      ],
+      [
+        24,
+        0.0006817648995780523
+      ],
+      [
+        25,
+        0.0017849574146246994
+      ],
+      [
+        26,
+        0.00029369045814364725
+      ],
+      [
+        27,
+        0.0008482534123790408
+      ],
+      [
+        28,
+        8.08897465898184e-05
+      ],
+      [
+        29,
+        0.0010178789181379821
+      ],
+      [
+        30,
+        0.0003329894022698898
+      ],
+      [
+        31,
+        0.001429342584171489
+      ],
+      [
+        36,
+        0.0005698773424303027
+      ],
+      [
+        37,
+        -0.0012602385674638228
+      ],
+      [
+        38,
+        -0.00010622499101431426
+      ],
+      [
+        39,
+        5.0185712250239156e-05
+      ],
+      [
+        40,
+        0.0015122651403096654
+      ],
+      [
+        41,
+        0.0010045295456416747
+      ],
+      [
+        42,
+        0.0008261623579586264
+      ],
+      [
+        43,
+        0.00020405330325079518
+      ],
+      [
+        44,
+        0.00040448544568127964
+      ],
+      [
+        45,
+        4.5071934414719905e-05
+      ],
+      [
+        46,
+        2.0831150389533093e-05
+      ],
+      [
+        47,
+        0.0011566191578257223
+      ],
+      [
+        48,
+        -0.000850733652719482
+      ],
+      [
+        49,
+        -0.0007223721163818198
+      ],
+      [
+        50,
+        -0.0008388066107712921
+      ],
+      [
+        51,
+        0.0007365732154624993
+      ],
+      [
+        52,
+        0.0003193439305397838
+      ],
+      [
+        53,
+        0.00029384668200405084
+      ],
+      [
+        54,
+        -0.0006198064246003554
+      ],
+      [
+        55,
+        0.00014163731907212984
+      ],
+      [
+        56,
+        0.0011736579659619162
+      ],
+      [
+        59,
+        -1.1045626806982511e-05
+      ],
+      [
+        60,
+        3.2805032938565404e-05
+      ],
+      [
+        61,
+        0.0004948046647504922
+      ],
+      [
+        62,
+        0.00021928306316221224
+      ],
+      [
+        63,
+        -0.000641264191037827
+      ],
+      [
+        64,
+        3.976735245603269e-05
+      ],
+      [
+        65,
+        -0.00042292463612025877
+      ],
+      [
+        66,
+        -0.000933584831832146
+      ],
+      [
+        67,
+        0.00018099523574621745
+      ]
+    ],
+    "odd_even_z": -0.19543478629619698,
+    "odd_events": 31,
+    "even_events": 31,
+    "secondary_z": -1.3128447030771233,
+    "secondary_events": 63,
+    "secondary_depth_fraction": -0.00018008558247384343,
+    "first_half_depth": 0.0003329894022698898,
+    "second_half_depth": 0.00014163731907212984,
+    "sap_depth": 0.0003097088454034336,
+    "pdcsap_depth": 0.0002371204002047933,
+    "paired_events": 62,
+    "wing_to_core_depth": 1.0223939103086965,
+    "centroid_out_minus_in_pixels": {
+      "MOM_CENTR1": 4.052483211580693e-05,
+      "MOM_CENTR2": 0.00017119263577569654
+    },
+    "crowdsap": 0.98993069,
+    "trend_p95_minus_p05": 0.0014655254284438035,
+    "competing_peaks": [
+      {
+        "period": 0.4033606541741946,
+        "relative_power": 1.0
+      },
+      {
+        "period": 0.40304694319158385,
+        "relative_power": 0.961515943918333
+      },
+      {
+        "period": 0.40312532518085886,
+        "relative_power": 0.9519046892798371
+      },
+      {
+        "period": 0.40343915823984566,
+        "relative_power": 0.9470752219849655
+      },
+      {
+        "period": 0.40296859167691074,
+        "relative_power": 0.9364321585485318
+      }
+    ],
+    "half_double_relative_power": {
+      "0.5": null,
+      "2": 0.2675946097320062
+    },
+    "flags": []
+  }
+]

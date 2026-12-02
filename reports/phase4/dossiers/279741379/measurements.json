@@ -1,0 +1,78 @@
+{
+  "target": "HD 21749 c",
+  "tic": 279741379,
+  "sector": 1,
+  "sha256": "5ee950aa2c6babcd4cc617ce488b9789f12d6c69d8427121e68795c4deeb8454",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/7974/1379/tess2018206045859-s0001-0000000279741379-0120-s_lc.fits",
+  "period_days": 7.891931652388169,
+  "epoch_btjd": 1326.632700962542,
+  "duration_hours": 3.5250000000000004,
+  "classification": "incorrect_period",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 7.789787,
+  "reference_epoch_error_minutes": 3379.841664893293,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.0004718139960736556
+    ],
+    [
+      1,
+      4.045048154210917e-06
+    ],
+    [
+      2,
+      0.00012669315781999035
+    ],
+    [
+      3,
+      0.0013344864248814314
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 2,
+  "secondary_z": null,
+  "secondary_events": 2,
+  "secondary_depth_fraction": 1.815001588917342e-05,
+  "first_half_depth": 0.00023792952211393326,
+  "second_half_depth": 0.0007305897913507109,
+  "sap_depth": 8.604272737039453e-05,
+  "pdcsap_depth": 0.000299253576946823,
+  "paired_events": 4,
+  "wing_to_core_depth": 0.7162492355640973,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": -8.737136795389233e-06,
+    "MOM_CENTR2": 0.00023137918327620355
+  },
+  "crowdsap": 0.89698178,
+  "trend_p95_minus_p05": 0.0010892795803018052,
+  "competing_peaks": [
+    {
+      "period": 7.891931652388169,
+      "relative_power": 1.0
+    },
+    {
+      "period": 8.577718584905224,
+      "relative_power": 0.9019895018350177
+    },
+    {
+      "period": 9.545435735031932,
+      "relative_power": 0.8538526910186751
+    },
+    {
+      "period": 8.631292537698389,
+      "relative_power": 0.8139539350956623
+    },
+    {
+      "period": 8.667381846784751,
+      "relative_power": 0.8003050893077364
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.4894055298874125,
+    "2": null
+  },
+  "flags": []
+}

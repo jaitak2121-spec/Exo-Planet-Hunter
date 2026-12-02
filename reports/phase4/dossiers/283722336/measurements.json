@@ -1,0 +1,94 @@
+{
+  "target": "HD 219134 b",
+  "tic": 283722336,
+  "sector": 17,
+  "sha256": "c6afe0f3937fd5d220bbb1cf22f6a28b71c9b97fde187956007d383cdca1805a",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0017/0000/0002/8372/2336/tess2019279210107-s0017-0000000283722336-0161-s_lc.fits",
+  "period_days": 3.0939280595465477,
+  "epoch_btjd": 1765.9533598346568,
+  "duration_hours": 0.75,
+  "classification": "recovered",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 3.0929338,
+  "reference_epoch_error_minutes": 4.621640987302733,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.00028949877293649173
+    ],
+    [
+      1,
+      0.00022455233932416885
+    ],
+    [
+      2,
+      0.0002355378054994528
+    ],
+    [
+      3,
+      0.0002332355236184247
+    ],
+    [
+      4,
+      0.00026649869540107396
+    ],
+    [
+      5,
+      0.00023729542537298531
+    ],
+    [
+      6,
+      0.0002494361793440314
+    ],
+    [
+      7,
+      0.0002153007209472202
+    ]
+  ],
+  "odd_even_z": -1.8394508107429235,
+  "odd_events": 4,
+  "even_events": 4,
+  "secondary_z": -0.6888997596636647,
+  "secondary_events": 6,
+  "secondary_depth_fraction": -1.3696839314625286e-05,
+  "first_half_depth": 0.00023438666455893875,
+  "second_half_depth": 0.00024336580235850835,
+  "sap_depth": 0.00021817792288891802,
+  "pdcsap_depth": 0.00023641661543621906,
+  "paired_events": 8,
+  "wing_to_core_depth": 0.9759546716366052,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 0.00013709760673918936,
+    "MOM_CENTR2": 4.282832605184694e-05
+  },
+  "crowdsap": 0.99753571,
+  "trend_p95_minus_p05": 0.00034491978755835095,
+  "competing_peaks": [
+    {
+      "period": 3.0939280595465477,
+      "relative_power": 1.0
+    },
+    {
+      "period": 6.77058716731403,
+      "relative_power": 0.7131345021921255
+    },
+    {
+      "period": 1.5469229642450193,
+      "relative_power": 0.5917414886865237
+    },
+    {
+      "period": 3.3812630784446887,
+      "relative_power": 0.5336313164164443
+    },
+    {
+      "period": 1.0312728508133968,
+      "relative_power": 0.49100043921119557
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.5917414886865237,
+    "2": 0.47361542084584346
+  },
+  "flags": []
+}

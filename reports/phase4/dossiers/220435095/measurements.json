@@ -1,0 +1,88 @@
+{
+  "target": "TOI 147.01",
+  "tic": 220435095,
+  "sector": 13,
+  "sha256": "ac5d98f6decb5834e330588e1bdde08e22d8aa65a95a39203b9c457ec7f7598f",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0013/0000/0002/2043/5095/tess2019169103026-s0013-0000000220435095-0146-s_lc.fits",
+  "period_days": 3.423757560635114,
+  "epoch_btjd": 1658.6602546596203,
+  "duration_hours": 1.725,
+  "classification": "catalogue-assisted FP rejection",
+  "catalogue_disposition": "FP",
+  "reference_period_days": 3.4231002,
+  "reference_epoch_error_minutes": null,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.006686953739543977
+    ],
+    [
+      1,
+      0.0067798505126317465
+    ],
+    [
+      2,
+      0.00660343884211656
+    ],
+    [
+      4,
+      0.005981697445733181
+    ],
+    [
+      5,
+      0.007213427960616636
+    ],
+    [
+      6,
+      0.006785722266717031
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 4,
+  "secondary_z": 3.2742893106212616,
+  "secondary_events": 7,
+  "secondary_depth_fraction": 0.0008667576432830337,
+  "first_half_depth": 0.006686953739543977,
+  "second_half_depth": 0.006785722266717031,
+  "sap_depth": 0.0065062596278182006,
+  "pdcsap_depth": 0.006733402126087862,
+  "paired_events": 6,
+  "wing_to_core_depth": 0.5943965512961593,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 0.00012181448596493283,
+    "MOM_CENTR2": -0.0005652609549997578
+  },
+  "crowdsap": 0.99592233,
+  "trend_p95_minus_p05": 0.0029228806094775406,
+  "competing_peaks": [
+    {
+      "period": 3.423757560635114,
+      "relative_power": 1.0
+    },
+    {
+      "period": 1.7117652806925603,
+      "relative_power": 0.6508730099874367
+    },
+    {
+      "period": 6.848423298909994,
+      "relative_power": 0.636751399450273
+    },
+    {
+      "period": 0.8560682924295403,
+      "relative_power": 0.3474688248512927
+    },
+    {
+      "period": 0.8556403510830892,
+      "relative_power": 0.3389218568050713
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.6508730099874367,
+    "2": 0.636751399450273
+  },
+  "flags": [
+    "phase-half dimming"
+  ]
+}

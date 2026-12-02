@@ -1,0 +1,86 @@
+{
+  "target": "WASP-62 b",
+  "tic": 149603524,
+  "sector": 1,
+  "sha256": "e28e4e84b0fa99bfb68bf1fcef32b5e3b8265c7c206b335600f5da0e14fdc766",
+  "source": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0001/4960/3524/tess2018206045859-s0001-0000000149603524-0120-s_lc.fits",
+  "period_days": 4.410117906463089,
+  "epoch_btjd": 1326.08464055538,
+  "duration_hours": 3.5250000000000004,
+  "classification": "recovered",
+  "catalogue_disposition": "confirmed planet",
+  "reference_period_days": 4.41193868,
+  "reference_epoch_error_minutes": 0.7821426162325906,
+  "threshold_crossing": true,
+  "primary_events": [
+    [
+      0,
+      0.013037229277364393
+    ],
+    [
+      1,
+      0.012169580390044232
+    ],
+    [
+      2,
+      0.013154379991139109
+    ],
+    [
+      4,
+      0.012978421050071742
+    ],
+    [
+      5,
+      0.012486371768451132
+    ],
+    [
+      6,
+      0.012816533581159417
+    ]
+  ],
+  "odd_even_z": null,
+  "odd_events": 2,
+  "even_events": 4,
+  "secondary_z": -0.5604570815440586,
+  "secondary_events": 6,
+  "secondary_depth_fraction": -2.7881324841161348e-05,
+  "first_half_depth": 0.013037229277364393,
+  "second_half_depth": 0.012816533581159417,
+  "sap_depth": 0.012620056520342093,
+  "pdcsap_depth": 0.01289747731561558,
+  "paired_events": 6,
+  "wing_to_core_depth": 0.828793300371223,
+  "centroid_out_minus_in_pixels": {
+    "MOM_CENTR1": 0.00018412687327895583,
+    "MOM_CENTR2": -0.0004683420619358003
+  },
+  "crowdsap": 0.98500991,
+  "trend_p95_minus_p05": 0.0010897963541274258,
+  "competing_peaks": [
+    {
+      "period": 4.410117906463089,
+      "relative_power": 1.0
+    },
+    {
+      "period": 8.819683147618017,
+      "relative_power": 0.7079629880603953
+    },
+    {
+      "period": 2.2063015707834577,
+      "relative_power": 0.48821297966202004
+    },
+    {
+      "period": 1.4706222021658795,
+      "relative_power": 0.32091174469091066
+    },
+    {
+      "period": 2.942226615065078,
+      "relative_power": 0.2769979495775726
+    }
+  ],
+  "half_double_relative_power": {
+    "0.5": 0.48821297966202004,
+    "2": 0.7079629880603953
+  },
+  "flags": []
+}
