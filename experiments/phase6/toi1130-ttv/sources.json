@@ -1,0 +1,29 @@
+{
+  "tablee1": {
+    "rows": 39,
+    "sha256": "f130aa494b8a903ccea4e8761d66d86d47ddb0cbbdc6e25ce6397f8aa01f2bb6",
+    "columns": [
+      "#Column\trecno\t(I8)\tRecord number assigned by the VizieR team. Should Not be used for identification.\t[ucd=meta.record]",
+      "#Column\tEpoch\t(I5)\tTransit number w.r.t. linear ephemeris, Tref= 2392.81470 Pref = 4.07867\t[ucd=meta.id]",
+      "#Column\tT0s\t(F10.5)\tObserved transit Time TDB (BJD-2457000)\t[ucd=time.epoch]",
+      "#Column\te_T0s\t(F8.5)\tUncertainty on transit time\t[ucd=stat.error]",
+      "#Column\tT0sMAP\t(F10.5)\tTransit time from MAP best-fit solution\t[ucd=time.epoch]",
+      "#Column\tSource\t(a32)\tSource\t[ucd=meta.id;instr]"
+    ]
+  },
+  "tablee6": {
+    "rows": 533,
+    "sha256": "b316f1ebeb612deaf2c2f26c98c835278b7e841c522992723c334672e21ae214",
+    "columns": [
+      "#Column\trecno\t(I8)\tRecord number assigned by the VizieR team. Should Not be used for identification.\t[ucd=meta.record]",
+      "#Column\tTime\t(F11.6)\tObservation date TDB (BJD-2457000)\t[ucd=time.epoch]",
+      "#Column\t1sigma\t(F8.5)\t+/-1 sigma propagated uncertainty\t[ucd=stat.error]",
+      "#Column\t2sigma\t(F8.5)\t+/-2 sigma propagated uncertainty\t[ucd=stat.error]",
+      "#Column\t3sigma\t(F8.5)\t+/-3 sigma propagated uncertainty\t[ucd=stat.error]",
+      "#Column\tPlanet\t(A2)\tPlanet identifier\t[ucd=meta.id;meta.main]"
+    ]
+  },
+  "catalogue": "J/A+A/689/A52",
+  "paper": "https://doi.org/10.1051/0004-6361/202450974",
+  "retrieval": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F689%2FA52&-out.all&-out.max=5000"
+}
