@@ -1,0 +1,15 @@
+{
+  "host": "TOI-1130",
+  "companions": [
+    {
+      "name": "TOI-1130 c",
+      "period": 8.3498494,
+      "epoch": 1841.601300000213,
+      "hours": 2.02,
+      "duration_source": "<a refstr=HUANG_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020ApJ...892L...7H/abstract target=ref>Huang et al. 2020</a>",
+      "period_error": 6e-06,
+      "epoch_error": 0.00013,
+      "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+    }
+  ]
+}
