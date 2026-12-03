@@ -15,3 +15,14 @@ def test_mask_keeps_flux_and_splits_at_removed_rows_and_sector_boundary():
     np.testing.assert_array_equal(result.flux, np.r_[np.arange(9)[expected],np.arange(9)])
     assert len(result.segments) == 3
     assert result.time[result.segments[-1]].tolist() == curves[1].time.tolist()
+
+
+def test_second_mask_removes_d_center_and_preserves_other_samples():
+    from science.vetting.mask_toi270 import D_EPOCH
+
+    time = np.array([C_EPOCH, C_EPOCH+.3, D_EPOCH, D_EPOCH+.3])
+    flux = np.arange(4)
+    curve = Prepared(time, flux, flux, flux, flux, [slice(0,2),slice(2,4)], {})
+    result = select_samples([curve], True, mask_d=True)
+    np.testing.assert_array_equal(result.flux, [1,3])
+    assert result.segments == [slice(0,1),slice(1,2)]

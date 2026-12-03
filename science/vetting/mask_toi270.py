@@ -1,4 +1,5 @@
 """Compare unmasked and c-masked blind BLS peaks on the same detrended TESS flux."""
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -17,10 +18,12 @@ TIC = 259377017
 OUT = Path("reports/phase4/toi270-mask")
 C_PERIOD = 5.660172
 C_EPOCH = 1463.08481
+D_PERIOD = 11.38014
+D_EPOCH = 1469.33834
 HALF_WINDOW = 2 / 24
 
 
-def select_samples(curves, masked):
+def select_samples(curves, masked, *, mask_d=False):
     """Preserve each original segment and split it at any removed samples."""
     columns = {k: [] for k in ("time", "normalized", "trend", "flux", "error")}
     segments = []
@@ -29,6 +32,8 @@ def select_samples(curves, masked):
         keep = np.ones(len(curve.time), dtype=bool)
         if masked:
             keep = abs(phase_days(curve.time, C_PERIOD, C_EPOCH)) > HALF_WINDOW
+        if mask_d:
+            keep &= abs(phase_days(curve.time, D_PERIOD, D_EPOCH)) > HALF_WINDOW
         for name, pieces in columns.items():
             pieces.append(getattr(curve, name)[keep])
         for segment in curve.segments:
@@ -45,7 +50,12 @@ def select_samples(curves, masked):
     return result
 
 
-def main():
+def main(*, compare_d=False):
+    output = OUT.with_name("toi270-mask-cd") if compare_d else OUT
+    controls = {}
+    if compare_d:
+        controls = {r["sectors"]: r for r in json.loads((OUT/"blind-peaks.json").read_text())["runs"]
+                    if r["masked"]}
     original = json.loads(Path(f"reports/phase3/blind/{TIC}.json").read_text())
     repeat = next(r for r in json.loads(Path("reports/phase4/followup/repeat-sources.json").read_text())
                   if r["tic"] == TIC)
@@ -61,8 +71,9 @@ def main():
             raise ValueError("Unexpected archived FITS checksum")
         curves.append(preprocess(obs, CONF, "reflect")[0])
     for label, subset in [("3", curves[:1]), ("4", curves[1:]), ("3+4", curves)]:
-        for masked in [False, True]:
-            lc = select_samples(subset, masked)
+        arms = [(True, False), (True, True)] if compare_d else [(False, False), (True, False)]
+        for masked, mask_d in arms:
+            lc = select_samples(subset, masked, mask_d=mask_d)
             candidate, arrays = search(lc, CONF["search"])
             score, scatter, blocks = peak_score(lc, candidate, arrays, 120/86400)
             candidate.update(score=score, block_scatter=scatter, noise_blocks=blocks)
@@ -71,8 +82,12 @@ def main():
                     np.testing.assert_allclose(candidate[key], original["methods"]["reflect"][key], rtol=1e-12)
             peaks.append(dict(sectors=label, masked=masked, retained=len(lc.time),
                               removed=sum(len(c.time) for c in subset)-len(lc.time), peak=candidate))
+            if compare_d:
+                if not mask_d and peaks[-1] != controls[label]:
+                    raise ValueError(f"c-only control changed in sector {label}")
+                peaks[-1]["companions_masked"] = ["c", "d"] if mask_d else ["c"]
             timestamps.append(lc.time)
-    blind = OUT/"blind-peaks.json"
+    blind = output/"blind-peaks.json"
     write_json(blind, dict(inputs=[dict(product=t["product"],sha256=h) for t,_,h in inputs], runs=peaks))
 
     with Path("reports/phase3/supplemental/observations.csv").open() as stream:
@@ -85,9 +100,13 @@ def main():
         width = peak["duration_hours"] if ref["duration_fallback"] == "True" else float(ref["reference_duration_hours"])
         match = match_peak(time, peak, period, epoch, width/24, CONF["search"], CONF["evaluation"])
         results.append(dict(sectors=row["sectors"], masked=row["masked"], width_hours=width, **match))
-    write_json(OUT/"evaluation.json", dict(blind_sha256=digest(blind), reference_period_days=period,
+        if compare_d:
+            results[-1]["companions_masked"] = row["companions_masked"]
+    write_json(output/"evaluation.json", dict(blind_sha256=digest(blind), reference_period_days=period,
                reference_epoch_btjd=epoch, duration_fallback=ref["duration_fallback"]=="True", runs=results))
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--compare-d", action="store_true", help="Compare c-only and c+d masks")
+    main(compare_d=parser.parse_args().compare_d)
