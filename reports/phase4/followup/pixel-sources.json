@@ -1,0 +1,18 @@
+[
+  {
+    "tic": 402026209,
+    "kind": "pixel",
+    "product": "tess2018234235059-s0002-0000000402026209-0121-s_tp.fits",
+    "source_url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0004/0202/6209/tess2018234235059-s0002-0000000402026209-0121-s_tp.fits",
+    "sha256": "bf1629d068f02f2937680032e4c6e8c00b0228942647a07cd382fc63eb735c62",
+    "retrieved_at_utc": "2026-12-03T03:46:04.520275+00:00"
+  },
+  {
+    "tic": 219338557,
+    "kind": "pixel",
+    "product": "tess2018206045859-s0001-0000000219338557-0120-s_tp.fits",
+    "source_url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0002/1933/8557/tess2018206045859-s0001-0000000219338557-0120-s_tp.fits",
+    "sha256": "d8eca287d56365bc49b4a0290f0878c2651abd5eef1a420abc70b3daa647fd8c",
+    "retrieved_at_utc": "2026-12-03T03:45:32.738439+00:00"
+  }
+]

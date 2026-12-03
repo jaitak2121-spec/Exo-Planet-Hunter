@@ -1,0 +1,134 @@
+[
+  {
+    "tic": 120896927,
+    "kind": "gaia",
+    "product": "120896927.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C36.8682422177703%2C-27.6352060324125%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 279741379,
+    "kind": "gaia",
+    "product": "279741379.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C51.746761965648%2C-63.4991005063024%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 283722336,
+    "kind": "gaia",
+    "product": "283722336.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C348.320728238272%2C57.1683545872878%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 307210830,
+    "kind": "gaia",
+    "product": "307210830.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C124.531756290083%2C-68.3129998725044%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 410153553,
+    "kind": "gaia",
+    "product": "410153553.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C340.49215556875%2C-69.1689780353653%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 98796344,
+    "kind": "gaia",
+    "product": "98796344.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C45.4641367234954%2C-16.5933395234221%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 251848941,
+    "kind": "gaia",
+    "product": "251848941.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C7.30126252520958%2C-30.4537402584108%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 259377017,
+    "kind": "gaia",
+    "product": "259377017.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C68.4155009405299%2C-51.9562322933249%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 150428135,
+    "kind": "gaia",
+    "product": "150428135.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C97.0967865903209%2C-65.5793115481931%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 22529346,
+    "kind": "gaia",
+    "product": "22529346.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C107.600252516386%2C-39.0973807094915%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 35516889,
+    "kind": "gaia",
+    "product": "35516889.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C148.416985368292%2C-45.6591822165323%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 402026209,
+    "kind": "gaia",
+    "product": "402026209.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C353.562857592931%2C-42.06140263014%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 36734222,
+    "kind": "gaia",
+    "product": "36734222.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C154.908370601711%2C-9.80627863994801%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 149603524,
+    "kind": "gaia",
+    "product": "149603524.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C87.1399740872908%2C-63.988440787086%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 160148385,
+    "kind": "gaia",
+    "product": "160148385.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C1.04640697207938%2C-47.360645258626%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 261136679,
+    "kind": "gaia",
+    "product": "261136679.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C84.2911879979852%2C-80.4691197969941%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 219338557,
+    "kind": "gaia",
+    "product": "219338557.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C354.395732531264%2C-58.9546368290392%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 176957796,
+    "kind": "gaia",
+    "product": "176957796.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C101.297293119643%2C-66.2380357276682%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 355636844,
+    "kind": "gaia",
+    "product": "355636844.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C358.301530474831%2C-56.0131350243401%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 220435095,
+    "kind": "gaia",
+    "product": "220435095.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C73.6414335623337%2C-57.5135485551435%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 382302241,
+    "kind": "gaia",
+    "product": "382302241.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C83.3488808509217%2C-58.7452019436756%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  },
+  {
+    "tic": 259962054,
+    "kind": "gaia",
+    "product": "259962054.csv",
+    "error": "HTTPSConnectionPool(host='gea.esac.esa.int', port=443): Max retries exceeded with url: /tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+phot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C43.018707574081%2C-67.6876590144493%2C1.0%2F60%29%29+ORDER+BY+source_id (Caused by ResponseError('too many 429 error responses'))"
+  }
+]

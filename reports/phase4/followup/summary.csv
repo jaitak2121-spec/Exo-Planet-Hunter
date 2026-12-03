@@ -1,0 +1,23 @@
+target,tic,original_classification,repeat_sector,covered_events,median_depth_ppm,repeat_screen,gaia_sources,pixel_status
+HD 15337 b,120896927,recovered,4,5,271.9,repeat support,3,outside pixel sample
+HD 21749 c,279741379,incorrect_period,2,3,-18.3,below screen,5,outside pixel sample
+HD 219134 b,283722336,recovered,24,8,-57.3,below screen,65,outside pixel sample
+L 98-59 b,307210830,incorrect_period,5,7,176.1,below screen,23,outside pixel sample
+LHS 3844 b,410153553,recovered,,,,no later product in inventories,6,outside pixel sample
+LTT 1445 A b,98796344,incorrect_period,,,,no later product in inventories,2,outside pixel sample
+TOI-178 b,251848941,incorrect_period,29,2,-48.4,insufficient events or variance,4,outside pixel sample
+TOI-270 b,259377017,incorrect_period,4,4,3093.8,repeat support,8,outside pixel sample
+TOI-700 d,150428135,outside_grid,3,2,174.0,insufficient events or variance,25,outside pixel sample
+WASP-121 b,22529346,recovered,,,,no later product in inventories,44,outside pixel sample
+WASP-19 b,35516889,recovered,,,,no later product in inventories,86,outside pixel sample
+WASP-4 b,402026209,recovered,29,16,-11343.2,below screen,4,measured
+WASP-43 b,36734222,recovered,,,,no later product in inventories,5,outside pixel sample
+WASP-62 b,149603524,recovered,2,6,13047.8,repeat support,83,outside pixel sample
+WASP-96 b,160148385,recovered,29,6,-5953.5,below screen,2,outside pixel sample
+pi Men c,261136679,recovered,4,3,310.3,repeat support,9,outside pixel sample
+TOI 133.01,219338557,catalogue-assisted FP rejection,,,,no later product in inventories,8,measured
+TOI 137.01,176957796,inconclusive control peak,2,2,147.3,insufficient events or variance,16,outside pixel sample
+TOI 146.01,355636844,inconclusive control peak,,,,no later product in inventories,7,outside pixel sample
+TOI 147.01,220435095,catalogue-assisted FP rejection,29,6,-2452.3,below screen,4,outside pixel sample
+TOI 151.01,382302241,catalogue-assisted FP rejection,,,,no later product in inventories,11,outside pixel sample
+TOI 203.01,259962054,inconclusive control peak,2,54,-88.1,below screen,5,outside pixel sample
