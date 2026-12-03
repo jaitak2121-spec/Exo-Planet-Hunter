@@ -1,0 +1,112 @@
+[
+  {
+    "tic": 120896927,
+    "repeat_product": "tess2018292075959-s0004-0000000120896927-0124-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 279741379,
+    "repeat_product": "tess2018234235059-s0002-0000000279741379-0121-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 283722336,
+    "repeat_product": "tess2020106103520-s0024-0000000283722336-0180-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 307210830,
+    "repeat_product": "tess2018319095959-s0005-0000000307210830-0125-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 410153553,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 98796344,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 251848941,
+    "repeat_product": "tess2020238165205-s0029-0000000251848941-0193-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 259377017,
+    "repeat_product": "tess2018292075959-s0004-0000000259377017-0124-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 150428135,
+    "repeat_product": "tess2018263035959-s0003-0000000150428135-0123-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 22529346,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 35516889,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 402026209,
+    "repeat_product": "tess2020238165205-s0029-0000000402026209-0193-s_lc.fits",
+    "pixel": true
+  },
+  {
+    "tic": 36734222,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 149603524,
+    "repeat_product": "tess2018234235059-s0002-0000000149603524-0121-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 160148385,
+    "repeat_product": "tess2020238165205-s0029-0000000160148385-0193-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 261136679,
+    "repeat_product": "tess2018292075959-s0004-0000000261136679-0124-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 219338557,
+    "repeat_product": null,
+    "pixel": true
+  },
+  {
+    "tic": 176957796,
+    "repeat_product": "tess2018234235059-s0002-0000000176957796-0121-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 355636844,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 220435095,
+    "repeat_product": "tess2020238165205-s0029-0000000220435095-0193-s_lc.fits",
+    "pixel": false
+  },
+  {
+    "tic": 382302241,
+    "repeat_product": null,
+    "pixel": false
+  },
+  {
+    "tic": 259962054,
+    "repeat_product": "tess2018234235059-s0002-0000000259962054-0121-s_lc.fits",
+    "pixel": false
+  }
+]
