@@ -1,0 +1,132 @@
+{
+  "retrieved_utc": "2026-12-03T08:45:54.117708+00:00",
+  "service": "MAST CAOM filtered observations",
+  "hosts": [
+    {
+      "host": "TOI-561",
+      "tic": 377064495,
+      "criteria": {
+        "obs_collection": "TESS",
+        "provenance_name": "SPOC",
+        "target_name": "377064495",
+        "t_exptime": [
+          119,
+          121
+        ],
+        "dataproduct_type": "timeseries",
+        "dataRights": "PUBLIC"
+      },
+      "matched_observations": 9,
+      "discovery_product": "tess2019032160000-s0008-0000000377064495-0136-s_lc.fits",
+      "discovery_digest": "3b194551a66732d7570fff877e9b5d02b2b83ef7b4a1b903b220714196fabd77",
+      "products": [
+        {
+          "product": "tess2021039152502-s0035-0000000377064495-0205-s_lc.fits",
+          "sector": 35,
+          "tic": 377064495,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2021310001228-s0045-0000000377064495-0216-s_lc.fits",
+          "sector": 45,
+          "tic": 377064495,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2021336043614-s0046-0000000377064495-0217-s_lc.fits",
+          "sector": 46,
+          "tic": 377064495,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2023315124025-s0072-0000000377064495-0267-s_lc.fits",
+          "sector": 72,
+          "tic": 377064495,
+          "cadence_seconds": 120
+        }
+      ]
+    },
+    {
+      "host": "TOI-776",
+      "tic": 306996324,
+      "criteria": {
+        "obs_collection": "TESS",
+        "provenance_name": "SPOC",
+        "target_name": "306996324",
+        "t_exptime": [
+          119,
+          121
+        ],
+        "dataproduct_type": "timeseries",
+        "dataRights": "PUBLIC"
+      },
+      "matched_observations": 9,
+      "discovery_product": "tess2019085135100-s0010-0000000306996324-0140-s_lc.fits",
+      "discovery_digest": "972a0017a1fe49beba9411f30814433bc8a6b26144312195924d84015b81501f",
+      "products": [
+        {
+          "product": "tess2021091135823-s0037-0000000306996324-0208-s_lc.fits",
+          "sector": 37,
+          "tic": 306996324,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2023069172124-s0063-0000000306996324-0255-s_lc.fits",
+          "sector": 63,
+          "tic": 306996324,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2025071122000-s0090-0000000306996324-0287-s_lc.fits",
+          "sector": 90,
+          "tic": 306996324,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2026033082000-s0100-0000000306996324-0302-s_lc.fits",
+          "sector": 100,
+          "tic": 306996324,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2026060005000-s0101-0000000306996324-0303-s_lc.fits",
+          "sector": 101,
+          "tic": 306996324,
+          "cadence_seconds": 120
+        }
+      ]
+    },
+    {
+      "host": "GJ 9827",
+      "tic": 301289516,
+      "criteria": {
+        "obs_collection": "TESS",
+        "provenance_name": "SPOC",
+        "target_name": "301289516",
+        "t_exptime": [
+          119,
+          121
+        ],
+        "dataproduct_type": "timeseries",
+        "dataRights": "PUBLIC"
+      },
+      "matched_observations": 5,
+      "discovery_product": "tess2021232031932-s0042-0000000301289516-0213-s_lc.fits",
+      "discovery_digest": "25f7ac08f46a43d32cfc3c98907222fdcce3d489ef1b0f3d140a56aa63e022e9",
+      "products": [
+        {
+          "product": "tess2023263165758-s0070-0000000301289516-0265-s_lc.fits",
+          "sector": 70,
+          "tic": 301289516,
+          "cadence_seconds": 120
+        },
+        {
+          "product": "tess2025127075000-s0092-0000000301289516-0289-s_lc.fits",
+          "sector": 92,
+          "tic": 301289516,
+          "cadence_seconds": 120
+        }
+      ]
+    }
+  ]
+}
