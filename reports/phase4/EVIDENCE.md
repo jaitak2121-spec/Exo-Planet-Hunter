@@ -17,3 +17,9 @@ uv run --locked python -m science.vetting.phase4
 uv run --locked python -m science.vetting.audit
 uv run --locked pytest -q
 ```
+
+## Repeat-sector timing and signal attribution
+
+In the TOI-270 system the strongest blind peak matched planet c in period and aligned with all six measurable event centers across two TESS sectors. None aligned with b or d. The shallower dips of the named target, b, were visible at its published clock. This example shows why a single-peak pipeline can detect a real companion while missing its benchmark target.
+
+Of seven below-threshold repeats, three confirmed planets returned above threshold when only the period was corrected. Accumulated shifts of 90–139 minutes displaced their predicted transit windows. All three also passed at the full published ephemeris. The known false positive TOI 147.01 likewise repeated after a period correction, illustrating why recurrence alone cannot confirm a planet. Its archived catalogue epoch was unavailable. These retrospective results explain individual failures while preserving the original blind benchmark and repeat counts. [Timing audit and event-level evidence](timing/README.md)

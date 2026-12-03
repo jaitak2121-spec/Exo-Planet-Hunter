@@ -33,3 +33,5 @@ Keep raw products immutable, record data sources, and include a synthetic regres
 The [vetting report and 22 dossiers](reports/phase4/VETTING.md) apply photometric, centroid and catalogue checks to the frozen benchmark. The [six-star audit](reports/phase4/AUDIT.md) measures paired depth preservation and host sensitivity. See the [preliminary grant evidence](reports/phase4/EVIDENCE.md) for findings and limitations.
 
 The [independent observation supplement](reports/phase4/followup/README.md) adds frozen-ephemeris tests on 14 later TESS sectors, Gaia DR3 fields for all 22 targets and two pixel-level case studies. A known false positive and a confirmed planet both produced a dimming peak within one pixel of the target.
+
+The [repeat timing audit](reports/phase4/timing/README.md) identifies the TOI-270 companion signal and tests accumulated period error in all 14 repeat observations.
