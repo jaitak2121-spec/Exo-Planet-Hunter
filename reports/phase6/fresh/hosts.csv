@@ -1,0 +1,11 @@
+host,training,seed_days,refined_days,matched,missing_clocks,primary_sector,primary_seed,primary_refined,secondary_sector,secondary_seed,secondary_refined
+AU Mic,1/27,5.004402727114449,4.991757049832381,,,95,below,below,,,
+HD 63433,20/44,9.726302604742456,9.729365113891028,,HD 63433 d,45,insufficient,insufficient,72,below,below
+HD 63935,7/34,9.049236184049745,9.058830417921783,,HD 63935 b; HD 63935 c,71,below,insufficient,88,insufficient,pass
+HD 260655,43/44,2.7683641603467053,2.7694468075822347,,HD 260655 b; HD 260655 c,45,pass,pass,72,below,pass
+TOI-1130,27/67,8.339521817410384,8.349518620109787,TOI-1130 c,,94,insufficient,pass,104,insufficient,pass
+TOI-1238,14/15,3.294533778723012,3.2944087282917125,,TOI-1238 b; TOI-1238 c,21,pass,pass,76,below,below
+TOI-1749,14/15,0.35,0.35006372560494026,,TOI-1749 b; TOI-1749 c; TOI-1749 d,16,below,below,86,below,below
+TOI-2096,14/20,0.4127431330807117,0.4127304556173489,,,21,below,below,60,below,below
+TOI-2076,16/23,8.893411392544314,8.865435547396885,,TOI-2076 c; TOI-2076 d; TOI-2076 e,50,insufficient,insufficient,77,insufficient,insufficient
+TOI-451,4/5,0.38754402294596724,0.3876300919307023,,,31,below,below,107,below,below

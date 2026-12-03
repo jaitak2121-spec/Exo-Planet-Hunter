@@ -1,0 +1,6 @@
+{
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+hostname%2Cpl_name%2Ctic_id%2Cdefault_flag%2Cpl_orbper%2Cpl_tranmid%2Cpl_tsystemref%2Cpl_trandur%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_tranmiderr1%2Cpl_tranmiderr2%2Cpl_pubdate%2Crowupdate%2Cpl_refname+FROM+ps+WHERE+tran_flag%3D1+AND+hostname+IN+%28%27AU+Mic%27%2C%27HD+63433%27%2C%27HD+63935%27%2C%27HD+260655%27%2C%27TOI-1130%27%2C%27TOI-1238%27%2C%27TOI-1749%27%2C%27TOI-2096%27%2C%27TOI-2076%27%2C%27TOI-451%27%29+ORDER+BY+hostname%2Cpl_name&format=csv",
+  "utc": "2026-12-03T19:02:28.862301+00:00",
+  "sha256": "342498a210b463d00ce6a82c1e066aee7759c08d98409371e8586f080a3a61cf",
+  "evaluation_digest": "643c435c1f3d130ddc8d33f123aa28ea229574835ef51d4faa0aa6bed213887f"
+}

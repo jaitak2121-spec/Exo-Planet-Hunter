@@ -1,0 +1,380 @@
+[
+  {
+    "host": "AU Mic",
+    "comparisons": [
+      {
+        "name": "AU Mic b",
+        "reference": {
+          "name": "AU Mic b",
+          "period": 8.46308,
+          "epoch": 1525.0410899999551,
+          "hours": 3.4927,
+          "duration_source": "<a refstr=WITTROCK_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023AJ....166..232W/abstract target=ref>Wittrock et al. 2023</a>",
+          "period_error": 6e-05,
+          "epoch_error": 0.00052,
+          "source": "<a refstr=WITTROCK_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023AJ....166..232W/abstract target=ref>Wittrock et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.40867831485529504,
+          "center_error_minutes": -2261.3473916003727,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.4101725317694762,
+          "center_error_minutes": -2222.6169421728423,
+          "match": false
+        }
+      },
+      {
+        "name": "AU Mic c",
+        "reference": {
+          "name": "AU Mic c",
+          "period": 18.85969,
+          "epoch": 1342.2239999999292,
+          "hours": 4.236,
+          "duration_source": "<a refstr=WITTROCK_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023AJ....166..232W/abstract target=ref>Wittrock et al. 2023</a>",
+          "period_error": 8e-05,
+          "epoch_error": 0.0019,
+          "source": "<a refstr=WITTROCK_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023AJ....166..232W/abstract target=ref>Wittrock et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.7346508491330213,
+          "center_error_minutes": -7115.112191563021,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.7353213626611901,
+          "center_error_minutes": -7076.381742135491,
+          "match": false
+        }
+      }
+    ]
+  },
+  {
+    "host": "HD 63433",
+    "comparisons": [
+      {
+        "name": "HD 63433 b",
+        "reference": {
+          "name": "HD 63433 b",
+          "period": 7.107939,
+          "epoch": 2342.928809999954,
+          "hours": 3.2441716,
+          "duration_source": "<a refstr=POLANSKI_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024ApJS..272...32P/abstract target=ref>Polanski et al. 2024</a>",
+          "period_error": 1.1e-05,
+          "epoch_error": 0.00047,
+          "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.36837170447614365,
+          "center_error_minutes": -247.8993295033537,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.36880256202128736,
+          "center_error_minutes": -243.48931632944314,
+          "match": false
+        }
+      },
+      {
+        "name": "HD 63433 c",
+        "reference": {
+          "name": "HD 63433 c",
+          "period": 20.543806,
+          "epoch": 2296.0230299998075,
+          "hours": 4.0722142,
+          "duration_source": "<a refstr=POLANSKI_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024ApJS..272...32P/abstract target=ref>Polanski et al. 2024</a>",
+          "period_error": 8.3e-06,
+          "epoch_error": 0.00013,
+          "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.5265579024284762,
+          "center_error_minutes": 11879.378910707597,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.5264088302872882,
+          "center_error_minutes": 11883.788923881508,
+          "match": false
+        }
+      },
+      {
+        "name": "HD 63433 d",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "HD 63935",
+    "comparisons": [
+      {
+        "name": "HD 63935 b",
+        "reference": null
+      },
+      {
+        "name": "HD 63935 c",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "HD 260655",
+    "comparisons": [
+      {
+        "name": "HD 260655 b",
+        "reference": null
+      },
+      {
+        "name": "HD 260655 c",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "TOI-1130",
+    "comparisons": [
+      {
+        "name": "TOI-1130 b",
+        "reference": {
+          "name": "TOI-1130 b",
+          "period": 4.077039,
+          "epoch": 1866.6751999999397,
+          "hours": 2.3,
+          "duration_source": "<a refstr=HUANG_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020ApJ...892L...7H/abstract target=ref>Huang et al. 2020</a>",
+          "period_error": 2.6e-05,
+          "epoch_error": 0.0013,
+          "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 1.0454849260481405,
+          "center_error_minutes": 24.046753540312764,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 1.0479369022738774,
+          "center_error_minutes": 14.371753540142507,
+          "match": false
+        }
+      },
+      {
+        "name": "TOI-1130 c",
+        "reference": {
+          "name": "TOI-1130 c",
+          "period": 8.3498494,
+          "epoch": 1841.601300000213,
+          "hours": 2.02,
+          "duration_source": "<a refstr=HUANG_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020ApJ...892L...7H/abstract target=ref>Huang et al. 2020</a>",
+          "period_error": 6e-06,
+          "epoch_error": 0.00013,
+          "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.0012368585461691728,
+          "center_error_minutes": 9.922369146543986,
+          "match": true
+        },
+        "refined": {
+          "relative_period_error": 3.9615072603971235e-05,
+          "center_error_minutes": 0.2473691463737282,
+          "match": true
+        }
+      }
+    ]
+  },
+  {
+    "host": "TOI-1238",
+    "comparisons": [
+      {
+        "name": "TOI-1238 b",
+        "reference": null
+      },
+      {
+        "name": "TOI-1238 c",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "TOI-1749",
+    "comparisons": [
+      {
+        "name": "TOI-1749 b",
+        "reference": null
+      },
+      {
+        "name": "TOI-1749 c",
+        "reference": null
+      },
+      {
+        "name": "TOI-1749 d",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "TOI-2096",
+    "comparisons": [
+      {
+        "name": "TOI-2096 b",
+        "reference": {
+          "name": "TOI-2096 b",
+          "period": 3.1190633,
+          "epoch": 2146.4585299999453,
+          "hours": 1.072,
+          "duration_source": "<a refstr=POZUELOS_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...672A..70P/abstract target=ref>Pozuelos et al. 2023</a>",
+          "period_error": 1e-05,
+          "epoch_error": 0.00041,
+          "source": "<a refstr=POZUELOS_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...672A..70P/abstract target=ref>Pozuelos et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.8676708058215068,
+          "center_error_minutes": -1429.4272944286845,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.8676748703313111,
+          "center_error_minutes": -1429.9932163932376,
+          "match": false
+        }
+      },
+      {
+        "name": "TOI-2096 c",
+        "reference": {
+          "name": "TOI-2096 c",
+          "period": 6.38784,
+          "epoch": 2147.4598300000653,
+          "hours": 1.354,
+          "duration_source": "<a refstr=POZUELOS_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...672A..70P/abstract target=ref>Pozuelos et al. 2023</a>",
+          "period_error": 1.2e-05,
+          "epoch_error": 0.00034,
+          "source": "<a refstr=POZUELOS_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...672A..70P/abstract target=ref>Pozuelos et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.9353861190823953,
+          "center_error_minutes": 3452.4964173985277,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.9353881037068322,
+          "center_error_minutes": 3451.9304954339746,
+          "match": false
+        }
+      }
+    ]
+  },
+  {
+    "host": "TOI-2076",
+    "comparisons": [
+      {
+        "name": "TOI-2076 b",
+        "reference": {
+          "name": "TOI-2076 b",
+          "period": 10.355489,
+          "epoch": 1805.8542499998584,
+          "hours": 3.2427741,
+          "duration_source": "<a refstr=POLANSKI_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024ApJS..272...32P/abstract target=ref>Polanski et al. 2024</a>",
+          "period_error": 3.2e-05,
+          "epoch_error": 0.00029,
+          "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.14118865921789747,
+          "center_error_minutes": 7171.93591212203,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.14389020669165076,
+          "center_error_minutes": 7177.550695109534,
+          "match": false
+        }
+      },
+      {
+        "name": "TOI-2076 c",
+        "reference": null
+      },
+      {
+        "name": "TOI-2076 d",
+        "reference": null
+      },
+      {
+        "name": "TOI-2076 e",
+        "reference": null
+      }
+    ]
+  },
+  {
+    "host": "TOI-451",
+    "comparisons": [
+      {
+        "name": "TOI-451 b",
+        "reference": {
+          "name": "TOI-451 b",
+          "period": 1.8587033,
+          "epoch": 3312.442700000014,
+          "hours": 2.059,
+          "duration_source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>",
+          "period_error": 1.14e-05,
+          "epoch_error": 0.009,
+          "source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.7914976408843911,
+          "center_error_minutes": 609.6545766502095,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.7914513349544802,
+          "center_error_minutes": 614.4882108328966,
+          "match": false
+        }
+      },
+      {
+        "name": "TOI-451 c",
+        "reference": {
+          "name": "TOI-451 c",
+          "period": 9.192463,
+          "epoch": 3314.6376000000164,
+          "hours": 3.461,
+          "duration_source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>",
+          "period_error": 1.7e-05,
+          "epoch_error": 0.0025,
+          "source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.9578411114686056,
+          "center_error_minutes": -5616.6671033529365,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.957831748473646,
+          "center_error_minutes": -5611.833469170249,
+          "match": false
+        }
+      },
+      {
+        "name": "TOI-451 d",
+        "reference": {
+          "name": "TOI-451 d",
+          "period": 16.364962,
+          "epoch": 3314.969399999827,
+          "hours": 4.094,
+          "duration_source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>",
+          "period_error": 1.5e-05,
+          "epoch_error": 0.0014,
+          "source": "<a refstr=BARRAGAN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.546ag087B/abstract target=ref>Barrag&aacute;n et al. 2026</a>"
+        },
+        "seed": {
+          "relative_period_error": 0.9763186726039469,
+          "center_error_minutes": -9671.829503080518,
+          "match": false
+        },
+        "refined": {
+          "relative_period_error": 0.976313413258723,
+          "center_error_minutes": -9666.995868897831,
+          "match": false
+        }
+      }
+    ]
+  }
+]
