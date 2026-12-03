@@ -37,3 +37,5 @@ The [independent observation supplement](reports/phase4/followup/README.md) adds
 The [repeat timing audit](reports/phase4/timing/README.md) identifies the TOI-270 companion signal and tests accumulated period error in all 14 repeat observations.
 
 The [TOI-270 companion-masking experiment](reports/phase4/toi270-mask/README.md) tests whether removing c reveals b in the blind search and reports which residual periods ranked first.
+
+The [two-companion masking experiment](reports/phase4/toi270-mask-cd/README.md) recovered TOI-270 b in sector 3 and in the combined observations after masking c and d. Sector 4 alone missed b.
