@@ -39,3 +39,9 @@ The [repeat timing audit](reports/phase4/timing/README.md) identifies the TOI-27
 The [TOI-270 companion-masking experiment](reports/phase4/toi270-mask/README.md) tests whether removing c reveals b in the blind search and reports which residual periods ranked first.
 
 The [two-companion masking experiment](reports/phase4/toi270-mask-cd/README.md) recovered TOI-270 b in sector 3 and in the combined observations after masking c and d. Sector 4 alone missed b.
+
+## Phase 6 multi-planet recovery
+
+The [fixed benchmark](reports/phase6/REPORT.md) compares blind and masked BLS, iterative masking, box subtraction, biweight detrending and masked TLS. It includes paired injections into real multi-planet light curves and frozen later-sector predictions. [Grant evidence](reports/phase6/GRANT.md) · [Reproduce the experiment](reports/phase6/REPLAY.md)
+
+Open [the research workstation](research/index.html) locally after cloning or downloading the repository. It includes interactive system and method selection, original and residual photometry, companion masks, periodograms, folded signals and injection results.
