@@ -1,0 +1,93 @@
+{
+  "later_digest": "b1b4edf47820ea421f1a4ea7118ac558c576c9bfec15ddd89fd15e05e255736a",
+  "reference": {
+    "name": "TOI-1130 b",
+    "period": 4.077039,
+    "epoch": 1866.6751999999397,
+    "hours": 2.3,
+    "duration_source": "<a refstr=HUANG_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020ApJ...892L...7H/abstract target=ref>Huang et al. 2020</a>",
+    "period_error": 2.6e-05,
+    "epoch_error": 0.0013,
+    "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+  },
+  "rows": [
+    {
+      "sectors": "27",
+      "arm": "unmasked",
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": -5846.88940645956,
+      "period_relative_error": 1.0454849260481405,
+      "truth_events": 5,
+      "matching_events": 1,
+      "aligns": false
+    },
+    {
+      "sectors": "67",
+      "arm": "unmasked",
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": -4211.875815316034,
+      "period_relative_error": 1.0472149848179542,
+      "truth_events": 4,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "27+67",
+      "arm": "unmasked",
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 1375.6603365580347,
+      "period_relative_error": 1.0479365700748144,
+      "truth_events": 9,
+      "matching_events": 1,
+      "aligns": false
+    },
+    {
+      "sectors": "27",
+      "arm": "masked",
+      "outcome": "recovered",
+      "direct_period_match": true,
+      "harmonic_factor": null,
+      "epoch_match": true,
+      "epoch_error_minutes": 23.00240255229255,
+      "period_relative_error": 0.0022552204849799473,
+      "truth_events": 4,
+      "matching_events": 4,
+      "aligns": true
+    },
+    {
+      "sectors": "67",
+      "arm": "masked",
+      "outcome": "epoch_mismatch",
+      "direct_period_match": true,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 603.0794539765152,
+      "period_relative_error": 0.0015491413011349264,
+      "truth_events": 4,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "27+67",
+      "arm": "masked",
+      "outcome": "epoch_mismatch",
+      "direct_period_match": true,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 659.3164236038936,
+      "period_relative_error": 0.0033551964591929107,
+      "truth_events": 8,
+      "matching_events": 4,
+      "aligns": false
+    }
+  ]
+}
