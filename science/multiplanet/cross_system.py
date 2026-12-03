@@ -85,16 +85,16 @@ def select(sectors):
                 status="fit" if len(winners)==2 else "no paired monotone fits")
 
 
-def train(host):
+def train(host, *, extractor=extraction, output=OUT):
     arms = {"blind": [], "tracked": []}
     for spec in host["training"]:
         lc = curve(spec)
-        blind = extraction(lc)
+        blind = extractor(lc)
         guided = blind
         if arms["blind"]:
             first = arms["blind"][0]
             guided = (dict(error="first-sector anchor unavailable", events=[]) if "error" in first
-                      else extraction(lc, periods(first)))
+                      else extractor(lc, periods(first)))
         arms["blind"].append(blind)
         arms["tracked"].append(guided)
     results = {}
@@ -110,7 +110,7 @@ def train(host):
             reasons.append("inconsistent blind peaks")
         result = dict(status=", ".join(reasons)) if reasons else select(sectors)
         results[arm] = dict(sectors=sectors, **result)
-    write_json(OUT/host["host"]/"fit.json", results)
+    write_json(output/host["host"]/"fit.json", results)
 
 
 def score(lc, centers, model, width):
@@ -133,8 +133,8 @@ def score(lc, centers, model, width):
                 depths_ppm=(np.array(depths)*1e6).tolist(), contrast=z, passes=z is not None and z>=3)
 
 
-def evaluate(host):
-    source = OUT/host["host"]/"fit.json"
+def evaluate(host, *, extractor=extraction, output=OUT):
+    source = output/host["host"]/"fit.json"
     fits = read(source)
     rows = []
     for spec in host["test"]:
@@ -145,7 +145,7 @@ def evaluate(host):
             if params["status"] != "fit":
                 continue
             train_periods = np.array([periods(s) for s in params["sectors"]])
-            local = extraction(lc, None if arm=="blind" else train_periods[0])
+            local = extractor(lc, None if arm=="blind" else train_periods[0])
             centers = [e["center"] for e in accepted(local)]
             aligned = "error" not in local and (arm=="tracked" or np.all(abs(periods(local)/train_periods.mean(axis=0)-1)<=.02))
             usable = len(centers)>=2 and aligned
@@ -153,7 +153,7 @@ def evaluate(host):
                        local=local, accepted_btjd=centers, models={
                            kind:score(lc, centers if usable else [], model, params["width"])
                            for kind, model in params["winners"].items()})
-    write_json(OUT/host["host"]/"test.json", dict(training_sha256=digest(source), rows=rows))
+    write_json(output/host["host"]/"test.json", dict(training_sha256=digest(source), rows=rows))
     return rows
 
 
