@@ -1,0 +1,5 @@
+# TOI-2096 archival repeat test
+
+Query public TESS SPOC two-minute target light curves for TIC 142748283. Select the highest processing version in each sector. Sectors 14, 20 and 21 trained the two clocks; sector 60 supplied the earlier repeat test. Score every other compatible sector after 21, including archival sectors before 60. Identify any additional sectors before the end of training separately. This is retrospective. The scope excludes FFI extractions and other cadences.
+
+Freeze the period-guided linear and modulated coefficients and training duration in the capped-mask fit (SHA-256 c06ed08c2f881cade271568bb4758c60f01c620fcff732f24a14c5501f2cdc1d). On original unmasked photometry use the existing preprocessing and repeat score, with at least three measurable windows and contrast ≥3 per sector. Report all sector/model scores, medians, window counts and insufficient coverage. Use sector 60 for an exact implementation check only. No BLS search, post-hoc phase adjustment, stacking or newly optimized period. Screening multiple correlated clocks and sectors does not establish planetary origin.
