@@ -1,0 +1,277 @@
+{
+  "manifest_digest": "bd14f93eebe84fa5584221129897ca0b920550ebb82b349d3ac12079e4d9995c",
+  "hosts": [
+    {
+      "host": "AU Mic",
+      "tic": 441420236,
+      "seed": {
+        "period_days": 5.004402727114449,
+        "duration_hours": 5.025,
+        "epoch_btjd": 1327.2741444126705,
+        "grid_step_days": 0.00639351762040663,
+        "score": 17.062346161570176,
+        "observed_events": 6
+      },
+      "reference_time_btjd": 1338.3985330345615,
+      "refined": {
+        "period_days": 4.991757049832381,
+        "epoch_btjd": 1327.3263319126704,
+        "power": 120270.61870451138,
+        "grid_count": 361,
+        "bounds_days": [
+          4.991615691873636,
+          5.017189762355263
+        ],
+        "baseline_days": 734.7024420134003,
+        "boundary": false,
+        "alternative": {
+          "period_days": 5.013479549660427,
+          "epoch_btjd": 1327.2321131626704,
+          "power": 105214.3508530358
+        }
+      }
+    },
+    {
+      "host": "HD 63433",
+      "tic": 130181866,
+      "seed": {
+        "period_days": 9.726302604742456,
+        "duration_hours": 3.5250000000000004,
+        "epoch_btjd": 1842.5825640830565,
+        "grid_step_days": 0.02560825233479669,
+        "score": 63.51690010936111,
+        "observed_events": 3
+      },
+      "reference_time_btjd": 1854.1462490048546,
+      "refined": {
+        "period_days": 9.729365113891028,
+        "epoch_btjd": 1842.5825640830565,
+        "power": 18934.461254920516,
+        "grid_count": 985,
+        "bounds_days": [
+          9.675086100072862,
+          9.777519109412049
+        ],
+        "baseline_days": 681.9324302005398,
+        "boundary": false,
+        "alternative": null
+      }
+    },
+    {
+      "host": "HD 63935",
+      "tic": 453211454,
+      "seed": {
+        "period_days": 9.049236184049745,
+        "duration_hours": 3.5250000000000004,
+        "epoch_btjd": 1494.4617483439333,
+        "grid_step_days": 0.025684620313385587,
+        "score": 24.126243283667808,
+        "observed_events": 2
+      },
+      "reference_time_btjd": 1503.0415348907259,
+      "refined": {
+        "period_days": 9.058830417921783,
+        "epoch_btjd": 1494.4467483439332,
+        "power": 897.9563494089841,
+        "grid_count": 1187,
+        "bounds_days": [
+          8.997866943422974,
+          9.100605424676516
+        ],
+        "baseline_days": 762.4285704336185,
+        "boundary": false,
+        "alternative": {
+          "period_days": 9.005324503953162,
+          "epoch_btjd": 1498.8456545939334,
+          "power": 163.42240348913415
+        }
+      }
+    },
+    {
+      "host": "HD 260655",
+      "tic": 307809773,
+      "seed": {
+        "period_days": 2.7683641603467053,
+        "duration_hours": 1.2750000000000001,
+        "epoch_btjd": 2475.7591967453754,
+        "grid_step_days": 0.002436110127535196,
+        "score": 19.15788248039744,
+        "observed_events": 8
+      },
+      "reference_time_btjd": 2487.189451241983,
+      "refined": {
+        "period_days": 2.7694468075822347,
+        "epoch_btjd": 2475.7532592453754,
+        "power": 665.427234403746,
+        "grid_count": 68,
+        "bounds_days": [
+          2.763491940091635,
+          2.7732363806017757
+        ],
+        "baseline_days": 50.272773867735395,
+        "boundary": false,
+        "alternative": null
+      }
+    },
+    {
+      "host": "TOI-1130",
+      "tic": 254113311,
+      "seed": {
+        "period_days": 8.339521817410384,
+        "duration_hours": 1.2750000000000001,
+        "epoch_btjd": 2042.0045761343426,
+        "grid_step_days": 0.026377979808116514,
+        "score": 92.47302443658772,
+        "observed_events": 2
+      },
+      "reference_time_btjd": 2045.6570852070595,
+      "refined": {
+        "period_days": 8.349518620109787,
+        "epoch_btjd": 2041.9978573843425,
+        "power": 14265.284459217122,
+        "grid_count": 5344,
+        "bounds_days": [
+          8.286765857794151,
+          8.392277777026617
+        ],
+        "baseline_days": 1114.468671887087,
+        "boundary": false,
+        "alternative": {
+          "period_days": 8.314822690480634,
+          "epoch_btjd": 2042.0191073843425,
+          "power": 2654.849256641763
+        }
+      }
+    },
+    {
+      "host": "TOI-1238",
+      "tic": 153951307,
+      "seed": {
+        "period_days": 3.294533778723012,
+        "duration_hours": 1.725,
+        "epoch_btjd": 1684.2908136452504,
+        "grid_step_days": 0.003207961373783874,
+        "score": 10.297668314784477,
+        "observed_events": 8
+      },
+      "reference_time_btjd": 1695.6182289369178,
+      "refined": {
+        "period_days": 3.2944087282917125,
+        "epoch_btjd": 1684.2897198952503,
+        "power": 108.82417260456049,
+        "grid_count": 58,
+        "bounds_days": [
+          3.288117855975444,
+          3.3009497014705795
+        ],
+        "baseline_days": 52.223515192214336,
+        "boundary": false,
+        "alternative": null
+      }
+    },
+    {
+      "host": "TOI-1749",
+      "tic": 233602827,
+      "seed": {
+        "period_days": 0.35,
+        "duration_hours": 6.0,
+        "epoch_btjd": 1683.5605455839075,
+        "grid_step_days": 3.1862802470139506e-05,
+        "score": 5.234559880996584,
+        "observed_events": 74
+      },
+      "reference_time_btjd": 1696.3439558285688,
+      "refined": {
+        "period_days": 0.35006372560494026,
+        "epoch_btjd": 1683.5792955839074,
+        "power": 35.343347431953084,
+        "grid_count": 3,
+        "bounds_days": [
+          0.3499362743950597,
+          0.35006372560494026
+        ],
+        "baseline_days": 50.12655835332339,
+        "boundary": true,
+        "alternative": null
+      }
+    },
+    {
+      "host": "TOI-2096",
+      "tic": 142748283,
+      "seed": {
+        "period_days": 0.4127431330807117,
+        "duration_hours": 6.0,
+        "epoch_btjd": 1683.5257198310899,
+        "grid_step_days": 4.430589841819543e-05,
+        "score": 5.515718774731221,
+        "observed_events": 63
+      },
+      "reference_time_btjd": 1696.341079743644,
+      "refined": {
+        "period_days": 0.4127304556173489,
+        "epoch_btjd": 1683.5257198310899,
+        "power": 20.386744907921685,
+        "grid_count": 8,
+        "bounds_days": [
+          0.4126545212838753,
+          0.4128317448775481
+        ],
+        "baseline_days": 185.4742986730198,
+        "boundary": false,
+        "alternative": null
+      }
+    },
+    {
+      "host": "TOI-2076",
+      "tic": 27491137,
+      "seed": {
+        "period_days": 8.893411392544314,
+        "duration_hours": 3.5250000000000004,
+        "epoch_btjd": 1739.8084156573989,
+        "grid_step_days": 0.02603283135736767,
+        "score": 16.350485297033057,
+        "observed_events": 3
+      },
+      "reference_time_btjd": 1751.7586540733803,
+      "refined": {
+        "period_days": 8.865435547396885,
+        "epoch_btjd": 1739.8402906573988,
+        "power": 1294.698604243811,
+        "grid_count": 348,
+        "bounds_days": [
+          8.841345729829579,
+          8.94547705525905
+        ],
+        "baseline_days": 216.22767038179836,
+        "boundary": false,
+        "alternative": null
+      }
+    },
+    {
+      "host": "TOI-451",
+      "tic": 257605131,
+      "seed": {
+        "period_days": 0.38754402294596724,
+        "duration_hours": 6.0,
+        "epoch_btjd": 1411.1680048389064,
+        "grid_step_days": 4.3034492367532984e-05,
+        "score": 11.269808128888231,
+        "observed_events": 55
+      },
+      "reference_time_btjd": 1426.1744502691365,
+      "refined": {
+        "period_days": 0.3876300919307023,
+        "epoch_btjd": 1411.1680048389064,
+        "power": 54.14115673568945,
+        "grid_count": 3,
+        "bounds_days": [
+          0.38745795396123217,
+          0.3876300919307023
+        ],
+        "baseline_days": 52.81224830913311,
+        "boundary": true,
+        "alternative": null
+      }
+    }
+  ]
+}
