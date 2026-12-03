@@ -1,0 +1,21 @@
+host,arm,later_sectors,scored,status,linear_mae_minutes,linear_passes,modulated_mae_minutes,modulated_passes
+HD 63433,blind,1,0,"fewer than two training centers, inconsistent blind peaks",,0,,0
+HD 63433,tracked,1,0,fewer than two training centers,,0,,0
+HD 63935,blind,1,0,inconsistent blind peaks,,0,,0
+HD 63935,tracked,1,1,scored,153.2015573929413,0,150.46025358714397,0
+HD 260655,blind,1,1,scored,44.854544624104165,0,43.926969206513604,0
+HD 260655,tracked,1,1,scored,51.90147875553521,0,49.3274864963314,0
+TOI-1238,blind,1,0,inconsistent blind peaks,,0,,0
+TOI-1238,tracked,1,1,scored,153.93441191071093,0,154.28557130603568,0
+TOI-1749,blind,1,0,training extraction unavailable,,0,,0
+TOI-1749,tracked,1,0,training extraction unavailable,,0,,0
+TOI-2096,blind,1,0,training extraction unavailable,,0,,0
+TOI-2096,tracked,1,0,training extraction unavailable,,0,,0
+TOI-2076,blind,1,0,"fewer than two training centers, inconsistent blind peaks",,0,,0
+TOI-2076,tracked,1,0,fewer than two training centers,,0,,0
+TOI-451,blind,1,0,training extraction unavailable,,0,,0
+TOI-451,tracked,1,0,training extraction unavailable,,0,,0
+TOI-561,blind,2,0,training extraction unavailable,,0,,0
+TOI-561,tracked,2,0,training extraction unavailable,,0,,0
+TOI-776,blind,3,0,"fewer than two training centers, inconsistent blind peaks",,0,,0
+TOI-776,tracked,3,3,scored,165.11902352790128,0,169.68933319216276,0

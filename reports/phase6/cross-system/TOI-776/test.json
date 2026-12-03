@@ -1,0 +1,2107 @@
+{
+  "training_sha256": "a5644a42e7b2528d8819d9142fcdee7dcfc8b5e68715053a2eb841dbfce173a9",
+  "rows": [
+    {
+      "host": "TOI-776",
+      "sector": 90,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "TOI-776",
+      "sector": 90,
+      "arm": "tracked",
+      "status": "scored",
+      "local": {
+        "strong": {
+          "period_days": 8.244790395411213,
+          "epoch_btjd": 3748.521642043106,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.0008035424561305312,
+          "depth_formal_error_fraction": 5.5900396985860475e-05,
+          "power_log_likelihood_improvement": 104.92358141068381,
+          "depth_snr": 14.374539349582443,
+          "minimum_tested_period_days": 8.072629221203906,
+          "maximum_tested_period_days": 8.402124291457126,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 4,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 3748.521642043106,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 3756.7664324385173,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 3765.0112228339285,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 3773.2560132293397,
+              "in_transit_cadences": 75
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "residual": {
+          "period_days": 0.5785304109814404,
+          "epoch_btjd": 3747.2060170431064,
+          "duration_hours": 1.725,
+          "depth_fraction": 9.115960017137718e-05,
+          "depth_formal_error_fraction": 2.0767592052644035e-05,
+          "power_log_likelihood_improvement": 11.070504188567556,
+          "depth_snr": 4.389512271826967,
+          "minimum_tested_period_days": 0.5701526576446214,
+          "maximum_tested_period_days": 0.5934241946913408,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 49,
+          "observed_events": 47,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 3747.2060170431064,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 3747.7845474540877,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 3748.363077865069,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 3748.941608276051,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 4,
+              "center_btjd": 3749.520138687032,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 5,
+              "center_btjd": 3750.0986690980135,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 6,
+              "center_btjd": 3750.677199508995,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 7,
+              "center_btjd": 3751.2557299199766,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 8,
+              "center_btjd": 3751.834260330958,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 9,
+              "center_btjd": 3752.4127907419393,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 10,
+              "center_btjd": 3752.9913211529206,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 11,
+              "center_btjd": 3753.5698515639024,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 12,
+              "center_btjd": 3754.1483819748837,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 13,
+              "center_btjd": 3754.726912385865,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 14,
+              "center_btjd": 3755.3054427968464,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 15,
+              "center_btjd": 3755.883973207828,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 16,
+              "center_btjd": 3756.4625036188095,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 17,
+              "center_btjd": 3757.041034029791,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 18,
+              "center_btjd": 3757.619564440772,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 19,
+              "center_btjd": 3758.198094851754,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 20,
+              "center_btjd": 3758.7766252627353,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 21,
+              "center_btjd": 3759.3551556737166,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 22,
+              "center_btjd": 3759.933686084698,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 23,
+              "center_btjd": 3760.5122164956797,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 24,
+              "center_btjd": 3761.090746906661,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 25,
+              "center_btjd": 3761.6692773176424,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 26,
+              "center_btjd": 3762.2478077286237,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 27,
+              "center_btjd": 3762.8263381396055,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 28,
+              "center_btjd": 3763.404868550587,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 29,
+              "center_btjd": 3763.983398961568,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 30,
+              "center_btjd": 3764.5619293725495,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 31,
+              "center_btjd": 3765.1404597835312,
+              "in_transit_cadences": 44
+            },
+            {
+              "cycle": 32,
+              "center_btjd": 3765.7189901945126,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 33,
+              "center_btjd": 3766.297520605494,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 34,
+              "center_btjd": 3766.8760510164752,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 35,
+              "center_btjd": 3767.454581427457,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 36,
+              "center_btjd": 3768.0331118384383,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 37,
+              "center_btjd": 3768.6116422494197,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 38,
+              "center_btjd": 3769.190172660401,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 39,
+              "center_btjd": 3769.7687030713823,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 40,
+              "center_btjd": 3770.347233482364,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 41,
+              "center_btjd": 3770.9257638933454,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 42,
+              "center_btjd": 3771.504294304327,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 43,
+              "center_btjd": 3772.082824715308,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 44,
+              "center_btjd": 3772.66135512629,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 45,
+              "center_btjd": 3773.239885537271,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 46,
+              "center_btjd": 3773.8184159482526,
+              "in_transit_cadences": 51
+            },
+            {
+              "cycle": 47,
+              "center_btjd": 3774.396946359234,
+              "in_transit_cadences": 52
+            },
+            {
+              "cycle": 48,
+              "center_btjd": 3774.9754767702157,
+              "in_transit_cadences": 50
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 1,
+            "status": "accepted",
+            "center": 3747.7789918985322,
+            "depth_ppm": 259.3619091916873
+          },
+          {
+            "cycle": 2,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 3,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 4,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 5,
+            "status": "accepted",
+            "center": 3750.0972802091246,
+            "depth_ppm": 1044.716557073305
+          },
+          {
+            "cycle": 6,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 7,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 8,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 9,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 10,
+            "status": "accepted",
+            "center": 3753.0177100418096,
+            "depth_ppm": 332.159547786214
+          },
+          {
+            "cycle": 11,
+            "status": "accepted",
+            "center": 3753.5601293416803,
+            "depth_ppm": 416.84526274882967
+          },
+          {
+            "cycle": 12,
+            "status": "accepted",
+            "center": 3754.156715308217,
+            "depth_ppm": 258.2263791724789
+          },
+          {
+            "cycle": 13,
+            "status": "accepted",
+            "center": 3754.7116346080875,
+            "depth_ppm": 111.875502129332
+          },
+          {
+            "cycle": 14,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 15,
+            "status": "accepted",
+            "center": 3755.8811954300504,
+            "depth_ppm": 389.0942078002283
+          },
+          {
+            "cycle": 16,
+            "status": "accepted",
+            "center": 3756.476392507698,
+            "depth_ppm": 592.063282989968
+          },
+          {
+            "cycle": 17,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 18,
+            "status": "accepted",
+            "center": 3757.5890088852166,
+            "depth_ppm": 262.5470680309445
+          },
+          {
+            "cycle": 19,
+            "status": "accepted",
+            "center": 3758.1911504073096,
+            "depth_ppm": 65.62395600858385
+          },
+          {
+            "cycle": 20,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 21,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 22,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 23,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 24,
+            "status": "accepted",
+            "center": 3761.0588024622166,
+            "depth_ppm": 384.386944909775
+          },
+          {
+            "cycle": 25,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 26,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 27,
+            "status": "accepted",
+            "center": 3762.8180048062723,
+            "depth_ppm": 119.58519324421187
+          },
+          {
+            "cycle": 28,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 29,
+            "status": "accepted",
+            "center": 3763.9778434060127,
+            "depth_ppm": 403.42099969384054
+          },
+          {
+            "cycle": 30,
+            "status": "accepted",
+            "center": 3764.528596039216,
+            "depth_ppm": 181.73402612773486
+          },
+          {
+            "cycle": 31,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 32,
+            "status": "accepted",
+            "center": 3765.7453790834015,
+            "depth_ppm": 1395.5793092527942
+          },
+          {
+            "cycle": 33,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 34,
+            "status": "accepted",
+            "center": 3766.869106572031,
+            "depth_ppm": 221.60464802962622
+          },
+          {
+            "cycle": 35,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 36,
+            "status": "accepted",
+            "center": 3768.0206118384385,
+            "depth_ppm": 184.57050436102716
+          },
+          {
+            "cycle": 37,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 38,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 39,
+            "status": "accepted",
+            "center": 3769.7950919602713,
+            "depth_ppm": 204.85085648105934
+          },
+          {
+            "cycle": 40,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 41,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 42,
+            "status": "accepted",
+            "center": 3771.4806831932156,
+            "depth_ppm": 284.7916202746738
+          },
+          {
+            "cycle": 43,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 44,
+            "status": "accepted",
+            "center": 3772.66135512629,
+            "depth_ppm": 247.16982206974777
+          },
+          {
+            "cycle": 45,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 46,
+            "status": "accepted",
+            "center": 3773.815638170475,
+            "depth_ppm": 438.0713743555446
+          },
+          {
+            "cycle": 47,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 48,
+            "status": "coverage, boundary or depth rejection"
+          }
+        ]
+      },
+      "accepted_btjd": [
+        3747.7789918985322,
+        3750.0972802091246,
+        3753.0177100418096,
+        3753.5601293416803,
+        3754.156715308217,
+        3754.7116346080875,
+        3755.8811954300504,
+        3756.476392507698,
+        3757.5890088852166,
+        3758.1911504073096,
+        3761.0588024622166,
+        3762.8180048062723,
+        3763.9778434060127,
+        3764.528596039216,
+        3765.7453790834015,
+        3766.869106572031,
+        3768.0206118384385,
+        3769.7950919602713,
+        3771.4806831932156,
+        3772.66135512629,
+        3773.815638170475
+      ],
+      "models": {
+        "linear": {
+          "nearest_btjd": [
+            3747.8254989651105,
+            3750.1407498798953,
+            3753.0348135233753,
+            3753.613626252072,
+            3754.192438980768,
+            3754.771251709464,
+            3755.928877166856,
+            3756.507689895552,
+            3757.665315352944,
+            3758.244128081641,
+            3761.138191725121,
+            3762.87462991121,
+            3764.032255368602,
+            3764.611068097298,
+            3765.76869355469,
+            3766.926319012082,
+            3768.083944469475,
+            3769.8203826555628,
+            3771.5568208416516,
+            3772.7144462990436,
+            3773.8720717564356
+          ],
+          "signed_minutes": [
+            -66.97017587262962,
+            -62.596325909835286,
+            -24.629013454687083,
+            -77.03555096435593,
+            -51.44208847385016,
+            -85.84862598247128,
+            -68.66170100031013,
+            -45.068238509775256,
+            -109.88131352773053,
+            -76.28785103734117,
+            -114.3205385823967,
+            -81.5401511102391,
+            -78.35322612852906,
+            -118.7597636377177,
+            -33.57283865523641,
+            -82.38591367342451,
+            -91.19898869219469,
+            -36.418601219702396,
+            -109.6382137479668,
+            -76.45128876538365,
+            -81.2643637835572
+          ],
+          "mae_minutes": 74.8726082252064,
+          "depths_ppm": [
+            -180.42417668828747,
+            45.228351062465144,
+            107.721355052659,
+            134.4140302648178,
+            532.8123577351685,
+            -121.79251884658626,
+            78.63686760900546,
+            125.47258891215662,
+            72.21710708082973,
+            -26.231383367214534,
+            -96.80500706843453,
+            121.82731946486226,
+            2.3481276468784174,
+            -85.60603555896051,
+            -72.79874945431698,
+            -279.88511623022737,
+            -58.410329497493585,
+            -4.118199634306485,
+            -57.565504204548645,
+            9.016956912466512,
+            -47.22277059654445,
+            155.83984129730055,
+            296.4230737467766,
+            -145.71048825628986,
+            11.068693112181727,
+            11.710004313991718,
+            -19.586565255913513,
+            -16.70270680587116,
+            -228.07923812906415,
+            -107.78606941574952,
+            500.93056487088285,
+            49.46739147637658,
+            35.56030352258599,
+            -53.15738498401501,
+            73.79950860930684,
+            -205.73984278438041,
+            -152.84745344890104,
+            55.80193885978968,
+            -34.40433853929559,
+            52.62219106949573,
+            -74.69005098281744,
+            -59.6497756124581,
+            522.4294897515636,
+            16.17922738406108,
+            81.76681987659418
+          ],
+          "contrast": 0.07264404909007671,
+          "passes": false
+        },
+        "modulated": {
+          "nearest_btjd": [
+            3747.818088143871,
+            3750.1525682981055,
+            3753.0561550756497,
+            3753.63812708356,
+            3754.2062427282135,
+            3754.7683020252443,
+            3755.9186222952494,
+            3756.5122123582314,
+            3757.6902495852796,
+            3758.2598200314383,
+            3761.1567139415006,
+            3762.8757140379657,
+            3764.019891225814,
+            3764.6114401378027,
+            3765.7938111252206,
+            3766.929509971123,
+            3768.0708339453386,
+            3769.8452484207514,
+            3771.547085538,
+            3772.7109088958987,
+            3773.89646003395
+          ],
+          "signed_minutes": [
+            -56.298593288011034,
+            -79.61484813247807,
+            -55.36084872983338,
+            -112.31674830676639,
+            -71.31948479509447,
+            -81.6010807058774,
+            -53.89468588655291,
+            -51.58058476787119,
+            -145.78660809078428,
+            -98.88425874531094,
+            -140.9925301689509,
+            -83.10129363861051,
+            -60.548860513663385,
+            -119.29550196458877,
+            -69.74214021945954,
+            -86.9808946926787,
+            -72.31983393605333,
+            -72.22530309139984,
+            -95.61937648948515,
+            -71.35742823666078,
+            -116.3834834042791
+          ],
+          "mae_minutes": 85.48687560973381,
+          "depths_ppm": [
+            -216.1062705534622,
+            137.78123059449143,
+            118.38829231924919,
+            -25.653819800464106,
+            519.4700988042645,
+            -104.28145744800776,
+            1.8489941795429843,
+            160.15390067525283,
+            82.62558228455674,
+            39.54264336758495,
+            113.39855938641286,
+            79.37325815920993,
+            37.18468353919313,
+            -40.02136669667422,
+            -86.70186483661357,
+            -246.44609954693752,
+            -18.498556737855942,
+            58.552183867632834,
+            -58.04492385985682,
+            0.19778683668647545,
+            -68.71090858329154,
+            104.4934440381784,
+            327.31185865952915,
+            -139.47868042163412,
+            11.067690984578604,
+            2.2288536272174753,
+            14.104971534978361,
+            54.336400091559156,
+            -219.20740981218324,
+            -157.63889004394292,
+            352.85315532695984,
+            -90.20181384511439,
+            23.32728581411203,
+            -110.00725869481087,
+            74.32785528804774,
+            -200.4723405704123,
+            -158.65279186755288,
+            79.57030692251621,
+            -29.251650674022578,
+            45.967669756175056,
+            -115.98377942756422,
+            -57.03532825718227,
+            538.9157558015611,
+            42.078247781129896,
+            275.190081621024
+          ],
+          "contrast": 0.3457442055561566,
+          "passes": false
+        }
+      }
+    },
+    {
+      "host": "TOI-776",
+      "sector": 100,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "TOI-776",
+      "sector": 100,
+      "arm": "tracked",
+      "status": "scored",
+      "local": {
+        "strong": {
+          "period_days": 8.16324036552354,
+          "epoch_btjd": 4078.3790373711895,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.000847900090258199,
+          "depth_formal_error_fraction": 7.824854264636477e-05,
+          "power_log_likelihood_improvement": 59.25407872595051,
+          "depth_snr": 10.835985714011125,
+          "minimum_tested_period_days": 8.072629221203906,
+          "maximum_tested_period_days": 8.402124291457126,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 2,
+          "passes_event_coverage": false,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 4078.3790373711895,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 4086.542277736713,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 4094.7055181022365,
+              "in_transit_cadences": 74
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "residual": {
+          "period_days": 0.5715489498674245,
+          "epoch_btjd": 4074.3368498711893,
+          "duration_hours": 6.0,
+          "depth_fraction": 6.283440539795455e-05,
+          "depth_formal_error_fraction": 1.5200760764080113e-05,
+          "power_log_likelihood_improvement": 15.149034831760888,
+          "depth_snr": 4.133635570821841,
+          "minimum_tested_period_days": 0.5701526576446214,
+          "maximum_tested_period_days": 0.5934241946913408,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 44,
+          "observed_events": 42,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 4074.3368498711893,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 4074.908398821057,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 4075.4799477709244,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 4076.0514967207914,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 4,
+              "center_btjd": 4076.623045670659,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 5,
+              "center_btjd": 4077.1945946205265,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 6,
+              "center_btjd": 4077.766143570394,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 7,
+              "center_btjd": 4078.3376925202615,
+              "in_transit_cadences": 46
+            },
+            {
+              "cycle": 8,
+              "center_btjd": 4078.9092414701286,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 9,
+              "center_btjd": 4079.480790419996,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 10,
+              "center_btjd": 4080.0523393698636,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 11,
+              "center_btjd": 4080.623888319731,
+              "in_transit_cadences": 155
+            },
+            {
+              "cycle": 12,
+              "center_btjd": 4081.195437269598,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 13,
+              "center_btjd": 4081.7669862194657,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 14,
+              "center_btjd": 4082.338535169333,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 15,
+              "center_btjd": 4082.9100841192007,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 16,
+              "center_btjd": 4083.4816330690683,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 17,
+              "center_btjd": 4084.0531820189353,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 18,
+              "center_btjd": 4084.624730968803,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 19,
+              "center_btjd": 4085.1962799186704,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 20,
+              "center_btjd": 4085.767828868538,
+              "in_transit_cadences": 83
+            },
+            {
+              "cycle": 21,
+              "center_btjd": 4086.3393778184054,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 22,
+              "center_btjd": 4086.9109267682725,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 23,
+              "center_btjd": 4087.48247571814,
+              "in_transit_cadences": 83
+            },
+            {
+              "cycle": 24,
+              "center_btjd": 4088.0540246680075,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 25,
+              "center_btjd": 4088.625573617875,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 26,
+              "center_btjd": 4089.1971225677426,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 27,
+              "center_btjd": 4089.7686715176096,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 28,
+              "center_btjd": 4090.340220467477,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 29,
+              "center_btjd": 4090.9117694173447,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 30,
+              "center_btjd": 4091.483318367212,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 31,
+              "center_btjd": 4092.0548673170797,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 32,
+              "center_btjd": 4092.6264162669468,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 33,
+              "center_btjd": 4093.1979652168143,
+              "in_transit_cadences": 135
+            },
+            {
+              "cycle": 34,
+              "center_btjd": 4093.769514166682,
+              "in_transit_cadences": 87
+            },
+            {
+              "cycle": 35,
+              "center_btjd": 4094.3410631165493,
+              "in_transit_cadences": 101
+            },
+            {
+              "cycle": 36,
+              "center_btjd": 4094.9126120664164,
+              "in_transit_cadences": 165
+            },
+            {
+              "cycle": 37,
+              "center_btjd": 4095.484161016284,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 38,
+              "center_btjd": 4096.055709966152,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 39,
+              "center_btjd": 4096.627258916019,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 40,
+              "center_btjd": 4097.198807865886,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 41,
+              "center_btjd": 4097.770356815754,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 42,
+              "center_btjd": 4098.341905765621,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 43,
+              "center_btjd": 4098.913454715488,
+              "in_transit_cadences": 180
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "accepted",
+            "center": 4074.3326832045227,
+            "depth_ppm": 273.47510440521285
+          },
+          {
+            "cycle": 1,
+            "status": "accepted",
+            "center": 4074.79173215439,
+            "depth_ppm": 136.65157209732774
+          },
+          {
+            "cycle": 2,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 3,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 4,
+            "status": "accepted",
+            "center": 4076.507767892881,
+            "depth_ppm": 202.19689055743177
+          },
+          {
+            "cycle": 5,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 6,
+            "status": "accepted",
+            "center": 4077.838365792616,
+            "depth_ppm": 98.86071159584239
+          },
+          {
+            "cycle": 7,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 8,
+            "status": "accepted",
+            "center": 4079.0078525812396,
+            "depth_ppm": 621.6660073162352
+          },
+          {
+            "cycle": 9,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 10,
+            "status": "accepted",
+            "center": 4080.1703949254193,
+            "depth_ppm": 94.97349156433201
+          },
+          {
+            "cycle": 11,
+            "status": "accepted",
+            "center": 4080.6197216530645,
+            "depth_ppm": 116.61061474277236
+          },
+          {
+            "cycle": 12,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 13,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 14,
+            "status": "accepted",
+            "center": 4082.291312947111,
+            "depth_ppm": 286.0572283549528
+          },
+          {
+            "cycle": 15,
+            "status": "accepted",
+            "center": 4082.9267507858676,
+            "depth_ppm": 210.9379812182062
+          },
+          {
+            "cycle": 16,
+            "status": "accepted",
+            "center": 4083.5024664024018,
+            "depth_ppm": 241.5267003219127
+          },
+          {
+            "cycle": 17,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 18,
+            "status": "accepted",
+            "center": 4084.6413976354697,
+            "depth_ppm": 235.95937892420173
+          },
+          {
+            "cycle": 19,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 20,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 21,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 22,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 23,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 24,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 25,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 26,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 27,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 28,
+            "status": "accepted",
+            "center": 4090.269387134144,
+            "depth_ppm": 138.06432592368645
+          },
+          {
+            "cycle": 29,
+            "status": "accepted",
+            "center": 4090.9867694173445,
+            "depth_ppm": 189.0077628414565
+          },
+          {
+            "cycle": 30,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 31,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 32,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 33,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 34,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 35,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 36,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 37,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 38,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 39,
+            "status": "accepted",
+            "center": 4096.643925582685,
+            "depth_ppm": 210.61528326565457
+          },
+          {
+            "cycle": 40,
+            "status": "accepted",
+            "center": 4097.137696754775,
+            "depth_ppm": 160.2412593336956
+          },
+          {
+            "cycle": 41,
+            "status": "accepted",
+            "center": 4097.730079037976,
+            "depth_ppm": 231.1939175522704
+          },
+          {
+            "cycle": 42,
+            "status": "accepted",
+            "center": 4098.31829465451,
+            "depth_ppm": 236.2665595313965
+          },
+          {
+            "cycle": 43,
+            "status": "accepted",
+            "center": 4098.952343604377,
+            "depth_ppm": 374.12303628211305
+          }
+        ]
+      },
+      "accepted_btjd": [
+        4074.3326832045227,
+        4074.79173215439,
+        4076.507767892881,
+        4077.838365792616,
+        4079.0078525812396,
+        4080.1703949254193,
+        4080.6197216530645,
+        4082.291312947111,
+        4082.9267507858676,
+        4083.5024664024018,
+        4084.6413976354697,
+        4090.269387134144,
+        4090.9867694173445,
+        4096.643925582685,
+        4097.137696754775,
+        4097.730079037976,
+        4098.31829465451,
+        4098.952343604377
+      ],
+      "models": {
+        "linear": {
+          "nearest_btjd": [
+            4074.275877949717,
+            4074.854690678413,
+            4076.591128864502,
+            4077.748754321894,
+            4078.906379779286,
+            4080.064005236678,
+            4080.642817965374,
+            4082.379256151463,
+            4082.958068880159,
+            4083.536881608855,
+            4084.694507066247,
+            4090.4826343532086,
+            4091.0614470819046,
+            4096.849574368865,
+            4096.849574368865,
+            4098.007199826257,
+            4098.586012554953,
+            4099.16482528365
+          ],
+          "signed_minutes": [
+            81.79956692001724,
+            -90.66027459324687,
+            -120.039799134247,
+            129.04051783974865,
+            146.12083481319132,
+            153.20115178743436,
+            -33.25868972562603,
+            -126.63821426700451,
+            -45.09805577938096,
+            -49.55789729247044,
+            -76.47758031904232,
+            -307.07599545312405,
+            -107.53583696656278,
+            -296.1342520992912,
+            414.8962357096025,
+            -399.05393512541195,
+            -385.51377663810854,
+            -305.9736181530752
+          ],
+          "mae_minutes": 181.55979070092144,
+          "depths_ppm": [
+            167.10566719080333,
+            146.18206242922315,
+            103.59108879387513,
+            100.29126601951432,
+            -24.40952898297155,
+            86.3765545782158,
+            -8.119066889689108,
+            348.0254629101287,
+            -54.584442156890844,
+            222.77525844782707,
+            83.32142559464017,
+            -152.4027875667855,
+            115.38377457620541,
+            -221.9209395130095,
+            118.42531059458317,
+            72.72525553947418,
+            135.83432433361685,
+            164.71860992006702,
+            89.07535657631804,
+            -283.15278409030145,
+            -10.96644244247269,
+            111.7374808037308,
+            133.15674710312476,
+            -273.8036602232263,
+            77.41980965758621,
+            263.54328776700964,
+            -77.07467703688131,
+            -32.04263043687927,
+            78.66869901507201,
+            -63.78150260000215,
+            -627.9677858656019,
+            -317.12470453415517,
+            263.5805920911949,
+            -46.92767707270562,
+            -101.13228018582276,
+            -52.48808165247976,
+            -155.12215278346008,
+            -87.34910699925713
+          ],
+          "contrast": 1.9663779300049125,
+          "passes": false
+        },
+        "modulated": {
+          "nearest_btjd": [
+            4074.291114552978,
+            4074.8805718993644,
+            4076.5835263560793,
+            4077.745382034664,
+            4078.931648652011,
+            4080.074040965267,
+            4080.6367493823627,
+            4082.390522654331,
+            4082.982510295424,
+            4083.5617005137474,
+            4084.6901237579514,
+            4090.489726423115,
+            4091.083630151404,
+            4096.850952494162,
+            4097.417267170858,
+            4097.996753453972,
+            4098.5889221037105,
+            4099.1840383681
+          ],
+          "signed_minutes": [
+            59.85885822454293,
+            -127.92923276312649,
+            -109.09218700558995,
+            133.89661145083664,
+            109.73365808909875,
+            138.7497026190249,
+            -24.51993018941721,
+            -142.8619783972681,
+            -80.29369376141403,
+            -85.2971203377092,
+            -70.16561637356062,
+            -317.28857611822605,
+            -139.47945704589074,
+            -298.11875252620666,
+            -402.58139916026266,
+            -384.01115903427126,
+            -389.70352684831596,
+            -333.6404597607907
+          ],
+          "mae_minutes": 185.95677331697516,
+          "depths_ppm": [
+            203.07370246586132,
+            162.50129900852173,
+            58.058227321855504,
+            74.50705209133268,
+            -11.571021655942815,
+            148.99573055282556,
+            -24.46287952784232,
+            282.59990118773004,
+            138.78306355774583,
+            70.68009604760394,
+            173.20642577833834,
+            -181.72324588605625,
+            75.57970869886965,
+            -187.95478967692515,
+            69.59086963032047,
+            96.57735645496324,
+            119.7271133810407,
+            176.8442315031038,
+            109.82181004226544,
+            -268.05011439712257,
+            59.965411486673226,
+            108.81183494237945,
+            205.45164183516374,
+            -244.15702292901466,
+            55.23157700970671,
+            300.83063473895777,
+            -106.11558177342495,
+            -18.287278068629398,
+            82.72682038878986,
+            -49.02126745276458,
+            136.90731179938354,
+            -635.7509193044564,
+            -172.0580172630548,
+            150.69803375034053,
+            29.159377472387504,
+            -100.6055824803731,
+            -52.14763291783164,
+            -141.06899054422416,
+            -89.7727323030395
+          ],
+          "contrast": 1.9651451001886695,
+          "passes": false
+        }
+      }
+    },
+    {
+      "host": "TOI-776",
+      "sector": 101,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "TOI-776",
+      "sector": 101,
+      "arm": "tracked",
+      "status": "scored",
+      "local": {
+        "strong": {
+          "period_days": 8.249732821465011,
+          "epoch_btjd": 4103.122365526442,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.0009080200908989639,
+          "depth_formal_error_fraction": 6.020326689176428e-05,
+          "power_log_likelihood_improvement": 115.40840469279915,
+          "depth_snr": 15.082571723747764,
+          "minimum_tested_period_days": 8.072629221203906,
+          "maximum_tested_period_days": 8.402124291457126,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 3,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 4103.122365526442,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 4111.372098347907,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 4119.621831169372,
+              "in_transit_cadences": 72
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "residual": {
+          "period_days": 0.5704435518577055,
+          "epoch_btjd": 4101.231740526442,
+          "duration_hours": 5.025,
+          "depth_fraction": 6.63955008069996e-05,
+          "depth_formal_error_fraction": 1.5089131410237727e-05,
+          "power_log_likelihood_improvement": 15.387298865148157,
+          "depth_snr": 4.400220198357563,
+          "minimum_tested_period_days": 0.5701526576446214,
+          "maximum_tested_period_days": 0.5934241946913408,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 42,
+          "observed_events": 38,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 4101.231740526442,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 4101.802184078299,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 4102.372627630158,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 4102.943071182015,
+              "in_transit_cadences": 130
+            },
+            {
+              "cycle": 4,
+              "center_btjd": 4103.513514733873,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 5,
+              "center_btjd": 4104.083958285731,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 6,
+              "center_btjd": 4104.654401837588,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 7,
+              "center_btjd": 4105.224845389446,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 8,
+              "center_btjd": 4105.795288941304,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 9,
+              "center_btjd": 4106.365732493161,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 10,
+              "center_btjd": 4106.936176045019,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 11,
+              "center_btjd": 4107.506619596877,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 12,
+              "center_btjd": 4108.077063148735,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 13,
+              "center_btjd": 4108.647506700592,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 14,
+              "center_btjd": 4109.21795025245,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 15,
+              "center_btjd": 4109.788393804308,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 16,
+              "center_btjd": 4110.358837356165,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 17,
+              "center_btjd": 4110.929280908023,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 18,
+              "center_btjd": 4111.499724459881,
+              "in_transit_cadences": 93
+            },
+            {
+              "cycle": 19,
+              "center_btjd": 4112.070168011738,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 20,
+              "center_btjd": 4112.640611563596,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 21,
+              "center_btjd": 4113.211055115454,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 22,
+              "center_btjd": 4113.781498667312,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 23,
+              "center_btjd": 4114.351942219169,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 24,
+              "center_btjd": 4114.922385771027,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 25,
+              "center_btjd": 4115.492829322885,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 26,
+              "center_btjd": 4116.063272874742,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 27,
+              "center_btjd": 4116.6337164266,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 28,
+              "center_btjd": 4117.204159978458,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 29,
+              "center_btjd": 4117.774603530315,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 30,
+              "center_btjd": 4118.345047082174,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 31,
+              "center_btjd": 4118.915490634031,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 32,
+              "center_btjd": 4119.485934185888,
+              "in_transit_cadences": 98
+            },
+            {
+              "cycle": 33,
+              "center_btjd": 4120.0563777377465,
+              "in_transit_cadences": 70
+            },
+            {
+              "cycle": 34,
+              "center_btjd": 4120.626821289604,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 35,
+              "center_btjd": 4121.197264841462,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 36,
+              "center_btjd": 4121.7677083933195,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 37,
+              "center_btjd": 4122.338151945177,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 38,
+              "center_btjd": 4122.908595497035,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 39,
+              "center_btjd": 4123.479039048892,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 40,
+              "center_btjd": 4124.049482600751,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 41,
+              "center_btjd": 4124.619926152608,
+              "in_transit_cadences": 151
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 1,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 2,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 3,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 4,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 5,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 6,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 7,
+            "status": "accepted",
+            "center": 4105.1915120561125,
+            "depth_ppm": 116.1610938233442
+          },
+          {
+            "cycle": 8,
+            "status": "accepted",
+            "center": 4105.735566719081,
+            "depth_ppm": 132.55146390285847
+          },
+          {
+            "cycle": 9,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 10,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 11,
+            "status": "accepted",
+            "center": 4107.520508485765,
+            "depth_ppm": 87.72918226134082
+          },
+          {
+            "cycle": 12,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 13,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 14,
+            "status": "accepted",
+            "center": 4109.287394696894,
+            "depth_ppm": 141.07221757068297
+          },
+          {
+            "cycle": 15,
+            "status": "accepted",
+            "center": 4109.824504915419,
+            "depth_ppm": 170.04317473476735
+          },
+          {
+            "cycle": 16,
+            "status": "accepted",
+            "center": 4110.358837356165,
+            "depth_ppm": 820.3727706726465
+          },
+          {
+            "cycle": 17,
+            "status": "accepted",
+            "center": 4110.982058685801,
+            "depth_ppm": 147.17641128971314
+          },
+          {
+            "cycle": 18,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 19,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 20,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 21,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 22,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 23,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 24,
+            "status": "accepted",
+            "center": 4114.94321910436,
+            "depth_ppm": 125.69024920932394
+          },
+          {
+            "cycle": 25,
+            "status": "accepted",
+            "center": 4115.553940433996,
+            "depth_ppm": 179.5507691799072
+          },
+          {
+            "cycle": 26,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 27,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 28,
+            "status": "accepted",
+            "center": 4117.179159978458,
+            "depth_ppm": 196.16192849745244
+          },
+          {
+            "cycle": 29,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 30,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 31,
+            "status": "accepted",
+            "center": 4118.823823967365,
+            "depth_ppm": 241.29679323734038
+          },
+          {
+            "cycle": 32,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 33,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 34,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 35,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 36,
+            "status": "accepted",
+            "center": 4121.752430615542,
+            "depth_ppm": 70.4421316324948
+          },
+          {
+            "cycle": 37,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 38,
+            "status": "accepted",
+            "center": 4122.958595497035,
+            "depth_ppm": 130.06397918590883
+          },
+          {
+            "cycle": 39,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 40,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 41,
+            "status": "coverage, boundary or depth rejection"
+          }
+        ]
+      },
+      "accepted_btjd": [
+        4105.1915120561125,
+        4105.735566719081,
+        4107.520508485765,
+        4109.287394696894,
+        4109.824504915419,
+        4110.358837356165,
+        4110.982058685801,
+        4114.94321910436,
+        4115.553940433996,
+        4117.179159978458,
+        4118.823823967365,
+        4121.752430615542,
+        4122.958595497035
+      ],
+      "models": {
+        "linear": {
+          "nearest_btjd": [
+            4104.952952570611,
+            4105.531765299307,
+            4107.268203485395,
+            4109.004641671484,
+            4109.58345440018,
+            4110.162267128876,
+            4110.741079857572,
+            4114.792768958445,
+            4115.371581687141,
+            4117.10801987323,
+            4118.844458059318,
+            4121.738521702799,
+            4122.896147160191
+          ],
+          "signed_minutes": [
+            343.5256591219513,
+            293.4740444748604,
+            363.31920053300564,
+            407.16435659021954,
+            347.11274194458383,
+            283.061127296387,
+            347.0095126502565,
+            216.64821011741878,
+            262.59659547155024,
+            102.44175152911339,
+            -29.713092412421247,
+            20.02883435037802,
+            89.92560505634174
+          ],
+          "mae_minutes": 238.92467165757597,
+          "depths_ppm": [
+            -242.56883710249699,
+            71.45331297442326,
+            192.70490126932492,
+            180.65981888004677,
+            82.47578310627279,
+            74.99709365754725,
+            -86.83140271437128,
+            -48.94836250535217,
+            82.71090331679609,
+            -87.87198264204044,
+            -92.4558999241265,
+            88.56719376360012,
+            9.41509366247928,
+            -22.40302657974258,
+            -124.02951951662189,
+            -579.2448895189927,
+            30.5464530585553,
+            219.86865085033003,
+            42.32493695233153,
+            -269.65631444175744,
+            -119.70771999481045,
+            -63.86334375640956,
+            261.35136302318784,
+            485.92501055477743,
+            141.82831113540573,
+            137.91375543303897,
+            -499.1300681795874,
+            288.8933358936585,
+            -115.64804609132118,
+            88.07352269113444,
+            -106.85656288589307,
+            -289.1990835169889,
+            170.64218346041216,
+            64.36482661476006,
+            -232.0076483800504,
+            -45.553599485437246
+          ],
+          "contrast": 0.4531529511339076,
+          "passes": false
+        },
+        "modulated": {
+          "nearest_btjd": [
+            4104.958534606257,
+            4105.522745392351,
+            4107.283875028728,
+            4109.012362481685,
+            4109.575771753473,
+            4110.149884319978,
+            4110.738128409165,
+            4114.788066895451,
+            4115.383306867098,
+            4117.119968138913,
+            4118.8381424436675,
+            4121.735809177009,
+            4122.888374118569
+          ],
+          "signed_minutes": [
+            335.4875277922838,
+            306.462710492051,
+            340.7521781332616,
+            396.0463899005845,
+            358.1757532020856,
+            300.8923721096653,
+            351.25959835597314,
+            223.41918082820484,
+            245.71233633279917,
+            85.23624894587556,
+            -20.618605876079528,
+            23.934871486999327,
+            101.1187849912676
+          ],
+          "mae_minutes": 237.6243506497793,
+          "depths_ppm": [
+            -273.16994959092347,
+            -0.3858025552361255,
+            192.4538630605488,
+            135.63172947839152,
+            74.06409882693143,
+            -16.193002336239992,
+            -68.90077107879478,
+            -79.01843203395043,
+            22.6099035751659,
+            -81.72643645831812,
+            -48.59367896337119,
+            145.59279646908507,
+            21.59803874435262,
+            -87.52528353139778,
+            -137.35072838128025,
+            -514.5607998102709,
+            36.26338842854793,
+            281.05412024304053,
+            46.22341815152531,
+            -211.24190738008863,
+            0.15169962241934343,
+            -57.36309007486895,
+            247.40062652539586,
+            455.0965636962445,
+            205.53103766585144,
+            176.09008548347128,
+            -364.7836840778851,
+            406.72164411059697,
+            -64.83682078839425,
+            131.75852443136904,
+            -96.25788791434164,
+            -243.7382635614993,
+            21.84666169791072,
+            72.84879510383035,
+            -246.4815125383657,
+            -28.970321594545823
+          ],
+          "contrast": -0.002804577477735558,
+          "passes": false
+        }
+      }
+    }
+  ]
+}

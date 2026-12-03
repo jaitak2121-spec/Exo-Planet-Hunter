@@ -1,0 +1,29 @@
+{
+  "training_sha256": "f02f4029aa05a1db97f7464692ab6e70abe6c4d36ad15b7a0f22ae1c10b63cdb",
+  "rows": [
+    {
+      "host": "TOI-561",
+      "sector": 46,
+      "arm": "blind",
+      "status": "training extraction unavailable"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 46,
+      "arm": "tracked",
+      "status": "training extraction unavailable"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 72,
+      "arm": "blind",
+      "status": "training extraction unavailable"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 72,
+      "arm": "tracked",
+      "status": "training extraction unavailable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "training_sha256": "833ca5e13abb92fff3c3b07148c39f2b7c7f4286adf7a97c118554be6f205f02",
+  "rows": [
+    {
+      "host": "TOI-2096",
+      "sector": 60,
+      "arm": "blind",
+      "status": "training extraction unavailable"
+    },
+    {
+      "host": "TOI-2096",
+      "sector": 60,
+      "arm": "tracked",
+      "status": "training extraction unavailable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "training_sha256": "e661d426831bbda94d93220d563b1afb4ced11f70ef96e24b2d2073ce2798da0",
+  "rows": [
+    {
+      "host": "HD 63433",
+      "sector": 72,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "HD 63433",
+      "sector": 72,
+      "arm": "tracked",
+      "status": "fewer than two training centers"
+    }
+  ]
+}
