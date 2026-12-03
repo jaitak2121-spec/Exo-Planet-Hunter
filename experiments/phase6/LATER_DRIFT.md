@@ -1,0 +1,7 @@
+# Retrospective period-drift test
+
+Use every sector and the original primary designation in later-sectors.json. Keep the original quality cuts, reflected PDCSAP, companion masks, event sidebands and blind fitted duration. Verify that each sector reproduces its frozen event depths. Use the already selected published BJD-TDB clocks in withheld.json without selecting alternative solutions after inspection.
+
+Compare three clocks on identical samples: (1) frozen masked BLS, (2) published period anchored at the original blind transit nearest the median discovery timestamp, (3) full published period and epoch. Do not search offsets or fit timing parameters. At the later sector median report elapsed cycles, signed accumulated period-only shift, and displacement wrapped to the nearest transit (positive means corrected center later). For the full published clock give the conservative linear timing-error scale using archived marginal errors and unknown covariance.
+
+Count a sector as supporting the period-drift explanation when the frozen screen missed, the wrapped shift is at least half the frozen width, and both corrected clocks meet the original three-event and contrast ≥3 criteria. Distinguish insufficient event coverage from measured non-detection. A positive result explains operational failure of a linear prediction; it cannot establish physical orbital evolution. The earliest later sector is the primary comparison. All other sectors remain descriptive. Keep this analysis separate from the original discovery advancement decision.
