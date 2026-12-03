@@ -1,0 +1,107 @@
+[
+  {
+    "host": "TOI-561",
+    "tic": 377064495,
+    "training_sectors": [
+      8,
+      35
+    ],
+    "input_hashes": [
+      "c54c0f3f94113e57f293534ac9d13dadf48717b2478cb388321d5486d3e0b884",
+      "8c6816732ac3a45b6c14b4c462469cc01174e3d34c9aa80576f2b4ce36cdc741"
+    ],
+    "seed": {
+      "period_days": 0.4466363534215783,
+      "epoch_btjd": 1517.9436834511707,
+      "duration_hours": 1.2750000000000001,
+      "grid_step_days": 6.409460853731841e-05
+    },
+    "refined": {
+      "period_days": 0.44657028952835115,
+      "epoch_btjd": 1517.9439959511706,
+      "power": 176.51622275317462,
+      "grid_count": 166,
+      "bounds_days": [
+        0.4465081642045037,
+        0.44676454263865295
+      ],
+      "baseline_days": 762.1357539089468,
+      "boundary": false,
+      "alternative": {
+        "period_days": 0.4467054718170723,
+        "epoch_btjd": 1518.1644647011706,
+        "power": 56.19907671961232
+      }
+    }
+  },
+  {
+    "host": "TOI-776",
+    "tic": 306996324,
+    "training_sectors": [
+      10,
+      37
+    ],
+    "input_hashes": [
+      "70af5b356e80000a194947a1340334bac977b5ca7136c6e88caaf27aebf73fea",
+      "a8c1fd014ad41aade6306c2ed1dc03a18274e5cf0e6192582c95942e70abff5e"
+    ],
+    "seed": {
+      "period_days": 8.237376756330516,
+      "epoch_btjd": 1571.4248025596833,
+      "duration_hours": 2.475,
+      "grid_step_days": 0.02120798571136806
+    },
+    "refined": {
+      "period_days": 8.246573041679998,
+      "epoch_btjd": 1571.4240213096834,
+      "power": 195.22353523853343,
+      "grid_count": 1530,
+      "bounds_days": [
+        8.19496078490778,
+        8.279792727753252
+      ],
+      "baseline_days": 761.3911174903908,
+      "boundary": false,
+      "alternative": {
+        "period_days": 8.198421798229505,
+        "epoch_btjd": 1571.4601150596834,
+        "power": 48.94282240915332
+      }
+    }
+  },
+  {
+    "host": "GJ 9827",
+    "tic": 301289516,
+    "training_sectors": [
+      42,
+      70
+    ],
+    "input_hashes": [
+      "9708ef48f7e7d41fe4c56fbe7c82c5b44d816fd64a1ea1d55e772981202597d6",
+      "fdb998982d3094d58400ffb7c26665bba38ae4c4078f5c5643905d42fc405fa0"
+    ],
+    "seed": {
+      "period_days": 1.2089077615124404,
+      "epoch_btjd": 2448.3166885786363,
+      "duration_hours": 1.2750000000000001,
+      "grid_step_days": 0.0005031694316707247
+    },
+    "refined": {
+      "period_days": 1.2089742889312047,
+      "epoch_btjd": 2448.315282328636,
+      "power": 464.41904532177597,
+      "grid_count": 494,
+      "bounds_days": [
+        1.207901422649099,
+        1.2099141003757818
+      ],
+      "baseline_days": 785.1867917734648,
+      "boundary": false,
+      "alternative": {
+        "period_days": 1.207901422649099,
+        "epoch_btjd": 2447.7946573286363,
+        "power": 132.41820334479343
+      }
+    }
+  }
+]
