@@ -8,7 +8,7 @@ def phase_days(time, period, epoch):
     return (time - epoch + period / 2) % period - period / 2
 
 
-def search(prepared, config):
+def search(prepared, config, *, period_grid=None):
     time, flux, error = prepared.time, prepared.flux, prepared.error
     baseline = time[-1] - time[0]
     duration = np.asarray(config["durations_hours"]) / 24
@@ -17,8 +17,13 @@ def search(prepared, config):
     if not 0 < min(duration) <= max(duration) < minimum < maximum:
         raise ValueError("Search durations and period bounds are incompatible with the data")
     model = BoxLeastSquares(time, flux, dy=error)
-    grid = model.autoperiod(duration, minimum_period=minimum, maximum_period=maximum,
-                            frequency_factor=config["frequency_factor"])
+    if period_grid is None:
+        grid = model.autoperiod(duration, minimum_period=minimum, maximum_period=maximum,
+                                frequency_factor=config["frequency_factor"])
+    else:
+        grid = np.asarray(period_grid, dtype=float)
+        if grid.ndim != 1 or not np.all(np.isfinite(grid)) or np.any(np.diff(grid) <= 0):
+            raise ValueError("Explicit period grid must be finite and strictly increasing")
     # Astropy rounds a grid endpoint to the nearest frequency step.
     grid = grid[(grid >= minimum) & (grid <= maximum)]
     if grid.size == 0:

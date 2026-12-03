@@ -124,3 +124,12 @@ def test_reflected_trend_preserves_transit_at_segment_edge():
     nearest = prepare(obs, {**PREPROCESS, "trend_edge_mode": "nearest"})
     assert reflected.flux[:40] == pytest.approx(np.full(40, 0.99))
     assert nearest.flux[:40] == pytest.approx(np.ones(40))
+
+
+def test_explicit_period_grid_reproduces_native_solution(fixture_fits):
+    lc = prepare(tess.read_fits(fixture_fits, SPEC), PREPROCESS)
+    expected, arrays = search(lc, SEARCH)
+    actual, _ = search(lc, SEARCH, period_grid=arrays["period_days"])
+    assert actual == expected
+    with pytest.raises(ValueError, match="strictly increasing"):
+        search(lc, SEARCH, period_grid=[1., .9])
