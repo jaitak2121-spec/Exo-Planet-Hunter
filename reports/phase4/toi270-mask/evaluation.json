@@ -1,0 +1,92 @@
+{
+  "blind_sha256": "1a0094b5ffbe9b871c46b68c4c109aa5168c4697f35f302bd0d4d9601b7d2e31",
+  "reference_period_days": 3.360156,
+  "reference_epoch_btjd": 1891.1154000000097,
+  "duration_fallback": true,
+  "runs": [
+    {
+      "sectors": "3",
+      "masked": false,
+      "width_hours": 1.2750000000000001,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": -2895.8084859362793,
+      "period_relative_error": 0.6835453641420284,
+      "truth_events": 6,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "3",
+      "masked": true,
+      "width_hours": 1.725,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": -2592.513123076461,
+      "period_relative_error": 0.6922865594209593,
+      "truth_events": 6,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "4",
+      "masked": false,
+      "width_hours": 1.2750000000000001,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 2462.8739833467444,
+      "period_relative_error": 0.6845242183400619,
+      "truth_events": 5,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "4",
+      "masked": true,
+      "width_hours": 1.725,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 280.5476726240104,
+      "period_relative_error": 1.2575645439907581,
+      "truth_events": 5,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "3+4",
+      "masked": false,
+      "width_hours": 1.2750000000000001,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 2202.2695006089975,
+      "period_relative_error": 0.684291666197548,
+      "truth_events": 11,
+      "matching_events": 0,
+      "aligns": false
+    },
+    {
+      "sectors": "3+4",
+      "masked": true,
+      "width_hours": 1.725,
+      "outcome": "incorrect_period",
+      "direct_period_match": false,
+      "harmonic_factor": null,
+      "epoch_match": false,
+      "epoch_error_minutes": 2632.772636980347,
+      "period_relative_error": 0.6935144903290049,
+      "truth_events": 11,
+      "matching_events": 0,
+      "aligns": false
+    }
+  ]
+}

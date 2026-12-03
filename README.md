@@ -35,3 +35,5 @@ The [vetting report and 22 dossiers](reports/phase4/VETTING.md) apply photometri
 The [independent observation supplement](reports/phase4/followup/README.md) adds frozen-ephemeris tests on 14 later TESS sectors, Gaia DR3 fields for all 22 targets and two pixel-level case studies. A known false positive and a confirmed planet both produced a dimming peak within one pixel of the target.
 
 The [repeat timing audit](reports/phase4/timing/README.md) identifies the TOI-270 companion signal and tests accumulated period error in all 14 repeat observations.
+
+The [TOI-270 companion-masking experiment](reports/phase4/toi270-mask/README.md) tests whether removing c reveals b in the blind search and reports which residual periods ranked first.
