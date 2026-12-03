@@ -1,0 +1,9 @@
+# TOI-1130 photometry-only timing modulation
+
+This retrospective comparison uses the eight accepted centers in the archived sector 27/67 training file. Both test sectors have been studied previously. No external ephemerides, later-sector timing or dynamical solutions enter the fit.
+
+We test one sinusoid added to a linear ephemeris. For each of the nine frozen integer counts, set its frequency in cycles per inner orbit to abs(2 P_inner / P_outer − 1), using the frozen linear period for that count and the arithmetic mean of the strongest independent training-sector BLS periods for the outer signal. This tests a modulation at the measured near-2:1 conjunction beat. A constant frequency is an approximation. Short-sector apparent periods may differ from the long-term means.
+
+Fit epoch, linear period, sine and cosine coefficients to the same cycle labels by unweighted least squares. To limit unconstrained amplitudes, penalize the squared sine and cosine coefficients divided by the squared training transit duration. Scale timing residuals by one two-minute cadence for this regularization. These fixed scales are modeling choices, not calibrated uncertainties. Select the count by lowest leave-one-event-out timing RMS, holding the training-derived frequencies and labels fixed. Refit on all eight centers. Save five years of predicted centers for all models before evaluation.
+
+Primary endpoint is smaller mean absolute timing error in **each** later sector than the frozen training-selected linear clock. Pair each independently measured, previously accepted center with its nearest scheduled transit. Also compare every model to the linear clock with its own integer count, and report the original repeat screen at variable predicted times using the same unmasked flux, training width, sidebands, minimum coverage and contrast threshold. Publish every count and sector. No test-sector selection, parameter adjustment or inference of detection significance.
