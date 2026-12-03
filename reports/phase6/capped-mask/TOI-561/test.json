@@ -1,0 +1,29 @@
+{
+  "training_sha256": "0777df8a10a6b4f6b1c6478037d3f920c82a9710c5df084d9ed167e772022f5c",
+  "rows": [
+    {
+      "host": "TOI-561",
+      "sector": 46,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 46,
+      "arm": "tracked",
+      "status": "fewer than two training centers"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 72,
+      "arm": "blind",
+      "status": "fewer than two training centers, inconsistent blind peaks"
+    },
+    {
+      "host": "TOI-561",
+      "sector": 72,
+      "arm": "tracked",
+      "status": "fewer than two training centers"
+    }
+  ]
+}

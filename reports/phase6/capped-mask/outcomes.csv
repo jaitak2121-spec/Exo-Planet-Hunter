@@ -1,0 +1,11 @@
+host,arm,sector,status,linear_mae_minutes,linear_contrast,linear_windows,linear_passes,modulated_mae_minutes,modulated_contrast,modulated_windows,modulated_passes
+TOI-1749,blind,86,inconsistent blind peaks,,,,,,,,
+TOI-1749,tracked,86,scored,99.72104225982548,1.3300330142514676,38,False,152.08941872951982,-1.0139170718235462,41,False
+TOI-2096,blind,60,inconsistent blind peaks,,,,,,,,
+TOI-2096,tracked,60,scored,92.70425157041505,0.09512728779554493,47,False,129.34496899916016,2.165926785385886,45,False
+TOI-451,blind,107,inconsistent blind peaks,,,,,,,,
+TOI-451,tracked,107,fewer than two training centers,,,,,,,,
+TOI-561,blind,46,"fewer than two training centers, inconsistent blind peaks",,,,,,,,
+TOI-561,blind,72,"fewer than two training centers, inconsistent blind peaks",,,,,,,,
+TOI-561,tracked,46,fewer than two training centers,,,,,,,,
+TOI-561,tracked,72,fewer than two training centers,,,,,,,,
