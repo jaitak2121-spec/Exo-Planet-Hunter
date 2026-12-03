@@ -1,0 +1,471 @@
+[
+  {
+    "host": "TOI-270",
+    "tic": 259377017,
+    "split": "development",
+    "products": [
+      {
+        "product": "tess2018263035959-s0003-0000000259377017-0123-s_lc.fits",
+        "sector": 3,
+        "tic": 259377017,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2018292075959-s0004-0000000259377017-0124-s_lc.fits",
+        "sector": 4,
+        "tic": 259377017,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-270 c",
+        "period": 5.6605746,
+        "epoch": 1734.794869999867,
+        "hours": 1.682,
+        "duration_source": "<a refstr=KAYE_ET_AL__2022 href=https://ui.adsabs.harvard.edu/abs/2022MNRAS.510.5464K/abstract target=ref>Kaye et al. 2022</a>",
+        "period_error": 4.6e-06,
+        "epoch_error": 0.00029,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      },
+      {
+        "name": "TOI-270 d",
+        "period": 11.379568,
+        "epoch": 1776.5846400000155,
+        "hours": 2.117,
+        "duration_source": "<a refstr=KAYE_ET_AL__2022 href=https://ui.adsabs.harvard.edu/abs/2022MNRAS.510.5464K/abstract target=ref>Kaye et al. 2022</a>",
+        "period_error": 1.2e-05,
+        "epoch_error": 0.00037,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "HD 15337",
+    "tic": 120896927,
+    "split": "previously studied",
+    "products": [
+      {
+        "product": "tess2018263035959-s0003-0000000120896927-0123-s_lc.fits",
+        "sector": 3,
+        "tic": 120896927,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2018292075959-s0004-0000000120896927-0124-s_lc.fits",
+        "sector": 4,
+        "tic": 120896927,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "HD 15337 c",
+        "period": 17.1784,
+        "epoch": 1414.5499999998137,
+        "hours": 2.232,
+        "duration_source": "<a refstr=DUMUSQUE_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019A&A...627A..43D/abstract target=ref>Dumusque et al. 2019</a>",
+        "period_error": 0.0016,
+        "epoch_error": 0.0012,
+        "source": "<a refstr=DUMUSQUE_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019A&A...627A..43D/abstract target=ref>Dumusque et al. 2019</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "L 98-59",
+    "tic": 307210830,
+    "split": "previously studied",
+    "products": [
+      {
+        "product": "tess2018234235059-s0002-0000000307210830-0121-s_lc.fits",
+        "sector": 2,
+        "tic": 307210830,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2018319095959-s0005-0000000307210830-0125-s_lc.fits",
+        "sector": 5,
+        "tic": 307210830,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "L 98-59 c",
+        "period": 3.6906716,
+        "epoch": 1902.4209400000982,
+        "hours": 1.28,
+        "duration_source": "<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>",
+        "period_error": 1.5e-06,
+        "epoch_error": 0.00014,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      },
+      {
+        "name": "L 98-59 d",
+        "period": 7.450737,
+        "epoch": 1847.037150000222,
+        "hours": 0.84,
+        "duration_source": "<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>",
+        "period_error": 5.4e-06,
+        "epoch_error": 0.00025,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "TOI-178",
+    "tic": 251848941,
+    "split": "previously studied",
+    "products": [
+      {
+        "product": "tess2018234235059-s0002-0000000251848941-0121-s_lc.fits",
+        "sector": 2,
+        "tic": 251848941,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2020238165205-s0029-0000000251848941-0193-s_lc.fits",
+        "sector": 29,
+        "tic": 251848941,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-178 c",
+        "period": 3.23845,
+        "epoch": 1741.4783000000753,
+        "hours": 1.95,
+        "duration_source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>",
+        "period_error": 2e-05,
+        "epoch_error": 0.0034,
+        "source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>"
+      },
+      {
+        "name": "TOI-178 d",
+        "period": 6.5577,
+        "epoch": 1747.1462300000712,
+        "hours": 2.346,
+        "duration_source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>",
+        "period_error": 1.6e-05,
+        "epoch_error": 0.00095,
+        "source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>"
+      },
+      {
+        "name": "TOI-178 e",
+        "period": 9.961881,
+        "epoch": 1751.465799999889,
+        "hours": 2.501,
+        "duration_source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>",
+        "period_error": 4.2e-05,
+        "epoch_error": 0.0019,
+        "source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>"
+      },
+      {
+        "name": "TOI-178 f",
+        "period": 15.231915,
+        "epoch": 1745.7178000002168,
+        "hours": 2.348,
+        "duration_source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>",
+        "period_error": 0.000115,
+        "epoch_error": 0.0027,
+        "source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>"
+      },
+      {
+        "name": "TOI-178 g",
+        "period": 20.7095,
+        "epoch": 1748.030199999921,
+        "hours": 2.167,
+        "duration_source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>",
+        "period_error": 0.00014,
+        "epoch_error": 0.0023,
+        "source": "<a refstr=LELEU_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...649A..26L/abstract target=ref>Leleu et al. 2021</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "HD 108236",
+    "tic": 260647166,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2019085135100-s0010-0000000260647166-0140-s_lc.fits",
+        "sector": 10,
+        "tic": 260647166,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2019112060037-s0011-0000000260647166-0143-s_lc.fits",
+        "sector": 11,
+        "tic": 260647166,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "HD 108236 c",
+        "period": 6.203688,
+        "epoch": 1907.3905899999663,
+        "hours": 2.86,
+        "duration_source": "<a refstr=BONFANTI_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...646A.157B/abstract target=ref>Bonfanti et al. 2021</a>",
+        "period_error": 1.5e-05,
+        "epoch_error": 0.00083,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      },
+      {
+        "name": "HD 108236 e",
+        "period": 19.590186,
+        "epoch": 1978.3724500001408,
+        "hours": 4.2,
+        "duration_source": "<a refstr=BONFANTI_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...646A.157B/abstract target=ref>Bonfanti et al. 2021</a>",
+        "period_error": 5e-05,
+        "epoch_error": 0.00091,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      },
+      {
+        "name": "TOI-1233.01",
+        "period": 14.175876,
+        "epoch": 1939.90933999978,
+        "hours": 3.85,
+        "duration_source": "<a refstr=BONFANTI_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...646A.157B/abstract target=ref>Bonfanti et al. 2021</a>",
+        "period_error": 3e-05,
+        "epoch_error": 0.00077,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      }
+    ],
+    "missing_clocks": [
+      "HD 108236 f"
+    ]
+  },
+  {
+    "host": "TOI-561",
+    "tic": 377064495,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2019032160000-s0008-0000000377064495-0136-s_lc.fits",
+        "sector": 8,
+        "tic": 377064495,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-561 c",
+        "period": 10.778838,
+        "epoch": 2238.4628400001675,
+        "hours": 3.739,
+        "duration_source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>",
+        "period_error": 1.8e-05,
+        "epoch_error": 0.00079,
+        "source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>"
+      },
+      {
+        "name": "TOI-561 d",
+        "period": 25.71268,
+        "epoch": 2318.971100000199,
+        "hours": 4.73,
+        "duration_source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>",
+        "period_error": 0.00012,
+        "epoch_error": 0.0021,
+        "source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>"
+      },
+      {
+        "name": "TOI-561 e",
+        "period": 77.144,
+        "epoch": 1538.1803000001237,
+        "hours": 7.138,
+        "duration_source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>",
+        "period_error": 0.00027,
+        "epoch_error": 0.0035,
+        "source": "<a refstr=PIOTTO_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.535.2763P/abstract target=ref>Piotto et al. 2024</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "TOI-776",
+    "tic": 306996324,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2019085135100-s0010-0000000306996324-0140-s_lc.fits",
+        "sector": 10,
+        "tic": 306996324,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-776 c",
+        "period": 15.665323,
+        "epoch": 2324.534779999871,
+        "hours": 2.932,
+        "duration_source": "<a refstr=FRIDLUND_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024A&A...684A..12F/abstract target=ref>Fridlund et al. 2024</a>",
+        "period_error": 7.5e-05,
+        "epoch_error": 0.0008,
+        "source": "<a refstr=FRIDLUND_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024A&A...684A..12F/abstract target=ref>Fridlund et al. 2024</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "TOI-421",
+    "tic": 94986319,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2018319095959-s0005-0000000094986319-0125-s_lc.fits",
+        "sector": 5,
+        "tic": 94986319,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2018349182500-s0006-0000000094986319-0126-s_lc.fits",
+        "sector": 6,
+        "tic": 94986319,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-421 c",
+        "period": 16.067531,
+        "epoch": 1681.146209999919,
+        "hours": 2.755,
+        "duration_source": "<a refstr=KRENN_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024A&A...686A.301K/abstract target=ref>Krenn et al. 2024</a>",
+        "period_error": 2.8e-05,
+        "epoch_error": 0.00059,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "GJ 9827",
+    "tic": 301289516,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2021232031932-s0042-0000000301289516-0213-s_lc.fits",
+        "sector": 42,
+        "tic": 301289516,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "GJ 9827 c",
+        "period": 3.648096,
+        "epoch": 742.1992999999784,
+        "hours": 1.83,
+        "duration_source": "<a refstr=FRIDEN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...710A.242F/abstract target=ref>Frid&eacute;n et al. 2026</a>",
+        "period_error": 6.3e-05,
+        "epoch_error": 0.00073,
+        "source": "<a refstr=BONOMO_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...677A..33B/abstract target=ref>Bonomo et al. 2023</a>"
+      },
+      {
+        "name": "GJ 9827 d",
+        "period": 6.20183,
+        "epoch": 3265.1019600001164,
+        "hours": 1.29,
+        "duration_source": "<a refstr=FRIDEN_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...710A.242F/abstract target=ref>Frid&eacute;n et al. 2026</a>",
+        "period_error": 3e-06,
+        "epoch_error": 6e-05,
+        "source": "<a refstr=PIAULET_GHORAYEB_ET_AL__2024 href=https://ui.adsabs.harvard.edu/abs/2024ApJ...974L..10P/abstract target=ref>Piaulet-Ghorayeb et al. 2024</a>"
+      }
+    ],
+    "missing_clocks": []
+  },
+  {
+    "host": "HD 191939",
+    "tic": 269701147,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2019279210107-s0017-0000000269701147-0161-s_lc.fits",
+        "sector": 17,
+        "tic": 269701147,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2019331140908-s0019-0000000269701147-0164-s_lc.fits",
+        "sector": 19,
+        "tic": 269701147,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "HD 191939 c",
+        "period": 28.57968,
+        "epoch": 1868.9549300000072,
+        "hours": 4.162,
+        "duration_source": "<a refstr=ORELL_MIQUEL_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...669A..40O/abstract target=ref>Orell-Miquel et al. 2023</a>",
+        "period_error": 0.00016,
+        "epoch_error": 0.0009,
+        "source": "<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>"
+      }
+    ],
+    "missing_clocks": [
+      "HD 191939 d"
+    ]
+  },
+  {
+    "host": "TOI-1260",
+    "tic": 355867695,
+    "split": "evaluation",
+    "products": [],
+    "companions": [],
+    "missing_clocks": [
+      "TOI-1260 c",
+      "TOI-1260 d"
+    ]
+  },
+  {
+    "host": "TOI-125",
+    "tic": 52368076,
+    "split": "evaluation",
+    "products": [
+      {
+        "product": "tess2018206045859-s0001-0000000052368076-0120-s_lc.fits",
+        "sector": 1,
+        "tic": 52368076,
+        "cadence_seconds": 120
+      },
+      {
+        "product": "tess2018234235059-s0002-0000000052368076-0121-s_lc.fits",
+        "sector": 2,
+        "tic": 52368076,
+        "cadence_seconds": 120
+      }
+    ],
+    "companions": [
+      {
+        "name": "TOI-125 c",
+        "period": 9.15059,
+        "epoch": 1361.9084999999031,
+        "hours": 2.9544,
+        "duration_source": "<a refstr=NIELSEN_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.492.5399N/abstract target=ref>Nielsen et al. 2020</a>",
+        "period_error": 0.00082,
+        "epoch_error": 0.0013,
+        "source": "<a refstr=NIELSEN_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.492.5399N/abstract target=ref>Nielsen et al. 2020</a>"
+      },
+      {
+        "name": "TOI-125 d",
+        "period": 19.98,
+        "epoch": 1342.8516000001691,
+        "hours": 3.1128,
+        "duration_source": "<a refstr=NIELSEN_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.492.5399N/abstract target=ref>Nielsen et al. 2020</a>",
+        "period_error": 0.0056,
+        "epoch_error": 0.0039,
+        "source": "<a refstr=NIELSEN_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020MNRAS.492.5399N/abstract target=ref>Nielsen et al. 2020</a>"
+      }
+    ],
+    "missing_clocks": []
+  }
+]

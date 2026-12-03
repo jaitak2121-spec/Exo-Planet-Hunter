@@ -1,0 +1,6 @@
+{
+  "query": "SELECT hostname,pl_name,tic_id,default_flag,pl_orbper,pl_tranmid,pl_tsystemref,pl_trandur,pl_orbpererr1,pl_orbpererr2,pl_tranmiderr1,pl_tranmiderr2,pl_pubdate,rowupdate,pl_refname FROM ps WHERE tran_flag=1 AND hostname IN ('TOI-270','HD 15337','L 98-59','TOI-178','HD 108236','TOI-561','TOI-776','TOI-421','GJ 9827','HD 191939','TOI-1260','TOI-125') ORDER BY hostname,pl_name",
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+hostname%2Cpl_name%2Ctic_id%2Cdefault_flag%2Cpl_orbper%2Cpl_tranmid%2Cpl_tsystemref%2Cpl_trandur%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_tranmiderr1%2Cpl_tranmiderr2%2Cpl_pubdate%2Crowupdate%2Cpl_refname+FROM+ps+WHERE+tran_flag%3D1+AND+hostname+IN+%28%27TOI-270%27%2C%27HD+15337%27%2C%27L+98-59%27%2C%27TOI-178%27%2C%27HD+108236%27%2C%27TOI-561%27%2C%27TOI-776%27%2C%27TOI-421%27%2C%27GJ+9827%27%2C%27HD+191939%27%2C%27TOI-1260%27%2C%27TOI-125%27%29+ORDER+BY+hostname%2Cpl_name&format=csv",
+  "utc": "2026-12-03T05:30:53.138701+00:00",
+  "sha256": "cf47d5f835383b3b2c22879209db37855851ae61544fd7771ac864e1606fc162"
+}
