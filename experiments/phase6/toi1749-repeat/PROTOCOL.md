@@ -1,0 +1,5 @@
+# Archival repeat test for TOI-1749
+
+Query MAST for all public two-minute SPOC target light curves for TIC 233602827 and freeze one highest-version product per sector before scoring. Exclude training sectors 14, 15 and 16. Replay sector 86 as a positive implementation check against the saved depths and scores; report its original scientific outcome separately. Score every other post-training sector. This is a retrospective search for repeat photometry, with neither local optimization nor external ephemerides.
+
+Use the tracked linear and modulated winners and training duration from the capped-mask fit with SHA-256 8216fdb0660d22ccc81496c7ea94deacb70ba3ba65c9a874ef39241cfd468a45. Apply the existing preprocessing and repeat score on unmasked photometry. Report median depth, measurable windows, and contrast for each clock in each sector. Contrast ≥3 with at least three measurable windows is the inherited per-sector screen. Report both positive and negative results; these correlated comparisons across many sectors have no calibrated experiment-wide false-alarm probability. No tuning or stacking.
