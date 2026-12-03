@@ -1,0 +1,2992 @@
+{
+  "source_sha256": "ab66be1528697ec3630a4926af8dd09ef6cd62ca53a15d497b0f15bfc0f3928d",
+  "sector94_product": "tess2025180145000-s0094-0000000254113311-0291-s_lc.fits",
+  "sectors": [
+    {
+      "sector": 27,
+      "end_btjd": 2058.5185498512433,
+      "strong": {
+        "period_days": 8.339521817410384,
+        "epoch_btjd": 2042.0045761343426,
+        "duration_hours": 1.2750000000000001,
+        "depth_fraction": 0.01404064729186829,
+        "depth_formal_error_fraction": 0.00012655027060588567,
+        "power_log_likelihood_improvement": 6190.704800024262,
+        "depth_snr": 110.94916845808214,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.981173363219925,
+        "trial_period_count": 7270,
+        "expected_events_overlapping_baseline": 2,
+        "observed_events": 2,
+        "passes_event_coverage": false,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 2042.0045761343426,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 2050.344097951753,
+            "in_transit_cadences": 38
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 92.47302443658772,
+        "grid_step_days": 0.026377979808116514
+      },
+      "residual": {
+        "period_days": 4.067844378129138,
+        "epoch_btjd": 2037.9452011343426,
+        "duration_hours": 1.725,
+        "depth_fraction": 0.0020900676044278426,
+        "depth_formal_error_fraction": 7.827092944818394e-05,
+        "power_log_likelihood_improvement": 362.1248893753927,
+        "depth_snr": 26.702986909226446,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.981173363219925,
+        "trial_period_count": 7270,
+        "expected_events_overlapping_baseline": 6,
+        "observed_events": 4,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 2037.9452011343426,
+            "in_transit_cadences": 51
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 2042.0130455124718,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 2046.080889890601,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 2050.14873426873,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 2054.216578646859,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 5,
+            "center_btjd": 2058.2844230249884,
+            "in_transit_cadences": 52
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 23.872678572972376,
+        "grid_step_days": 0.006276023799856922
+      },
+      "events": [
+        {
+          "cycle": 0,
+          "status": "accepted",
+          "center": 2037.941034467676,
+          "depth_ppm": 2746.0823984728413
+        },
+        {
+          "cycle": 1,
+          "status": "insufficient local baseline"
+        },
+        {
+          "cycle": 2,
+          "status": "insufficient local baseline"
+        },
+        {
+          "cycle": 3,
+          "status": "accepted",
+          "center": 2050.1459564909524,
+          "depth_ppm": 2589.848521418683
+        },
+        {
+          "cycle": 4,
+          "status": "accepted",
+          "center": 2054.216578646859,
+          "depth_ppm": 2086.3663329750125
+        },
+        {
+          "cycle": 5,
+          "status": "accepted",
+          "center": 2058.2913674694328,
+          "depth_ppm": 2747.8953855172344
+        }
+      ]
+    },
+    {
+      "sector": 67,
+      "end_btjd": 3150.7529355214297,
+      "strong": {
+        "period_days": 8.346575334487207,
+        "epoch_btjd": 3127.4398789048164,
+        "duration_hours": 1.2750000000000001,
+        "depth_fraction": 0.013072061997403203,
+        "depth_formal_error_fraction": 0.00010563453097384001,
+        "power_log_likelihood_improvement": 7720.128889341507,
+        "depth_snr": 123.74800055334605,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.987429949754233,
+        "trial_period_count": 8545,
+        "expected_events_overlapping_baseline": 3,
+        "observed_events": 3,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 3127.4398789048164,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 3135.7864542393036,
+            "in_transit_cadences": 39
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 3144.1330295737907,
+            "in_transit_cadences": 38
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 107.26395356035138,
+        "grid_step_days": 0.02248008710085614
+      },
+      "residual": {
+        "period_days": 4.070723090498762,
+        "epoch_btjd": 3126.918003904816,
+        "duration_hours": 1.725,
+        "depth_fraction": 0.0021975434594550523,
+        "depth_formal_error_fraction": 7.226912537514143e-05,
+        "power_log_likelihood_improvement": 470.78984510390586,
+        "depth_snr": 30.407777153076577,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.987429949754233,
+        "trial_period_count": 8545,
+        "expected_events_overlapping_baseline": 6,
+        "observed_events": 5,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 3126.918003904816,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 3130.9887269953147,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 3135.0594500858138,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 3139.1301731763124,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 3143.200896266811,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 5,
+            "center_btjd": 3147.2716193573096,
+            "in_transit_cadences": 37
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 26.906453591431504,
+        "grid_step_days": 0.005347146398630986
+      },
+      "events": [
+        {
+          "cycle": 0,
+          "status": "accepted",
+          "center": 3126.9249483492604,
+          "depth_ppm": 2436.2743790552636
+        },
+        {
+          "cycle": 1,
+          "status": "accepted",
+          "center": 3130.99428255087,
+          "depth_ppm": 2614.624157834271
+        },
+        {
+          "cycle": 2,
+          "status": "accepted",
+          "center": 3135.0608389747026,
+          "depth_ppm": 2495.0069471008715
+        },
+        {
+          "cycle": 3,
+          "status": "insufficient local baseline"
+        },
+        {
+          "cycle": 4,
+          "status": "accepted",
+          "center": 3143.1953407112555,
+          "depth_ppm": 2626.7163394997506
+        },
+        {
+          "cycle": 5,
+          "status": "insufficient local baseline"
+        }
+      ]
+    },
+    {
+      "sector": 94,
+      "end_btjd": 3881.0924555062684,
+      "strong": {
+        "period_days": 8.350635095508757,
+        "epoch_btjd": 3862.183901575426,
+        "duration_hours": 1.2750000000000001,
+        "depth_fraction": 0.013133241339492119,
+        "depth_formal_error_fraction": 0.0001043915281689925,
+        "power_log_likelihood_improvement": 7976.403561565643,
+        "depth_snr": 125.80753984395734,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.987523995264377,
+        "trial_period_count": 8289,
+        "expected_events_overlapping_baseline": 3,
+        "observed_events": 3,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 3862.183901575426,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 3870.5345366709344,
+            "in_transit_cadences": 39
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 3878.8851717664434,
+            "in_transit_cadences": 38
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 107.90574777543148,
+        "grid_step_days": 0.023197020904904164
+      },
+      "residual": {
+        "period_days": 4.090050012445598,
+        "epoch_btjd": 3861.183901575426,
+        "duration_hours": 1.725,
+        "depth_fraction": 0.0022050844048391383,
+        "depth_formal_error_fraction": 7.817655380566745e-05,
+        "power_log_likelihood_improvement": 403.58019690538896,
+        "depth_snr": 28.206467252580268,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.987523995264377,
+        "trial_period_count": 8289,
+        "expected_events_overlapping_baseline": 5,
+        "observed_events": 4,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 3861.183901575426,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 3865.2739515878716,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 3869.364001600317,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 3873.4540516127627,
+            "in_transit_cadences": 52
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 3877.544101625208,
+            "in_transit_cadences": 51
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 23.391628423793733,
+        "grid_step_days": 0.005564778608432963
+      },
+      "events": [
+        {
+          "cycle": 0,
+          "status": "accepted",
+          "center": 3861.1866793532035,
+          "depth_ppm": 2715.29235684006
+        },
+        {
+          "cycle": 1,
+          "status": "accepted",
+          "center": 3865.2767293656493,
+          "depth_ppm": 2426.38627091378
+        },
+        {
+          "cycle": 2,
+          "status": "insufficient local baseline"
+        },
+        {
+          "cycle": 3,
+          "status": "accepted",
+          "center": 3873.4471071683183,
+          "depth_ppm": 2328.414384441244
+        },
+        {
+          "cycle": 4,
+          "status": "accepted",
+          "center": 3877.5385460696525,
+          "depth_ppm": 2457.1206344097677
+        }
+      ]
+    }
+  ],
+  "width_days": 0.07187500000000001,
+  "strong_period_days": 8.345577415802117,
+  "scores": [
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        176
+      ],
+      "coefficients": [
+        2036.4173204829387,
+        4.142529568702979,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3837.4418192362546
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        177
+      ],
+      "coefficients": [
+        2037.0946165741973,
+        4.133854587540385,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1920.6483009310487
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        178
+      ],
+      "coefficients": [
+        2037.7737674999703,
+        4.125196141570743,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 148.97629530126366
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        179
+      ],
+      "coefficients": [
+        2038.4547225774752,
+        4.116554374321583,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1906.4976896637124
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        180
+      ],
+      "coefficients": [
+        2039.137431821645,
+        4.1079294255887016,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3799.5092977582312
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        181
+      ],
+      "coefficients": [
+        2039.8218459373525,
+        4.099321431494794,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5686.6038507715075
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        182
+      ],
+      "coefficients": [
+        2040.5079163116807,
+        4.0907305245474905,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7566.36345855881
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        183
+      ],
+      "coefficients": [
+        2041.195595006245,
+        4.082156833696585,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 9438.53144100197
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        264,
+        184
+      ],
+      "coefficients": [
+        2041.884834749578,
+        4.073600484390576,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 11303.044944781164
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        176
+      ],
+      "coefficients": [
+        2036.0126464747368,
+        4.132608787064534,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5122.262044553343
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        177
+      ],
+      "coefficients": [
+        2036.68601149954,
+        4.12398853647052,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3205.1602892973683
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        178
+      ],
+      "coefficients": [
+        2037.361251688661,
+        4.115384536325253,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1297.844895035356
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        179
+      ],
+      "coefficients": [
+        2038.0383164660448,
+        4.106796930501323,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 617.1755712970282
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        180
+      ],
+      "coefficients": [
+        2038.7171559480116,
+        4.098225859170449,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2504.545370597343
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        181
+      ],
+      "coefficients": [
+        2039.3977209355794,
+        4.089671458861334,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4389.874058484298
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        182
+      ],
+      "coefficients": [
+        2040.07996290684,
+        4.081133862516783,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6267.981521147455
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        183
+      ],
+      "coefficients": [
+        2040.7638340094,
+        4.072613199550204,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8138.510986175324
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        265,
+        184
+      ],
+      "coefficients": [
+        2041.449287052867,
+        4.064109595901298,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 10001.399212516792
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        176
+      ],
+      "coefficients": [
+        2035.6120166146723,
+        4.122726551326259,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6401.965232134713
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        177
+      ],
+      "coefficients": [
+        2036.2814674350784,
+        4.114160600907054,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4486.311538211739
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        178
+      ],
+      "coefficients": [
+        2036.9528134428526,
+        4.105610620266341,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2578.7260189216336
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        179
+      ],
+      "coefficients": [
+        2037.6260041706767,
+        4.097076753594466,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 680.7261948149278
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        180
+      ],
+      "coefficients": [
+        2038.3009898382804,
+        4.088559141411642,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1215.842762799349
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        181
+      ],
+      "coefficients": [
+        2038.9777213448792,
+        4.080057920624962,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3099.348648880915
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        182
+      ],
+      "coefficients": [
+        2039.6561502616632,
+        4.071573224584763,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4975.821662736845
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        183
+      ],
+      "coefficients": [
+        2040.3362288243236,
+        4.063105183140268,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6844.706191635853
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        266,
+        184
+      ],
+      "coefficients": [
+        2041.017909925662,
+        4.05465392269453,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8705.954078505674
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        176
+      ],
+      "coefficients": [
+        2035.2153895223041,
+        4.112882712016108,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7676.052877224562
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        177
+      ],
+      "coefficients": [
+        2035.880943008931,
+        4.104370635148262,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5762.257695584462
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        178
+      ],
+      "coefficients": [
+        2036.5484114025696,
+        4.095874251404174,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3856.32432225672
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        179
+      ],
+      "coefficients": [
+        2037.2177443465848,
+        4.0873937052653035,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1958.2661262663837
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        180
+      ],
+      "coefficients": [
+        2037.888892166094,
+        4.078929137573608,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 73.08569572068784
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        181
+      ],
+      "coefficients": [
+        2038.5618058605098,
+        4.070480685587707,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1815.139447804959
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        182
+      ],
+      "coefficients": [
+        2039.2364370961322,
+        4.062048483038477,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3689.9491142088
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        183
+      ],
+      "coefficients": [
+        2039.912738198798,
+        4.0536326601838555,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5557.15084657341
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        184
+      ],
+      "coefficients": [
+        2040.5906621465647,
+        4.045233343863075,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7416.723519085635
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        176
+      ],
+      "coefficients": [
+        2034.8227242780674,
+        4.1030771194020925,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8944.335770591155
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        177
+      ],
+      "coefficients": [
+        2035.484397307774,
+        4.094618493200605,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7032.528459375892
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        178
+      ],
+      "coefficients": [
+        2036.1480046640525,
+        4.086175287426017,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5128.549576196934
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        179
+      ],
+      "coefficients": [
+        2036.8134961028395,
+        4.077747646824993,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3232.4002148138925
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        180
+      ],
+      "coefficients": [
+        2037.4808220565594,
+        4.069335712535151,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1344.2722172432082
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        181
+      ],
+      "coefficients": [
+        2038.1499336267664,
+        4.06093962214046,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 538.7846561807442
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        182
+      ],
+      "coefficients": [
+        2038.8207825768447,
+        4.052559509726006,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2410.6482450911694
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        183
+      ],
+      "coefficients": [
+        2039.49332132476,
+        4.044195505932043,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4275.964548242089
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        268,
+        184
+      ],
+      "coefficients": [
+        2040.1675029358464,
+        4.035847738007452,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6133.764733773697
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        176
+      ],
+      "coefficients": [
+        2034.4339804178715,
+        4.0933096235183415,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 10206.739506730299
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        177
+      ],
+      "coefficients": [
+        2035.0917898715022,
+        4.084904028804918,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8296.967899602225
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        178
+      ],
+      "coefficients": [
+        2035.7515527744742,
+        4.076513585722636,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6395.012779058149
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        179
+      ],
+      "coefficients": [
+        2036.413218997136,
+        4.068138439258099,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4500.896766337829
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        180
+      ],
+      "coefficients": [
+        2037.0767390810793,
+        4.059778730819205,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2614.8011515909243
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        181
+      ],
+      "coefficients": [
+        2037.7420642318928,
+        4.051434598289741,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 739.078302685741
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        182
+      ],
+      "coefficients": [
+        2038.4091463119596,
+        4.043106176083356,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1139.6396071440975
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        183
+      ],
+      "coefficients": [
+        2039.0779378333143,
+        4.034793595196859,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3001.5328738012736
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        269,
+        184
+      ],
+      "coefficients": [
+        2039.748391950534,
+        4.026496983262925,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4857.2339458156985
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        176
+      ],
+      "coefficients": [
+        2034.049117927746,
+        4.083580074190555,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 11463.240230761592
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        177
+      ],
+      "coefficients": [
+        2034.7030806879404,
+        4.075227095462017,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 9555.524151985894
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        178
+      ],
+      "coefficients": [
+        2035.3590157267224,
+        4.066889003413994,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7655.609779518588
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        179
+      ],
+      "coefficients": [
+        2036.016873030636,
+        4.0585659432484285,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5763.528945122212
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        180
+      ],
+      "coefficients": [
+        2036.6766032522519,
+        4.050258056618785,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3879.4373004823965
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        181
+      ],
+      "coefficients": [
+        2037.338157703031,
+        4.041965481683774,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2004.1912771143316
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        182
+      ],
+      "coefficients": [
+        2038.001488346221,
+        4.033688353160606,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 180.18161415167106
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        183
+      ],
+      "coefficients": [
+        2038.666547789814,
+        4.025426802377545,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1735.4722539474492
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        270,
+        184
+      ],
+      "coefficients": [
+        2039.3332892795374,
+        4.0171809573258255,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3587.5595783865847
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        176
+      ],
+      "coefficients": [
+        2033.6680972385755,
+        4.073888321060687,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 12713.839103460703
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        177
+      ],
+      "coefficients": [
+        2034.3182301876286,
+        4.065587546457556,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 10808.187883856044
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        178
+      ],
+      "coefficients": [
+        2034.970353954233,
+        4.0573013973742835,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8910.31771987843
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        179
+      ],
+      "coefficients": [
+        2035.6244186428562,
+        4.049030019204244,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 7020.2615963292865
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        180
+      ],
+      "coefficients": [
+        2036.2803750188157,
+        4.040773553822316,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 5138.1469527926365
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        181
+      ],
+      "coefficients": [
+        2036.9381745012283,
+        4.032532139637921,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 3264.4651964134173
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        182
+      ],
+      "coefficients": [
+        2037.59776915602,
+        4.024305911647481,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1402.4846848782108
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        183
+      ],
+      "coefficients": [
+        2038.2591116889746,
+        4.016095001486212,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 496.4063746151974
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        271,
+        184
+      ],
+      "coefficients": [
+        2038.9221554388305,
+        4.0078995374793145,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2326.175080704201
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        176
+      ],
+      "coefficients": [
+        2033.2908792208718,
+        4.064234213611068,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 13958.550752192616
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        177
+      ],
+      "coefficients": [
+        2033.9371992386516,
+        4.055985234886299,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 12054.969708177368
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        178
+      ],
+      "coefficients": [
+        2034.5855283258768,
+        4.047750624256369,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 10159.144069442424
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        179
+      ],
+      "coefficients": [
+        2035.235816706626,
+        4.039530527282744,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 8271.104209401059
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        180
+      ],
+      "coefficients": [
+        2035.8880152606637,
+        4.03132508603827,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 6390.952828559848
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        181
+      ],
+      "coefficients": [
+        2036.542075516504,
+        4.023134439159476,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 4519.013663719671
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        182
+      ],
+      "coefficients": [
+        2037.197949644511,
+        4.014958721898226,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 2656.6028066023996
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        183
+      ],
+      "coefficients": [
+        2037.8555904500515,
+        4.006798066172818,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 817.3167023916656
+    },
+    {
+      "kind": "linear",
+      "gap_counts": [
+        272,
+        184
+      ],
+      "coefficients": [
+        2038.5149513666815,
+        3.9986526006184606,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 1081.3243227051123
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        176
+      ],
+      "coefficients": [
+        2039.9286391548173,
+        4.132616913673619,
+        3.6930930394795927,
+        -2.7321881685218017
+      ],
+      "frequency_per_orbit": 0.0072515387948555166,
+      "eligible": true,
+      "loo_rms_minutes": 788.5459416311327
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        177
+      ],
+      "coefficients": [
+        2036.3839668391754,
+        4.13568117773956,
+        -0.08584130640017304,
+        1.40330418479928
+      ],
+      "frequency_per_orbit": 0.00933047970700096,
+      "eligible": true,
+      "loo_rms_minutes": 182.57879811595208
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        178
+      ],
+      "coefficients": [
+        2039.0706014607804,
+        4.125398045355713,
+        -0.8941800357619817,
+        -1.163471659812258
+      ],
+      "frequency_per_orbit": 0.011405457995081303,
+      "eligible": true,
+      "loo_rms_minutes": 77.63660760289648
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        179
+      ],
+      "coefficients": [
+        2039.050649805947,
+        4.11567896062006,
+        -0.46578247137441975,
+        -1.1856001512134
+      ],
+      "frequency_per_orbit": 0.013476439263027329,
+      "eligible": true,
+      "loo_rms_minutes": 101.61502134363616
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        180
+      ],
+      "coefficients": [
+        2039.093686803561,
+        4.113300477566412,
+        4.377265476276431,
+        -2.519605309754434
+      ],
+      "frequency_per_orbit": 0.01554339000907179,
+      "eligible": true,
+      "loo_rms_minutes": 1952.2212783098469
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        181
+      ],
+      "coefficients": [
+        2043.100690103195,
+        4.089882323446104,
+        -2.045609114259922,
+        -4.874074085874088
+      ],
+      "frequency_per_orbit": 0.017606277611697863,
+      "eligible": true,
+      "loo_rms_minutes": 1359.1727921776276
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        182
+      ],
+      "coefficients": [
+        2036.7839586144773,
+        4.1050097617412895,
+        6.435920417304646,
+        -1.2193734831038898
+      ],
+      "frequency_per_orbit": 0.01966507031573228,
+      "eligible": true,
+      "loo_rms_minutes": 1251.4834707138427
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        183
+      ],
+      "coefficients": [
+        2049.4559700045997,
+        4.022498525324388,
+        -15.196251579882995,
+        -5.480645894773941
+      ],
+      "frequency_per_orbit": 0.021719737218628965,
+      "eligible": true,
+      "loo_rms_minutes": 5029.681683374755
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        184
+      ],
+      "coefficients": [
+        2035.5566873455004,
+        4.094976453409665,
+        9.92129894269302,
+        -1.7987888205856195
+      ],
+      "frequency_per_orbit": 0.023770248256920312,
+      "eligible": true,
+      "loo_rms_minutes": 5063.809634162624
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        176
+      ],
+      "coefficients": [
+        2033.7553066933272,
+        4.140330861880054,
+        1.8074805663996387,
+        3.7240764014036953
+      ],
+      "frequency_per_orbit": 0.009629033159633704,
+      "eligible": true,
+      "loo_rms_minutes": 560.1515550808357
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        177
+      ],
+      "coefficients": [
+        2054.3186604909597,
+        4.119976404006366,
+        -10.303463178952901,
+        -15.280829901832982
+      ],
+      "frequency_per_orbit": 0.011694858006621955,
+      "eligible": true,
+      "loo_rms_minutes": 2471.3344942343397
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        178
+      ],
+      "coefficients": [
+        2036.9030345068975,
+        4.115891578259088,
+        0.4238334512471893,
+        0.8261610115396829
+      ],
+      "frequency_per_orbit": 0.013756788467892411,
+      "eligible": true,
+      "loo_rms_minutes": 245.57003829826627
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        179
+      ],
+      "coefficients": [
+        2038.8274193294385,
+        4.1065828386744325,
+        -0.06948874313065906,
+        -1.018355406224271
+      ],
+      "frequency_per_orbit": 0.015814790064683004,
+      "eligible": true,
+      "loo_rms_minutes": 355.8530921030754
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        180
+      ],
+      "coefficients": [
+        2040.2342418070327,
+        4.096519556292222,
+        -1.23932135427375,
+        -2.113339764273696
+      ],
+      "frequency_per_orbit": 0.017868829205137327,
+      "eligible": true,
+      "loo_rms_minutes": 650.9082250865183
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        181
+      ],
+      "coefficients": [
+        2040.2289822000223,
+        4.090617082129907,
+        1.4939013041823388,
+        -3.1464519165259133
+      ],
+      "frequency_per_orbit": 0.019918873170439833,
+      "eligible": true,
+      "loo_rms_minutes": 788.2152353881154
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        182
+      ],
+      "coefficients": [
+        2042.6532039158044,
+        4.054082331016968,
+        -10.197151650923256,
+        0.18479514126732846
+      ],
+      "frequency_per_orbit": 0.02196489010112823,
+      "eligible": true,
+      "loo_rms_minutes": 3868.526387901444
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        183
+      ],
+      "coefficients": [
+        2041.4769636415867,
+        4.072259987524402,
+        2.988558014367935,
+        -5.440388974912739
+      ],
+      "frequency_per_orbit": 0.024006848983552542,
+      "eligible": true,
+      "loo_rms_minutes": 1797.903166485796
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        265,
+        184
+      ],
+      "coefficients": [
+        2024.087922852967,
+        4.101354142854662,
+        2.8808387988252893,
+        15.929501825787241
+      ],
+      "frequency_per_orbit": 0.026044719636529656,
+      "eligible": true,
+      "loo_rms_minutes": 6266.2907813351385
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        176
+      ],
+      "coefficients": [
+        2045.6678178297163,
+        4.135346803806756,
+        -17.281373148957726,
+        -4.6812865143996865
+      ],
+      "frequency_per_orbit": 0.011997290080853484,
+      "eligible": false,
+      "loo_rms_minutes": 7105.5508871594575
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        177
+      ],
+      "coefficients": [
+        2036.3235972122598,
+        4.111868757356987,
+        3.262140839671273,
+        0.6577502306531635
+      ],
+      "frequency_per_orbit": 0.014050102005642828,
+      "eligible": true,
+      "loo_rms_minutes": 564.0891992722127
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        178
+      ],
+      "coefficients": [
+        2034.9947256438809,
+        4.110617881784009,
+        -0.3583712177431744,
+        3.0724070942419264
+      ],
+      "frequency_per_orbit": 0.016099086806748097,
+      "eligible": true,
+      "loo_rms_minutes": 751.2869530205757
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        179
+      ],
+      "coefficients": [
+        2037.2456455302352,
+        4.097087776589721,
+        0.5641819698195512,
+        0.44667224356444035
+      ],
+      "frequency_per_orbit": 0.01814420992925747,
+      "eligible": true,
+      "loo_rms_minutes": 284.7256307458446
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        180
+      ],
+      "coefficients": [
+        2038.7334255546534,
+        4.088188528028353,
+        -0.08240399742762948,
+        -0.9020249516771927
+      ],
+      "frequency_per_orbit": 0.020185437697799236,
+      "eligible": true,
+      "loo_rms_minutes": 203.6511833665595
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        181
+      ],
+      "coefficients": [
+        2041.229937745,
+        4.074938119330205,
+        -4.166679476378949,
+        -1.1678339911745461
+      ],
+      "frequency_per_orbit": 0.022222737302876938,
+      "eligible": true,
+      "loo_rms_minutes": 2624.3565404503283
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        182
+      ],
+      "coefficients": [
+        2040.921861090127,
+        4.069789252224045,
+        0.059050716401800776,
+        -3.4727569695456784
+      ],
+      "frequency_per_orbit": 0.02425607678736441,
+      "eligible": true,
+      "loo_rms_minutes": 1048.5480055798419
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        183
+      ],
+      "coefficients": [
+        2027.3656242734703,
+        4.085612168902139,
+        6.8928643760533665,
+        9.794082606587805
+      ],
+      "frequency_per_orbit": 0.026285425033169774,
+      "eligible": true,
+      "loo_rms_minutes": 4332.177946228761
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        266,
+        184
+      ],
+      "coefficients": [
+        2045.6673113189513,
+        4.034472712442325,
+        -2.7259729778971598,
+        -7.504231466075302
+      ],
+      "frequency_per_orbit": 0.028310751748068075,
+      "eligible": true,
+      "loo_rms_minutes": 1785.662569709428
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        176
+      ],
+      "coefficients": [
+        2042.8100153554312,
+        4.087598428622444,
+        4.196009556455416,
+        -6.386542979055409
+      ],
+      "frequency_per_orbit": 0.014356345379175295,
+      "eligible": true,
+      "loo_rms_minutes": 1285.6032059519055
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        177
+      ],
+      "coefficients": [
+        2031.0253750135198,
+        4.130527403130412,
+        -1.2532898453524384,
+        7.5123810093101895
+      ],
+      "frequency_per_orbit": 0.016396246621174115,
+      "eligible": true,
+      "loo_rms_minutes": 835.1576695176607
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        178
+      ],
+      "coefficients": [
+        2039.4504201357831,
+        4.08719116621121,
+        3.0374424016792574,
+        -2.9039517960748165
+      ],
+      "frequency_per_orbit": 0.018432387039211684,
+      "eligible": true,
+      "loo_rms_minutes": 1362.0201579816053
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        179
+      ],
+      "coefficients": [
+        2036.4954325961955,
+        4.088744601498455,
+        0.5504933848755021,
+        1.3099271521397902
+      ],
+      "frequency_per_orbit": 0.02046473200861132,
+      "eligible": true,
+      "loo_rms_minutes": 312.9443957105565
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        180
+      ],
+      "coefficients": [
+        2038.322192714712,
+        4.0789032306092325,
+        -0.14058187748297205,
+        -0.4240623528137555
+      ],
+      "frequency_per_orbit": 0.022493247776895542,
+      "eligible": true,
+      "loo_rms_minutes": 80.88464493817467
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        181
+      ],
+      "coefficients": [
+        2039.1031214186114,
+        4.069855206424183,
+        -0.41749757603490395,
+        -1.1468556249637725
+      ],
+      "frequency_per_orbit": 0.024517901450325952,
+      "eligible": true,
+      "loo_rms_minutes": 215.05252430572696
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        182
+      ],
+      "coefficients": [
+        2038.1449765525404,
+        4.067346689791714,
+        3.950331913602375,
+        -1.830415523684417
+      ],
+      "frequency_per_orbit": 0.026538660980580775,
+      "eligible": true,
+      "loo_rms_minutes": 2929.0019660779403
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        183
+      ],
+      "coefficients": [
+        2042.479463830667,
+        4.047254234478484,
+        -1.9982258758699423,
+        -4.181805587080736
+      ],
+      "frequency_per_orbit": 0.028555495151619925,
+      "eligible": true,
+      "loo_rms_minutes": 2249.879419529547
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        267,
+        184
+      ],
+      "coefficients": [
+        2035.9369325372272,
+        4.061234877436741,
+        6.597276724516266,
+        -1.3380455802034554
+      ],
+      "frequency_per_orbit": 0.0305683735666894,
+      "eligible": true,
+      "loo_rms_minutes": 2074.282539067443
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        176
+      ],
+      "coefficients": [
+        2024.2469100596204,
+        4.166028379217022,
+        0.8433792728831531,
+        14.068641156389221
+      ],
+      "frequency_per_orbit": 0.016706234937553632,
+      "eligible": true,
+      "loo_rms_minutes": 2214.2863917574123
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        177
+      ],
+      "coefficients": [
+        2046.0376452276373,
+        4.064921935436257,
+        0.021558696284348044,
+        -8.923236833875826
+      ],
+      "frequency_per_orbit": 0.01873332684025908,
+      "eligible": true,
+      "loo_rms_minutes": 2003.0346904716375
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        178
+      ],
+      "coefficients": [
+        2034.0889671146626,
+        4.092842576076671,
+        2.695409376203126,
+        3.046813667022759
+      ],
+      "frequency_per_orbit": 0.020756723270229593,
+      "eligible": true,
+      "loo_rms_minutes": 1272.7287178370377
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        179
+      ],
+      "coefficients": [
+        2044.872490396277,
+        4.07340370347944,
+        -4.860218469000441,
+        -6.565718653538914
+      ],
+      "frequency_per_orbit": 0.022776389539232555,
+      "eligible": true,
+      "loo_rms_minutes": 3602.538325491485
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        180
+      ],
+      "coefficients": [
+        2037.12611604558,
+        4.069645489823653,
+        0.707320613256952,
+        0.5871134536080018
+      ],
+      "frequency_per_orbit": 0.02479229182393594,
+      "eligible": true,
+      "loo_rms_minutes": 207.8211597845625
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        181
+      ],
+      "coefficients": [
+        2038.6116601475221,
+        4.060752776241744,
+        0.045343659866886626,
+        -0.7562846099709029
+      ],
+      "frequency_per_orbit": 0.026804397152631942,
+      "eligible": true,
+      "loo_rms_minutes": 342.47866908380075
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        182
+      ],
+      "coefficients": [
+        2040.0873563576852,
+        4.051361405539891,
+        -1.251430530785404,
+        -1.767571428999005
+      ],
+      "frequency_per_orbit": 0.028812673392113464,
+      "eligible": true,
+      "loo_rms_minutes": 1032.6105236235048
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        183
+      ],
+      "coefficients": [
+        2040.1118601214557,
+        4.045880055693701,
+        1.209700429058234,
+        -3.3630832898209646
+      ],
+      "frequency_per_orbit": 0.030817089234719153,
+      "eligible": true,
+      "loo_rms_minutes": 1252.7347568483196
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        268,
+        184
+      ],
+      "coefficients": [
+        2043.59905890798,
+        4.019305039036133,
+        -6.327063512150958,
+        -1.54225410623923
+      ],
+      "frequency_per_orbit": 0.032817614185523536,
+      "eligible": true,
+      "loo_rms_minutes": 4032.564065272606
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        176
+      ],
+      "coefficients": [
+        2050.370548146427,
+        4.042695051015108,
+        -5.376712706536299,
+        -11.580754269205167
+      ],
+      "frequency_per_orbit": 0.019046994694992714,
+      "eligible": true,
+      "loo_rms_minutes": 3152.8276447952344
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        177
+      ],
+      "coefficients": [
+        2032.5603376796703,
+        4.098272365641218,
+        7.327045558571726,
+        2.616005703640535
+      ],
+      "frequency_per_orbit": 0.02106137771359784,
+      "eligible": true,
+      "loo_rms_minutes": 3922.7378282615687
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        178
+      ],
+      "coefficients": [
+        2042.0599848801803,
+        4.084677652416292,
+        -11.535027330893776,
+        -0.6032051392462758
+      ],
+      "frequency_per_orbit": 0.023072129675803632,
+      "eligible": false,
+      "loo_rms_minutes": 6704.907422028559
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        179
+      ],
+      "coefficients": [
+        2036.57660692701,
+        4.06563680561162,
+        3.3000724545898064,
+        -0.15349271558964914
+      ],
+      "frequency_per_orbit": 0.02507921583587669,
+      "eligible": true,
+      "loo_rms_minutes": 801.0826588464877
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        180
+      ],
+      "coefficients": [
+        2035.2068882014664,
+        4.064365130172294,
+        0.27435978457112914,
+        2.9665896335688813
+      ],
+      "frequency_per_orbit": 0.0270826023057128,
+      "eligible": true,
+      "loo_rms_minutes": 1458.951631896763
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        181
+      ],
+      "coefficients": [
+        2037.5337670776926,
+        4.05136527557359,
+        0.6470102783162828,
+        0.14945225344743554
+      ],
+      "frequency_per_orbit": 0.02908225604175374,
+      "eligible": true,
+      "loo_rms_minutes": 246.39323339682846
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        182
+      ],
+      "coefficients": [
+        2038.7585257457777,
+        4.042810870763389,
+        -0.0935751894746619,
+        -0.8784671474316313
+      ],
+      "frequency_per_orbit": 0.031078144832052623,
+      "eligible": true,
+      "loo_rms_minutes": 154.13257654734957
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        183
+      ],
+      "coefficients": [
+        2041.5805933295828,
+        4.032199332737668,
+        -2.904073483599144,
+        -1.7637805827319946
+      ],
+      "frequency_per_orbit": 0.03307023728350034,
+      "eligible": true,
+      "loo_rms_minutes": 2787.872119964905
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        269,
+        184
+      ],
+      "coefficients": [
+        2040.7329932604812,
+        4.025727970844274,
+        -0.25102755350552447,
+        -3.445277903657484
+      ],
+      "frequency_per_orbit": 0.035058502809196646,
+      "eligible": true,
+      "loo_rms_minutes": 1278.3480396478571
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        176
+      ],
+      "coefficients": [
+        2043.7547175262973,
+        4.061166773364685,
+        8.81470389152604,
+        -10.896587446132209
+      ],
+      "frequency_per_orbit": 0.021378660640446467,
+      "eligible": false,
+      "loo_rms_minutes": 8289.423318041625
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        177
+      ],
+      "coefficients": [
+        2025.5994407144979,
+        4.140277106146881,
+        -6.904528450641017,
+        16.497200710323934
+      ],
+      "frequency_per_orbit": 0.023380434349410284,
+      "eligible": false,
+      "loo_rms_minutes": 13284.564491938394
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        178
+      ],
+      "coefficients": [
+        2042.7414736695816,
+        4.042691248092029,
+        2.6706069893307904,
+        -7.077330334528098
+      ],
+      "frequency_per_orbit": 0.025378640496832805,
+      "eligible": true,
+      "loo_rms_minutes": 2289.22832896613
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        179
+      ],
+      "coefficients": [
+        2031.6017449589647,
+        4.082381258148991,
+        0.24948120335047652,
+        7.217177715509278
+      ],
+      "frequency_per_orbit": 0.02737324428537502,
+      "eligible": true,
+      "loo_rms_minutes": 1519.733726491723
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        180
+      ],
+      "coefficients": [
+        2039.20507355515,
+        4.042662852264698,
+        2.268670859887412,
+        -3.131904473751863
+      ],
+      "frequency_per_orbit": 0.029364211768083348,
+      "eligible": true,
+      "loo_rms_minutes": 1819.5322841175025
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        181
+      ],
+      "coefficients": [
+        2036.5997453775913,
+        4.043213553264736,
+        0.8990244471375887,
+        1.1946126396614654
+      ],
+      "frequency_per_orbit": 0.0313515098355146,
+      "eligible": true,
+      "loo_rms_minutes": 635.6360318085672
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        182
+      ],
+      "coefficients": [
+        2038.2108640777765,
+        4.033595700933394,
+        0.0997843100150173,
+        -0.31816527228775576
+      ],
+      "frequency_per_orbit": 0.033335106202973974,
+      "eligible": true,
+      "loo_rms_minutes": 82.28987715690532
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        183
+      ],
+      "coefficients": [
+        2039.139332844164,
+        4.024950239050211,
+        -0.49809120857370986,
+        -1.0861306366767163
+      ],
+      "frequency_per_orbit": 0.035314969397920226,
+      "eligible": true,
+      "loo_rms_minutes": 390.7325840793221
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        270,
+        184
+      ],
+      "coefficients": [
+        2037.2267590542501,
+        4.020884731265894,
+        3.205308558515209,
+        -0.2756843634362599
+      ],
+      "frequency_per_orbit": 0.037291068747524636,
+      "eligible": true,
+      "loo_rms_minutes": 3727.1807112041147
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        176
+      ],
+      "coefficients": [
+        2020.5282969310092,
+        4.146168954162663,
+        2.8788983533228585,
+        18.113456977246127
+      ],
+      "frequency_per_orbit": 0.02370126880690282,
+      "eligible": false,
+      "loo_rms_minutes": 14499.150318576058
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        177
+      ],
+      "coefficients": [
+        2049.3233019830645,
+        4.018716130062994,
+        -3.4496017960118555,
+        -11.512273525409546
+      ],
+      "frequency_per_orbit": 0.025690531907479386,
+      "eligible": true,
+      "loo_rms_minutes": 2995.811827507371
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        178
+      ],
+      "coefficients": [
+        2024.857691974561,
+        4.117165445636909,
+        3.7529048901294053,
+        13.475735833566516
+      ],
+      "frequency_per_orbit": 0.02767629003311456,
+      "eligible": true,
+      "loo_rms_minutes": 3203.9311781552215
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        179
+      ],
+      "coefficients": [
+        2045.3942898523421,
+        4.021511494677334,
+        -1.5213845387400513,
+        -8.483088513938297
+      ],
+      "frequency_per_orbit": 0.029658508340592693,
+      "eligible": true,
+      "loo_rms_minutes": 2969.6262980156857
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        180
+      ],
+      "coefficients": [
+        2034.365231446212,
+        4.046844344477355,
+        3.2575366033424307,
+        2.3471193241977524
+      ],
+      "frequency_per_orbit": 0.031637152829898985,
+      "eligible": true,
+      "loo_rms_minutes": 1936.6555018711874
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        181
+      ],
+      "coefficients": [
+        2041.374742831452,
+        4.028852793267458,
+        -2.8008967003729,
+        -3.570798294781453
+      ],
+      "frequency_per_orbit": 0.033612190331507974,
+      "eligible": true,
+      "loo_rms_minutes": 3941.98117079961
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        182
+      ],
+      "coefficients": [
+        2037.2730612952091,
+        4.024551651543306,
+        0.8765055908536216,
+        0.40637289850604763
+      ],
+      "frequency_per_orbit": 0.03558358849381216,
+      "eligible": true,
+      "loo_rms_minutes": 278.62861361981504
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        183
+      ],
+      "coefficients": [
+        2038.5164157021165,
+        4.015938277553926,
+        0.09190950947744476,
+        -0.6144663331268676
+      ],
+      "frequency_per_orbit": 0.037551315770710136,
+      "eligible": true,
+      "loo_rms_minutes": 264.87772074168356
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        271,
+        184
+      ],
+      "coefficients": [
+        2039.9391580741894,
+        4.007049167768022,
+        -1.2925699792487964,
+        -1.4304625851985853
+      ],
+      "frequency_per_orbit": 0.03951534140933877,
+      "eligible": true,
+      "loo_rms_minutes": 1305.5133564058358
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        176
+      ],
+      "coefficients": [
+        2051.647670094052,
+        4.0096046178350475,
+        -11.212997394505404,
+        -10.309506098144231
+      ],
+      "frequency_per_orbit": 0.02601485526560332,
+      "eligible": true,
+      "loo_rms_minutes": 4703.794305711052
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        177
+      ],
+      "coefficients": [
+        2018.5608253908304,
+        4.146262059887085,
+        13.657749812006857,
+        15.128538152230307
+      ],
+      "frequency_per_orbit": 0.027991705593335192,
+      "eligible": true,
+      "loo_rms_minutes": 4054.995655560495
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        178
+      ],
+      "coefficients": [
+        2049.9114259022676,
+        3.9992395803718903,
+        -7.789230234849632,
+        -10.186212251981368
+      ],
+      "frequency_per_orbit": 0.029965112637487024,
+      "eligible": true,
+      "loo_rms_minutes": 4793.612161330122
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        179
+      ],
+      "coefficients": [
+        2033.9268578170486,
+        4.047041941363941,
+        6.997280455486065,
+        -0.0941412050727561
+      ],
+      "frequency_per_orbit": 0.031935041514561724,
+      "eligible": true,
+      "loo_rms_minutes": 4946.829433598344
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        180
+      ],
+      "coefficients": [
+        2039.6596902219885,
+        4.036686307101939,
+        -7.200766674249353,
+        1.211356113260852
+      ],
+      "frequency_per_orbit": 0.03390145817710144,
+      "eligible": true,
+      "loo_rms_minutes": 6307.073951947872
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        181
+      ],
+      "coefficients": [
+        2036.780952119915,
+        4.020568663222744,
+        3.15262455223075,
+        -0.8956639797798298
+      ],
+      "frequency_per_orbit": 0.035864329401154804,
+      "eligible": true,
+      "loo_rms_minutes": 1131.9567560101223
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        182
+      ],
+      "coefficients": [
+        2035.667580315912,
+        4.018854105621628,
+        0.6271699551576251,
+        2.528634645708579
+      ],
+      "frequency_per_orbit": 0.03782362277389839,
+      "eligible": true,
+      "loo_rms_minutes": 1963.136207253582
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        183
+      ],
+      "coefficients": [
+        2037.7154196096728,
+        4.006698249651744,
+        0.6802223483937073,
+        -0.048686267062134025
+      ],
+      "frequency_per_orbit": 0.039779306681390736,
+      "eligible": true,
+      "loo_rms_minutes": 230.38218207017187
+    },
+    {
+      "kind": "modulated",
+      "gap_counts": [
+        272,
+        184
+      ],
+      "coefficients": [
+        2038.8040763022732,
+        3.9984181338088343,
+        -0.16147108831086815,
+        -0.8724851798310722
+      ],
+      "frequency_per_orbit": 0.04173135029647579,
+      "eligible": true,
+      "loo_rms_minutes": 165.5304223313551
+    }
+  ],
+  "winners": {
+    "linear": {
+      "kind": "linear",
+      "gap_counts": [
+        267,
+        180
+      ],
+      "coefficients": [
+        2037.888892166094,
+        4.078929137573608,
+        0.0,
+        0.0
+      ],
+      "frequency_per_orbit": 0.0,
+      "eligible": true,
+      "loo_rms_minutes": 73.08569572068784
+    },
+    "modulated": {
+      "kind": "modulated",
+      "gap_counts": [
+        264,
+        178
+      ],
+      "coefficients": [
+        2039.0706014607804,
+        4.125398045355713,
+        -0.8941800357619817,
+        -1.163471659812258
+      ],
+      "frequency_per_orbit": 0.011405457995081303,
+      "eligible": true,
+      "loo_rms_minutes": 77.63660760289648
+    }
+  },
+  "forecast_sha256": "92bff703f4c98d71cc25f46c0284dee79ce1dea0ff7d3d6a68e77f435e660bb8"
+}
