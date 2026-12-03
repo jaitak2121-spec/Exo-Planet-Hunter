@@ -1,0 +1,1391 @@
+{
+  "sectors": [
+    {
+      "sector": 27,
+      "all": {
+        "event": {
+          "count": 4,
+          "median_ppm": 2401.130264988671,
+          "contrast": 15.733812215022844,
+          "passes": true
+        },
+        "mean": {
+          "count": 4,
+          "median_ppm": -360.2947046357774,
+          "contrast": -0.5226545342564842,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 4,
+          "median_ppm": 2145.23645760889,
+          "contrast": 7.256966967680003,
+          "passes": true
+        },
+        "joint": {
+          "count": 4,
+          "median_ppm": 2016.0710224143563,
+          "contrast": 16.925945632908707,
+          "passes": true
+        },
+        "single": {
+          "count": 4,
+          "median_ppm": 2323.682458204246,
+          "contrast": 13.585131805577932,
+          "passes": true
+        }
+      },
+      "common": {
+        "event": {
+          "count": 4,
+          "median_ppm": 2401.130264988671,
+          "contrast": 15.733812215022844,
+          "passes": true
+        },
+        "mean": {
+          "count": 4,
+          "median_ppm": -360.2947046357774,
+          "contrast": -0.5226545342564842,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 4,
+          "median_ppm": 2145.23645760889,
+          "contrast": 7.256966967680003,
+          "passes": true
+        },
+        "joint": {
+          "count": 4,
+          "median_ppm": 2016.0710224143563,
+          "contrast": 16.925945632908707,
+          "passes": true
+        },
+        "single": {
+          "count": 4,
+          "median_ppm": 2323.682458204246,
+          "contrast": 13.585131805577932,
+          "passes": true
+        }
+      },
+      "common_cycles": [
+        -87,
+        -84,
+        -83,
+        -82
+      ]
+    },
+    {
+      "sector": 67,
+      "all": {
+        "event": {
+          "count": 5,
+          "median_ppm": 2410.1055443140895,
+          "contrast": 21.70705930263872,
+          "passes": true
+        },
+        "mean": {
+          "count": 5,
+          "median_ppm": -573.7542300857657,
+          "contrast": -2.0994780460757676,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 4,
+          "median_ppm": 172.01907095049097,
+          "contrast": 1.6485921706221722,
+          "passes": false
+        },
+        "joint": {
+          "count": 5,
+          "median_ppm": 2107.6252427434383,
+          "contrast": 16.159140161412086,
+          "passes": true
+        },
+        "single": {
+          "count": 5,
+          "median_ppm": 2363.9714415759627,
+          "contrast": 23.630330765349456,
+          "passes": true
+        }
+      },
+      "common": {
+        "event": {
+          "count": 4,
+          "median_ppm": 2249.7001962477616,
+          "contrast": 18.457799181997174,
+          "passes": true
+        },
+        "mean": {
+          "count": 4,
+          "median_ppm": -648.6153916461235,
+          "contrast": -6.27235304180833,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 4,
+          "median_ppm": 172.01907095049097,
+          "contrast": 1.6485921706221722,
+          "passes": false
+        },
+        "joint": {
+          "count": 4,
+          "median_ppm": 2057.203568974042,
+          "contrast": 12.252838711305728,
+          "passes": true
+        },
+        "single": {
+          "count": 4,
+          "median_ppm": 2243.6522529867275,
+          "contrast": 20.66435594233385,
+          "passes": true
+        }
+      },
+      "common_cycles": [
+        181,
+        182,
+        184,
+        185
+      ]
+    },
+    {
+      "sector": 94,
+      "all": {
+        "event": {
+          "count": 4,
+          "median_ppm": 2315.784902116813,
+          "contrast": 19.482012686431194,
+          "passes": true
+        },
+        "mean": {
+          "count": 4,
+          "median_ppm": -733.2496453926751,
+          "contrast": -2.2253930698589968,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 4,
+          "median_ppm": 148.63695186856376,
+          "contrast": 1.6675479160882012,
+          "passes": false
+        },
+        "joint": {
+          "count": 3,
+          "median_ppm": -176.77951802297366,
+          "contrast": -1.596646045490863,
+          "passes": false
+        }
+      },
+      "common": {
+        "event": {
+          "count": 3,
+          "median_ppm": 2360.2758261618283,
+          "contrast": 14.04062305755072,
+          "passes": true
+        },
+        "mean": {
+          "count": 3,
+          "median_ppm": -790.704660868391,
+          "contrast": -4.643947999109921,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 3,
+          "median_ppm": 136.27267982263547,
+          "contrast": 1.0825161522818871,
+          "passes": false
+        },
+        "joint": {
+          "count": 3,
+          "median_ppm": -176.77951802297366,
+          "contrast": -1.596646045490863,
+          "passes": false
+        }
+      },
+      "common_cycles": [
+        361,
+        363,
+        364
+      ]
+    },
+    {
+      "sector": 104,
+      "all": {
+        "event": {
+          "count": 6,
+          "median_ppm": 2354.3875873631714,
+          "contrast": 10.211835780055491,
+          "passes": true
+        },
+        "mean": {
+          "count": 5,
+          "median_ppm": 301.83687395368696,
+          "contrast": 2.246520237304776,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 6,
+          "median_ppm": -105.37902780616281,
+          "contrast": -1.0981843561670521,
+          "passes": false
+        },
+        "joint": {
+          "count": 6,
+          "median_ppm": 451.19657990050354,
+          "contrast": 0.7979098754062472,
+          "passes": false
+        }
+      },
+      "common": {
+        "event": {
+          "count": 5,
+          "median_ppm": 2356.7827746252547,
+          "contrast": 16.75924314462772,
+          "passes": true
+        },
+        "mean": {
+          "count": 5,
+          "median_ppm": 301.83687395368696,
+          "contrast": 2.246520237304776,
+          "passes": false
+        },
+        "catalogue": {
+          "count": 5,
+          "median_ppm": -139.72270970996624,
+          "contrast": -1.191791187886357,
+          "passes": false
+        },
+        "joint": {
+          "count": 5,
+          "median_ppm": 649.1105866813784,
+          "contrast": 0.9833208000047348,
+          "passes": false
+        }
+      },
+      "common_cycles": [
+        439,
+        440,
+        442,
+        443,
+        444
+      ]
+    }
+  ],
+  "events": [
+    {
+      "sector": 27,
+      "cycle": -87,
+      "center_btjd": 2037.94623,
+      "published_error_minutes": 4.3632,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -34.81919999983802,
+        "catalogue": 50.96448008676816,
+        "joint": -16.518433453384205,
+        "single": 1.4815665466812789
+      },
+      "depths_ppm": {
+        "event": 2456.891710759246,
+        "mean": 1407.2037962292727,
+        "catalogue": 1394.0686343807406,
+        "joint": 1996.7912725530334,
+        "single": 2505.3250983098073
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          69,
+          70
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          51,
+          70,
+          70
+        ],
+        "single": [
+          51,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 2037.9434522222223,
+        "offset_minutes": -4,
+        "depth_ppm": 2414.1213460814856
+      }
+    },
+    {
+      "sector": 27,
+      "cycle": -86,
+      "center_btjd": 2042.00827,
+      "published_error_minutes": 2.2608,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -58.7663999999495,
+        "catalogue": 29.36592008711159,
+        "joint": -18.418849237204995,
+        "single": -6.876737959282764
+      },
+      "depths_ppm": {
+        "event": null,
+        "mean": null,
+        "catalogue": null,
+        "joint": null,
+        "single": null
+      },
+      "sample_counts": {
+        "event": [
+          0,
+          35,
+          50
+        ],
+        "mean": [
+          2,
+          5,
+          70
+        ],
+        "catalogue": [
+          0,
+          49,
+          36
+        ],
+        "joint": [
+          0,
+          25,
+          60
+        ],
+        "single": [
+          0,
+          31,
+          54
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 27,
+      "cycle": -85,
+      "center_btjd": 2046.07458,
+      "published_error_minutes": 2.7504,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -76.56479999986914,
+        "catalogue": 13.916160086992022,
+        "joint": -14.170465021161363,
+        "single": -9.086242465382384
+      },
+      "depths_ppm": {
+        "event": null,
+        "mean": null,
+        "catalogue": null,
+        "joint": null,
+        "single": null
+      },
+      "sample_counts": {
+        "event": [
+          0,
+          0,
+          0
+        ],
+        "mean": [
+          0,
+          0,
+          0
+        ],
+        "catalogue": [
+          0,
+          0,
+          0
+        ],
+        "joint": [
+          0,
+          0,
+          0
+        ],
+        "single": [
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 27,
+      "cycle": -84,
+      "center_btjd": 2050.14405,
+      "published_error_minutes": 4.7952,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -89.81280000014522,
+        "catalogue": 3.016800086843432,
+        "joint": -5.371680804819334,
+        "single": -6.745346971511026
+      },
+      "depths_ppm": {
+        "event": 2346.2105022256096,
+        "mean": -85.57349269200375,
+        "catalogue": 2339.669926327392,
+        "joint": 2363.177595749999,
+        "single": 2387.5537744275643
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          52
+        ],
+        "mean": [
+          51,
+          70,
+          7
+        ],
+        "catalogue": [
+          52,
+          70,
+          53
+        ],
+        "joint": [
+          52,
+          70,
+          49
+        ],
+        "single": [
+          52,
+          69,
+          48
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 2050.1482166666665,
+        "offset_minutes": 6,
+        "depth_ppm": 2331.3421005550313
+      }
+    },
+    {
+      "sector": 27,
+      "cycle": -83,
+      "center_btjd": 2054.2192,
+      "published_error_minutes": 2.5631999999999997,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -94.88159999978961,
+        "catalogue": 0.29664008667168673,
+        "joint": 11.60630341117212,
+        "single": 3.774748522992013
+      },
+      "depths_ppm": {
+        "event": 1943.8759708911846,
+        "mean": -1135.8170100203013,
+        "catalogue": 1950.8029888903877,
+        "joint": 1940.91013487796,
+        "single": 1876.4834731259673
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          69
+        ],
+        "mean": [
+          52,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          69,
+          70
+        ],
+        "single": [
+          52,
+          70,
+          69
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 2054.2164222222223,
+        "offset_minutes": -4,
+        "depth_ppm": 1785.7417896258783
+      }
+    },
+    {
+      "sector": 27,
+      "cycle": -82,
+      "center_btjd": 2058.29358,
+      "published_error_minutes": 4.924799999999999,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -101.05919999958132,
+        "catalogue": -3.5323199129925342,
+        "joint": 27.4754876276711,
+        "single": 13.186044016692904
+      },
+      "depths_ppm": {
+        "event": 2456.0500277517326,
+        "mean": -635.015916579551,
+        "catalogue": 2431.273203174933,
+        "joint": 2035.3507722756792,
+        "single": 2259.8111419809275
+      },
+      "sample_counts": {
+        "event": [
+          51,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          69,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ],
+        "single": [
+          52,
+          70,
+          69
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 2058.29358,
+        "offset_minutes": 0,
+        "depth_ppm": 2397.075769927963
+      }
+    },
+    {
+      "sector": 67,
+      "cycle": 180,
+      "center_btjd": 3126.92521,
+      "published_error_minutes": 2.7648,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -72.12960000026214,
+        "catalogue": 640.740960086332,
+        "joint": -18.575463517845492,
+        "single": 10.376777064739144
+      },
+      "depths_ppm": {
+        "event": 2480.3772570998194,
+        "mean": 365.22554443618736,
+        "catalogue": null,
+        "joint": 2146.6719480892625,
+        "single": 2455.6500064774054
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          70
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          0,
+          0,
+          0
+        ],
+        "joint": [
+          51,
+          70,
+          70
+        ],
+        "single": [
+          52,
+          69,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3126.923821111111,
+        "offset_minutes": -2,
+        "depth_ppm": 2203.6587237279614
+      }
+    },
+    {
+      "sector": 67,
+      "cycle": 181,
+      "center_btjd": 3130.99262,
+      "published_error_minutes": 2.0592,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -88.34399999992456,
+        "catalogue": 626.8752000867971,
+        "joint": -12.743079301217222,
+        "single": 5.6059267468663165
+      },
+      "depths_ppm": {
+        "event": 2089.2948481814333,
+        "mean": -573.7542300857657,
+        "catalogue": 280.5204488979252,
+        "joint": 2107.6252427434383,
+        "single": 2123.3330643974923
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          69,
+          70
+        ],
+        "catalogue": [
+          51,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ],
+        "single": [
+          52,
+          69,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3130.994008888889,
+        "offset_minutes": 2,
+        "depth_ppm": 2207.9765186851905
+      }
+    },
+    {
+      "sector": 67,
+      "cycle": 182,
+      "center_btjd": 3135.05644,
+      "published_error_minutes": 3.7584,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -109.72799999995914,
+        "catalogue": 607.8398400862352,
+        "joint": -12.080295084961108,
+        "single": -4.334523572033504
+      },
+      "depths_ppm": {
+        "event": 2068.7695746652857,
+        "mean": -522.3447818740734,
+        "catalogue": 340.3079537176445,
+        "joint": 2006.7818952046457,
+        "single": 2060.7062167179447
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          69
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ],
+        "single": [
+          52,
+          70,
+          69
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3135.05644,
+        "offset_minutes": 0,
+        "depth_ppm": 2182.81035283148
+      }
+    },
+    {
+      "sector": 67,
+      "cycle": 184,
+      "center_btjd": 3143.19552,
+      "published_error_minutes": 2.4192,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -136.02239999971061,
+        "catalogue": 586.2427200867387,
+        "joint": 5.718873347868794,
+        "single": -7.7418242075509625
+      },
+      "depths_ppm": {
+        "event": 2420.927210945778,
+        "mean": -889.0260916588621,
+        "catalogue": 63.51769300305676,
+        "joint": 2473.484301038553,
+        "single": 2363.9714415759627
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          69,
+          70
+        ],
+        "mean": [
+          52,
+          69,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          69
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ],
+        "single": [
+          52,
+          70,
+          69
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3143.19552,
+        "offset_minutes": 0,
+        "depth_ppm": 2345.266306760156
+      }
+    },
+    {
+      "sector": 67,
+      "cycle": 185,
+      "center_btjd": 3147.26951,
+      "published_error_minutes": 1.3392000000000002,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": -142.7615999997215,
+        "catalogue": 581.8521600868553,
+        "joint": 21.02645756349375,
+        "single": -3.037474525772268
+      },
+      "depths_ppm": {
+        "event": 2410.1055443140895,
+        "mean": -723.4765532064813,
+        "catalogue": -4.980068172955043,
+        "joint": 1840.5437896242827,
+        "single": 2410.1055443140895
+      },
+      "sample_counts": {
+        "event": [
+          37,
+          49,
+          42
+        ],
+        "mean": [
+          32,
+          49,
+          48
+        ],
+        "catalogue": [
+          40,
+          53,
+          58
+        ],
+        "joint": [
+          37,
+          49,
+          45
+        ],
+        "single": [
+          37,
+          49,
+          42
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 94,
+      "cycle": 360,
+      "center_btjd": 3861.18649,
+      "published_error_minutes": 0.9792000000000001,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 72.84960000040883,
+        "catalogue": 1208.4753600870317,
+        "joint": -1756.413120388679
+      },
+      "depths_ppm": {
+        "event": 2271.293978071798,
+        "mean": 113.8905125339651,
+        "catalogue": 161.00122391449202,
+        "joint": null
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          69
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          0,
+          0,
+          7
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3861.185101111111,
+        "offset_minutes": -2,
+        "depth_ppm": 2454.9480072542037
+      }
+    },
+    {
+      "sector": 94,
+      "cycle": 361,
+      "center_btjd": 3865.27455,
+      "published_error_minutes": 0.9072,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 86.37119999999413,
+        "catalogue": 1224.3456000867445,
+        "joint": -1720.844736172803
+      },
+      "depths_ppm": {
+        "event": 2360.2758261618283,
+        "mean": -675.7946299169593,
+        "catalogue": 25.00579343500675,
+        "joint": -385.83677017922645
+      },
+      "sample_counts": {
+        "event": [
+          51,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3865.275938888889,
+        "offset_minutes": 2,
+        "depth_ppm": 2163.639340913192
+      }
+    },
+    {
+      "sector": 94,
+      "cycle": 362,
+      "center_btjd": 3869.36369,
+      "published_error_minutes": 0.8496,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 101.44800000023679,
+        "catalogue": 1241.7710400871147,
+        "joint": -1683.7211519562698
+      },
+      "depths_ppm": {
+        "event": null,
+        "mean": null,
+        "catalogue": null,
+        "joint": null
+      },
+      "sample_counts": {
+        "event": [
+          0,
+          0,
+          0
+        ],
+        "mean": [
+          0,
+          0,
+          0
+        ],
+        "catalogue": [
+          0,
+          0,
+          0
+        ],
+        "joint": [
+          21,
+          70,
+          0
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 94,
+      "cycle": 363,
+      "center_btjd": 3873.45092,
+      "published_error_minutes": 0.7776,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 113.77440000054776,
+        "catalogue": 1256.4460800868983,
+        "joint": -1649.347967740323
+      },
+      "depths_ppm": {
+        "event": 2009.3326004673172,
+        "mean": -790.704660868391,
+        "catalogue": 366.14545217461546,
+        "joint": -176.77951802297366
+      },
+      "sample_counts": {
+        "event": [
+          51,
+          70,
+          70
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          48,
+          64,
+          43
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3873.4495311111114,
+        "offset_minutes": -2,
+        "depth_ppm": 2025.5650743285298
+      }
+    },
+    {
+      "sector": 94,
+      "cycle": 364,
+      "center_btjd": 3877.53936,
+      "published_error_minutes": 0.7632,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 127.84320000071602,
+        "catalogue": 1272.863520087194,
+        "joint": -1613.232383523864
+      },
+      "depths_ppm": {
+        "event": 2448.5150999948855,
+        "mean": -1128.4750879508865,
+        "catalogue": 136.27267982263547,
+        "joint": -87.76121825393446
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 3877.542137777778,
+        "offset_minutes": 4,
+        "depth_ppm": 2334.7797460178685
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 438,
+      "center_btjd": 4179.32822,
+      "published_error_minutes": 1.0368000000000002,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 80.72640000114916,
+        "catalogue": 1399.546080086584,
+        "joint": -28.887151526432717
+      },
+      "depths_ppm": {
+        "event": 1436.186903867709,
+        "mean": null,
+        "catalogue": null,
+        "joint": 215.77486896973141
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          13,
+          69
+        ],
+        "mean": [
+          32,
+          0,
+          69
+        ],
+        "catalogue": [
+          0,
+          0,
+          0
+        ],
+        "joint": [
+          52,
+          27,
+          55
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 439,
+      "center_btjd": 4183.40524,
+      "published_error_minutes": 0.9504,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 78.35040000092704,
+        "catalogue": 1399.5187200864893,
+        "joint": -9.216367309709312
+      },
+      "depths_ppm": {
+        "event": 2538.699954544699,
+        "mean": 145.88589616970626,
+        "catalogue": 258.16111000720457,
+        "joint": 2383.878457901778
+      },
+      "sample_counts": {
+        "event": [
+          51,
+          70,
+          70
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          70,
+          69
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 4183.40524,
+        "offset_minutes": 0,
+        "depth_ppm": 2127.9541438730694
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 440,
+      "center_btjd": 4187.48503,
+      "published_error_minutes": 0.8928,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 79.96319999947445,
+        "catalogue": 1403.480160086474,
+        "joint": 14.443216905783629
+      },
+      "depths_ppm": {
+        "event": 2351.992400101088,
+        "mean": -47.322394404414325,
+        "catalogue": -71.03534590235938,
+        "joint": 2158.266061749181
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          69
+        ],
+        "mean": [
+          52,
+          70,
+          69
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          52,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 4187.480863333333,
+        "offset_minutes": -6,
+        "depth_ppm": 2250.146464970064
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 441,
+      "center_btjd": 4191.56156,
+      "published_error_minutes": 0.8496,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 76.88160000005155,
+        "catalogue": 1402.7472000871785,
+        "joint": 33.408401121996576
+      },
+      "depths_ppm": {
+        "event": null,
+        "mean": null,
+        "catalogue": -56.51396241557194,
+        "joint": null
+      },
+      "sample_counts": {
+        "event": [
+          0,
+          0,
+          0
+        ],
+        "mean": [
+          0,
+          0,
+          0
+        ],
+        "catalogue": [
+          51,
+          70,
+          70
+        ],
+        "joint": [
+          0,
+          0,
+          0
+        ]
+      },
+      "local": {
+        "status": "insufficient baseline coverage"
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 442,
+      "center_btjd": 4195.6402,
+      "published_error_minutes": 0.8784,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 76.8383999998332,
+        "catalogue": 1405.052640085778,
+        "joint": 55.41198533741408
+      },
+      "depths_ppm": {
+        "event": 2023.901784332205,
+        "mean": 399.7317057856664,
+        "catalogue": -283.0697679467864,
+        "joint": 649.1105866813784
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          70
+        ],
+        "mean": [
+          52,
+          70,
+          69
+        ],
+        "catalogue": [
+          52,
+          70,
+          70
+        ],
+        "joint": [
+          51,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 4195.638811111111,
+        "offset_minutes": -2,
+        "depth_ppm": 2150.5925514410887
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 443,
+      "center_btjd": 4199.71651,
+      "published_error_minutes": 0.8928,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 73.4400000005553,
+        "catalogue": 1404.0028800866276,
+        "joint": 74.0603695550817
+      },
+      "depths_ppm": {
+        "event": 2695.22846490855,
+        "mean": 301.83687395368696,
+        "catalogue": -207.01651144439114,
+        "joint": 253.28257311962864
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          69,
+          70
+        ],
+        "mean": [
+          51,
+          70,
+          70
+        ],
+        "catalogue": [
+          52,
+          69,
+          70
+        ],
+        "joint": [
+          52,
+          69,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 4199.715121111111,
+        "offset_minutes": -2,
+        "depth_ppm": 2500.0861184743267
+      }
+    },
+    {
+      "sector": 104,
+      "cycle": 444,
+      "center_btjd": 4203.79412,
+      "published_error_minutes": 0.9935999999999999,
+      "event_minus_clock_minutes": {
+        "event": 0.0,
+        "mean": 71.91359999982524,
+        "catalogue": 1404.825120086025,
+        "joint": 94.5807537699875
+      },
+      "depths_ppm": {
+        "event": 2356.7827746252547,
+        "mean": 579.9827567334326,
+        "catalogue": -139.72270970996624,
+        "joint": -271.5973598446109
+      },
+      "sample_counts": {
+        "event": [
+          52,
+          70,
+          69
+        ],
+        "mean": [
+          52,
+          70,
+          69
+        ],
+        "catalogue": [
+          51,
+          70,
+          69
+        ],
+        "joint": [
+          51,
+          70,
+          70
+        ]
+      },
+      "local": {
+        "status": "measured",
+        "center_btjd": 4203.792731111111,
+        "offset_minutes": -2,
+        "depth_ppm": 2306.2914810417587
+      }
+    }
+  ]
+}
