@@ -1,0 +1,573 @@
+{
+  "blind": {
+    "sectors": [
+      {
+        "strong": {
+          "period_days": 9.726302604742456,
+          "epoch_btjd": 1842.5825640830565,
+          "duration_hours": 3.5250000000000004,
+          "depth_fraction": 0.0019138442471959322,
+          "depth_formal_error_fraction": 9.012954081921377e-06,
+          "power_log_likelihood_improvement": 22962.266227888475,
+          "depth_snr": 212.34372546453048,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.989307937227975,
+          "trial_period_count": 10186,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 3,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 1842.5825640830565,
+              "in_transit_cadences": 89
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 1852.3088666877989,
+              "in_transit_cadences": 106
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 1862.0351692925415,
+              "in_transit_cadences": 106
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 63.51690010936111,
+          "grid_step_days": 0.02560825233479669
+        },
+        "residual": {
+          "period_days": 6.290795686000874,
+          "epoch_btjd": 1848.5002814238617,
+          "duration_hours": 3.5250000000000004,
+          "depth_fraction": 0.0004030912588528134,
+          "depth_formal_error_fraction": 7.672172480011319e-06,
+          "power_log_likelihood_improvement": 1417.260145197655,
+          "depth_snr": 52.539389580070896,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.99510599631324,
+          "trial_period_count": 10016,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 4,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 1848.5002814238617,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 1854.7910771098625,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 1861.0818727958633,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 1867.3726684818644,
+              "in_transit_cadences": 105
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 17.216282012103072,
+          "grid_step_days": 0.010894644558755662
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "accepted",
+            "center": 1848.447503646084,
+            "depth_ppm": 50.56917683471566
+          },
+          {
+            "cycle": 1,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 2,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 3,
+            "status": "accepted",
+            "center": 1867.3851684818644,
+            "depth_ppm": 1018.5309364918486
+          }
+        ]
+      },
+      {
+        "strong": {
+          "period_days": 9.113509813449161,
+          "epoch_btjd": 2507.930707339295,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.0008801112039624841,
+          "depth_formal_error_fraction": 1.2956323170537019e-05,
+          "power_log_likelihood_improvement": 2329.5692913058883,
+          "depth_snr": 67.9290870085641,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.967724105013701,
+          "trial_period_count": 8503,
+          "expected_events_overlapping_baseline": 2,
+          "observed_events": 2,
+          "passes_event_coverage": false,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2507.930707339295,
+              "in_transit_cadences": 72
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2517.0442171527443,
+              "in_transit_cadences": 74
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 26.607245130260175,
+          "grid_step_days": 0.026931608010416497
+        },
+        "residual": {
+          "period_days": 8.237204991716055,
+          "epoch_btjd": 2504.165082339295,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.0008515524831350322,
+          "depth_formal_error_fraction": 1.2920291731146542e-05,
+          "power_log_likelihood_improvement": 2193.5440200009994,
+          "depth_snr": 65.90814672413482,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.967724105013701,
+          "trial_period_count": 8503,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 2,
+          "passes_event_coverage": false,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2504.165082339295,
+              "in_transit_cadences": 73
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2512.4022873310114,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2520.639492322727,
+              "in_transit_cadences": 74
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 29.494464416522597,
+          "grid_step_days": 0.022001384316778783
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "accepted",
+            "center": 2504.156749005962,
+            "depth_ppm": 1913.0643624196641
+          },
+          {
+            "cycle": 1,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 2,
+            "status": "accepted",
+            "center": 2520.6381034338383,
+            "depth_ppm": 533.9991146002733
+          }
+        ]
+      },
+      {
+        "strong": {
+          "period_days": 9.26712457817905,
+          "epoch_btjd": 2526.354744581603,
+          "duration_hours": 3.5250000000000004,
+          "depth_fraction": 0.0004996261451302983,
+          "depth_formal_error_fraction": 8.868595076500043e-06,
+          "power_log_likelihood_improvement": 1619.5622701883658,
+          "depth_snr": 56.33656073149681,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.997094060829069,
+          "trial_period_count": 8749,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 3,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2526.354744581603,
+              "in_transit_cadences": 106
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2535.621869159782,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2544.888993737961,
+              "in_transit_cadences": 105
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 11.550858948147674,
+          "grid_step_days": 0.027066968864037477
+        },
+        "residual": {
+          "period_days": 6.332040999733338,
+          "epoch_btjd": 2531.6059850745182,
+          "duration_hours": 6.0,
+          "depth_fraction": 0.00032345607351650464,
+          "depth_formal_error_fraction": 6.534467660226689e-06,
+          "power_log_likelihood_improvement": 1275.3906658313738,
+          "depth_snr": 49.49998842067627,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.973689509428823,
+          "trial_period_count": 8559,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 4,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2531.6059850745182,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2537.9380260742514,
+              "in_transit_cadences": 122
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2544.270067073985,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 2550.6021080737182,
+              "in_transit_cadences": 109
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 10.220984855108336,
+          "grid_step_days": 0.012916197459146517
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 1,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 2,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 3,
+            "status": "insufficient local baseline"
+          }
+        ]
+      }
+    ],
+    "status": "fewer than two training centers, inconsistent blind peaks"
+  },
+  "tracked": {
+    "sectors": [
+      {
+        "strong": {
+          "period_days": 9.726302604742456,
+          "epoch_btjd": 1842.5825640830565,
+          "duration_hours": 3.5250000000000004,
+          "depth_fraction": 0.0019138442471959322,
+          "depth_formal_error_fraction": 9.012954081921377e-06,
+          "power_log_likelihood_improvement": 22962.266227888475,
+          "depth_snr": 212.34372546453048,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.989307937227975,
+          "trial_period_count": 10186,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 3,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 1842.5825640830565,
+              "in_transit_cadences": 89
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 1852.3088666877989,
+              "in_transit_cadences": 106
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 1862.0351692925415,
+              "in_transit_cadences": 106
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 63.51690010936111,
+          "grid_step_days": 0.02560825233479669
+        },
+        "residual": {
+          "period_days": 6.290795686000874,
+          "epoch_btjd": 1848.5002814238617,
+          "duration_hours": 3.5250000000000004,
+          "depth_fraction": 0.0004030912588528134,
+          "depth_formal_error_fraction": 7.672172480011319e-06,
+          "power_log_likelihood_improvement": 1417.260145197655,
+          "depth_snr": 52.539389580070896,
+          "minimum_tested_period_days": 0.35,
+          "maximum_tested_period_days": 9.99510599631324,
+          "trial_period_count": 10016,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 4,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 1848.5002814238617,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 1854.7910771098625,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 1861.0818727958633,
+              "in_transit_cadences": 105
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 1867.3726684818644,
+              "in_transit_cadences": 105
+            }
+          ],
+          "signal_type": "transit-like signal",
+          "score": 17.216282012103072,
+          "grid_step_days": 0.010894644558755662
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "accepted",
+            "center": 1848.447503646084,
+            "depth_ppm": 50.56917683471566
+          },
+          {
+            "cycle": 1,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 2,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 3,
+            "status": "accepted",
+            "center": 1867.3851684818644,
+            "depth_ppm": 1018.5309364918486
+          }
+        ]
+      },
+      {
+        "strong": {
+          "period_days": 9.596942780099381,
+          "epoch_btjd": 2504.165082339295,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.0006670722908640944,
+          "depth_formal_error_fraction": 1.2935093967440532e-05,
+          "power_log_likelihood_improvement": 1342.7176103876332,
+          "depth_snr": 51.57073404671122,
+          "minimum_tested_period_days": 9.531776552647607,
+          "maximum_tested_period_days": 9.920828656837305,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 3,
+          "observed_events": 2,
+          "passes_event_coverage": false,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2504.165082339295,
+              "in_transit_cadences": 73
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2513.7620251193944,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2523.358967899494,
+              "in_transit_cadences": 74
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "residual": {
+          "period_days": 6.40025553093729,
+          "epoch_btjd": 2504.243207339295,
+          "duration_hours": 2.475,
+          "depth_fraction": 0.00045128177537846927,
+          "depth_formal_error_fraction": 1.1331696440048384e-05,
+          "power_log_likelihood_improvement": 803.325594624573,
+          "depth_snr": 39.82473213662458,
+          "minimum_tested_period_days": 6.164979772280857,
+          "maximum_tested_period_days": 6.416611599720891,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 4,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2504.243207339295,
+              "in_transit_cadences": 19
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2510.6434628702323,
+              "in_transit_cadences": 74
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2517.04371840117,
+              "in_transit_cadences": 75
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 2523.443973932107,
+              "in_transit_cadences": 24
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 1,
+            "status": "coverage, boundary or depth rejection"
+          },
+          {
+            "cycle": 2,
+            "status": "accepted",
+            "center": 2517.0339961789477,
+            "depth_ppm": 1466.0146211026606
+          },
+          {
+            "cycle": 3,
+            "status": "insufficient local baseline"
+          }
+        ]
+      },
+      {
+        "strong": {
+          "period_days": 9.602778561662227,
+          "epoch_btjd": 2531.975057081603,
+          "duration_hours": 6.0,
+          "depth_fraction": 0.00032265399708678635,
+          "depth_formal_error_fraction": 8.306304538545375e-06,
+          "power_log_likelihood_improvement": 772.2509523418914,
+          "depth_snr": 38.8444699552625,
+          "minimum_tested_period_days": 9.531776552647607,
+          "maximum_tested_period_days": 9.920828656837305,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 2,
+          "observed_events": 2,
+          "passes_event_coverage": false,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2531.975057081603,
+              "in_transit_cadences": 180
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2541.577835643265,
+              "in_transit_cadences": 180
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "residual": {
+          "period_days": 6.170641488398258,
+          "epoch_btjd": 2526.389119581603,
+          "duration_hours": 5.025,
+          "depth_fraction": 0.00043076566852077715,
+          "depth_formal_error_fraction": 7.515767357146624e-06,
+          "power_log_likelihood_improvement": 1692.7941911252276,
+          "depth_snr": 57.31492847648735,
+          "minimum_tested_period_days": 6.164979772280857,
+          "maximum_tested_period_days": 6.416611599720891,
+          "trial_period_count": 401,
+          "expected_events_overlapping_baseline": 4,
+          "observed_events": 3,
+          "passes_event_coverage": true,
+          "events": [
+            {
+              "cycle": 0,
+              "center_btjd": 2526.389119581603,
+              "in_transit_cadences": 151
+            },
+            {
+              "cycle": 1,
+              "center_btjd": 2532.5597610700015,
+              "in_transit_cadences": 150
+            },
+            {
+              "cycle": 2,
+              "center_btjd": 2538.7304025584,
+              "in_transit_cadences": 0
+            },
+            {
+              "cycle": 3,
+              "center_btjd": 2544.901044046798,
+              "in_transit_cadences": 143
+            }
+          ],
+          "signal_type": "transit-like signal"
+        },
+        "events": [
+          {
+            "cycle": 0,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 1,
+            "status": "accepted",
+            "center": 2532.6500388477793,
+            "depth_ppm": 74.95065987914045
+          },
+          {
+            "cycle": 2,
+            "status": "insufficient local baseline"
+          },
+          {
+            "cycle": 3,
+            "status": "accepted",
+            "center": 2544.8954884912423,
+            "depth_ppm": 647.6136500064429
+          }
+        ]
+      }
+    ],
+    "status": "fewer than two training centers"
+  }
+}
