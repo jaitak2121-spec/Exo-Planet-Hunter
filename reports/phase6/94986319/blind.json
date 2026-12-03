@@ -1,0 +1,559 @@
+{
+  "product": "tess2018319095959-s0005-0000000094986319-0125-s_lc.fits",
+  "sha256": "884b71658fe341e29a9c9eb5193cd1b6a98ddf2d296385eed726c41bd0ccfd93",
+  "runs": {
+    "blind": {
+      "peak": {
+        "period_days": 8.028900063483034,
+        "epoch_btjd": 1440.1412464633408,
+        "duration_hours": 2.475,
+        "depth_fraction": 0.001568196584688337,
+        "depth_formal_error_fraction": 4.793707616419344e-05,
+        "power_log_likelihood_improvement": 542.0575236904615,
+        "depth_snr": 32.713646934096914,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 3,
+        "observed_events": 3,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1440.1412464633408,
+            "in_transit_cadences": 74
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1448.1701465268238,
+            "in_transit_cadences": 74
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1456.1990465903068,
+            "in_transit_cadences": 74
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 29.434314832480162,
+        "grid_step_days": 0.018261734000400764
+      },
+      "seconds": 0.46983533300226554
+    },
+    "masked": {
+      "peak": {
+        "period_days": 5.193750229964599,
+        "epoch_btjd": 1441.2928089633408,
+        "duration_hours": 0.75,
+        "depth_fraction": 0.0006263654303709652,
+        "depth_formal_error_fraction": 6.796945588765877e-05,
+        "power_log_likelihood_improvement": 42.738610965358596,
+        "depth_snr": 9.215395683117341,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 5,
+        "observed_events": 5,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1441.2928089633408,
+            "in_transit_cadences": 21
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1446.4865591933053,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1451.68030942327,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 1456.8740596532346,
+            "in_transit_cadences": 23
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 1462.0678098831993,
+            "in_transit_cadences": 22
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 8.533294801917636,
+        "grid_step_days": 0.0076417129890336
+      },
+      "seconds": 0.5676761670038104
+    },
+    "subtracted": {
+      "peak": {
+        "period_days": 5.193750229964599,
+        "epoch_btjd": 1441.2928089633408,
+        "duration_hours": 0.75,
+        "depth_fraction": 0.000627242320526634,
+        "depth_formal_error_fraction": 6.79651326596839e-05,
+        "power_log_likelihood_improvement": 42.8583599128882,
+        "depth_snr": 9.22888392887235,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 5,
+        "observed_events": 5,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1441.2928089633408,
+            "in_transit_cadences": 21
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1446.4865591933053,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1451.68030942327,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 1456.8740596532346,
+            "in_transit_cadences": 23
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 1462.0678098831993,
+            "in_transit_cadences": 22
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 8.59323505665484,
+        "grid_step_days": 0.0076417129890336
+      },
+      "seconds": 0.5541305419901619
+    },
+    "biweight": {
+      "peak": {
+        "period_days": 5.193750229964599,
+        "epoch_btjd": 1441.2928089633408,
+        "duration_hours": 0.75,
+        "depth_fraction": 0.0006369470668086569,
+        "depth_formal_error_fraction": 6.79689337445638e-05,
+        "power_log_likelihood_improvement": 44.195521005182805,
+        "depth_snr": 9.371149902135993,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 5,
+        "observed_events": 5,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1441.2928089633408,
+            "in_transit_cadences": 21
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1446.4865591933053,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1451.68030942327,
+            "in_transit_cadences": 22
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 1456.8740596532346,
+            "in_transit_cadences": 23
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 1462.0678098831993,
+            "in_transit_cadences": 22
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 8.935495905131217,
+        "grid_step_days": 0.0076417129890336
+      },
+      "seconds": 0.47827433299971744
+    },
+    "iteration2": {
+      "peak": {
+        "period_days": 1.7306717469123902,
+        "epoch_btjd": 1439.559996463341,
+        "duration_hours": 1.2750000000000001,
+        "depth_fraction": 0.000298205327930357,
+        "depth_formal_error_fraction": 3.252905843540119e-05,
+        "power_log_likelihood_improvement": 43.28089266756114,
+        "depth_snr": 9.167351970010353,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 14,
+        "observed_events": 13,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1439.559996463341,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1441.2906682102532,
+            "in_transit_cadences": 31
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1443.0213399571658,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 1444.752011704078,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 1446.4826834509904,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 5,
+            "center_btjd": 1448.213355197903,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 6,
+            "center_btjd": 1449.9440269448153,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 7,
+            "center_btjd": 1451.6746986917276,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 8,
+            "center_btjd": 1453.40537043864,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 9,
+            "center_btjd": 1455.1360421855525,
+            "in_transit_cadences": 38
+          },
+          {
+            "cycle": 10,
+            "center_btjd": 1456.8667139324648,
+            "in_transit_cadences": 39
+          },
+          {
+            "cycle": 11,
+            "center_btjd": 1458.597385679377,
+            "in_transit_cadences": 39
+          },
+          {
+            "cycle": 12,
+            "center_btjd": 1460.3280574262897,
+            "in_transit_cadences": 39
+          },
+          {
+            "cycle": 13,
+            "center_btjd": 1462.058729173202,
+            "in_transit_cadences": 39
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 9.167351970010353,
+        "grid_step_days": 0.000848510407481684
+      },
+      "seconds": 0.47079975000815466
+    },
+    "iteration3": {
+      "peak": {
+        "period_days": 0.5681001451233897,
+        "epoch_btjd": 1438.1521839633408,
+        "duration_hours": 6.0,
+        "depth_fraction": 5.659102444170177e-05,
+        "depth_formal_error_fraction": 1.1339968243897957e-05,
+        "power_log_likelihood_improvement": 22.492993983491008,
+        "depth_snr": 4.9904041373443375,
+        "minimum_tested_period_days": 0.35,
+        "maximum_tested_period_days": 9.98130273292284,
+        "trial_period_count": 9733,
+        "expected_events_overlapping_baseline": 46,
+        "observed_events": 44,
+        "passes_event_coverage": true,
+        "events": [
+          {
+            "cycle": 0,
+            "center_btjd": 1438.1521839633408,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 1,
+            "center_btjd": 1438.7202841084643,
+            "in_transit_cadences": 176
+          },
+          {
+            "cycle": 2,
+            "center_btjd": 1439.2883842535875,
+            "in_transit_cadences": 178
+          },
+          {
+            "cycle": 3,
+            "center_btjd": 1439.856484398711,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 4,
+            "center_btjd": 1440.4245845438343,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 5,
+            "center_btjd": 1440.9926846889578,
+            "in_transit_cadences": 161
+          },
+          {
+            "cycle": 6,
+            "center_btjd": 1441.5607848340812,
+            "in_transit_cadences": 166
+          },
+          {
+            "cycle": 7,
+            "center_btjd": 1442.1288849792045,
+            "in_transit_cadences": 179
+          },
+          {
+            "cycle": 8,
+            "center_btjd": 1442.696985124328,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 9,
+            "center_btjd": 1443.2650852694512,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 10,
+            "center_btjd": 1443.8331854145747,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 11,
+            "center_btjd": 1444.4012855596982,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 12,
+            "center_btjd": 1444.9693857048214,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 13,
+            "center_btjd": 1445.537485849945,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 14,
+            "center_btjd": 1446.1055859950682,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 15,
+            "center_btjd": 1446.6736861401916,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 16,
+            "center_btjd": 1447.2417862853151,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 17,
+            "center_btjd": 1447.8098864304384,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 18,
+            "center_btjd": 1448.3779865755619,
+            "in_transit_cadences": 166
+          },
+          {
+            "cycle": 19,
+            "center_btjd": 1448.9460867206851,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 20,
+            "center_btjd": 1449.5141868658086,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 21,
+            "center_btjd": 1450.082287010932,
+            "in_transit_cadences": 96
+          },
+          {
+            "cycle": 22,
+            "center_btjd": 1450.6503871560553,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 23,
+            "center_btjd": 1451.2184873011788,
+            "in_transit_cadences": 0
+          },
+          {
+            "cycle": 24,
+            "center_btjd": 1451.786587446302,
+            "in_transit_cadences": 131
+          },
+          {
+            "cycle": 25,
+            "center_btjd": 1452.3546875914255,
+            "in_transit_cadences": 179
+          },
+          {
+            "cycle": 26,
+            "center_btjd": 1452.922787736549,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 27,
+            "center_btjd": 1453.4908878816723,
+            "in_transit_cadences": 113
+          },
+          {
+            "cycle": 28,
+            "center_btjd": 1454.0589880267958,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 29,
+            "center_btjd": 1454.627088171919,
+            "in_transit_cadences": 170
+          },
+          {
+            "cycle": 30,
+            "center_btjd": 1455.1951883170425,
+            "in_transit_cadences": 103
+          },
+          {
+            "cycle": 31,
+            "center_btjd": 1455.763288462166,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 32,
+            "center_btjd": 1456.3313886072892,
+            "in_transit_cadences": 111
+          },
+          {
+            "cycle": 33,
+            "center_btjd": 1456.8994887524127,
+            "in_transit_cadences": 103
+          },
+          {
+            "cycle": 34,
+            "center_btjd": 1457.467588897536,
+            "in_transit_cadences": 178
+          },
+          {
+            "cycle": 35,
+            "center_btjd": 1458.0356890426594,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 36,
+            "center_btjd": 1458.603789187783,
+            "in_transit_cadences": 103
+          },
+          {
+            "cycle": 37,
+            "center_btjd": 1459.1718893329062,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 38,
+            "center_btjd": 1459.7399894780297,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 39,
+            "center_btjd": 1460.308089623153,
+            "in_transit_cadences": 103
+          },
+          {
+            "cycle": 40,
+            "center_btjd": 1460.8761897682764,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 41,
+            "center_btjd": 1461.4442899133999,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 42,
+            "center_btjd": 1462.0123900585231,
+            "in_transit_cadences": 103
+          },
+          {
+            "cycle": 43,
+            "center_btjd": 1462.5804902036466,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 44,
+            "center_btjd": 1463.1485903487699,
+            "in_transit_cadences": 180
+          },
+          {
+            "cycle": 45,
+            "center_btjd": 1463.7166904938933,
+            "in_transit_cadences": 87
+          }
+        ],
+        "signal_type": "transit-like signal",
+        "score": 4.9904041373443375,
+        "grid_step_days": 9.142763230901574e-05
+      },
+      "seconds": 0.43948275000730064
+    },
+    "tls": {
+      "peak": {
+        "period_days": 5.194039068011124,
+        "epoch_btjd": 1441.2895931371775,
+        "duration_hours": 0.8457913647738724,
+        "depth_fraction": 0.0006929533791751874,
+        "sde": 12.968266955580294,
+        "passes_event_coverage": true,
+        "minimum_tested_period_days": 0.6015000155388781,
+        "maximum_tested_period_days": 8.573997506738952
+      },
+      "seconds": 4.705008750010165
+    }
+  },
+  "mask_flags": [],
+  "kept": 16985,
+  "total": 17322,
+  "box_coefficients": [
+    1.000007343450147,
+    -0.0022773752827529178
+  ],
+  "design_rank": 2,
+  "preprocessing_seconds": {
+    "reflect": 0.001504416999523528,
+    "biweight": 0.05045462500129361
+  }
+}

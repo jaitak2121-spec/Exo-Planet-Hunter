@@ -1,0 +1,87 @@
+{
+  "blind": {
+    "period_days": 5.656975056594021,
+    "epoch_btjd": 1389.5045148281822,
+    "duration_hours": 1.2750000000000001,
+    "depth_fraction": 0.003075483268245526,
+    "depth_formal_error_fraction": 0.00015379146095221958,
+    "power_log_likelihood_improvement": 201.1252454473142,
+    "depth_snr": 19.9977505201087,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.992652909725559,
+    "trial_period_count": 6040,
+    "expected_events_overlapping_baseline": 3,
+    "observed_events": 2,
+    "passes_event_coverage": false,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1389.5045148281822,
+        "in_transit_cadences": 37
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1395.1614898847763,
+        "in_transit_cadences": 0
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1400.8184649413702,
+        "in_transit_cadences": 38
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 19.9977505201087,
+    "grid_step_days": 0.014610130067427729
+  },
+  "masked": {
+    "period_days": 3.3584423327583073,
+    "epoch_btjd": 1387.0982648281822,
+    "duration_hours": 1.2750000000000001,
+    "depth_fraction": 0.0008484783726329905,
+    "depth_formal_error_fraction": 8.840440650400693e-05,
+    "power_log_likelihood_improvement": 46.92703876985518,
+    "depth_snr": 9.597693216734996,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.992652909725559,
+    "trial_period_count": 6040,
+    "expected_events_overlapping_baseline": 6,
+    "observed_events": 6,
+    "passes_event_coverage": true,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1387.0982648281822,
+        "in_transit_cadences": 38
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1390.4567071609406,
+        "in_transit_cadences": 39
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1393.8151494936988,
+        "in_transit_cadences": 38
+      },
+      {
+        "cycle": 3,
+        "center_btjd": 1397.1735918264571,
+        "in_transit_cadences": 39
+      },
+      {
+        "cycle": 4,
+        "center_btjd": 1400.5320341592155,
+        "in_transit_cadences": 39
+      },
+      {
+        "cycle": 5,
+        "center_btjd": 1403.8904764919737,
+        "in_transit_cadences": 39
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 9.597693216734996,
+    "grid_step_days": 0.005149433687974492
+  }
+}

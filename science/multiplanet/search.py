@@ -59,6 +59,7 @@ def bls(lc):
 
 
 def tls(lc):
+    import setuptools  # Initialize bundled distutils for batman on Python 3.13.
     from transitleastsquares import transitleastsquares
     # Bins with no observations are absent.
     _,i=np.unique(np.floor((lc.time-lc.time[0])*144).astype(int),return_inverse=True)

@@ -1,0 +1,97 @@
+[
+  {
+    "product": "tess2018263035959-s0003-0000000259377017-0123-s_lc.fits",
+    "sha256": "edaa0de029f6fde3d045352887ef1a2950bb9b38fc18075066c81d7638feb695",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0002/5937/7017/tess2018263035959-s0003-0000000259377017-0123-s_lc.fits"
+  },
+  {
+    "product": "tess2018292075959-s0004-0000000259377017-0124-s_lc.fits",
+    "sha256": "09f1e69d89dce001e447fbc509b9453f033b2428d183add334b43b93dbc8c93b",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0004/0000/0002/5937/7017/tess2018292075959-s0004-0000000259377017-0124-s_lc.fits"
+  },
+  {
+    "product": "tess2018263035959-s0003-0000000120896927-0123-s_lc.fits",
+    "sha256": "21dd5dec27fba1a5e3368bd74430d2451cc2783c5856b532a89fb716eaf3a2b1",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0003/0000/0001/2089/6927/tess2018263035959-s0003-0000000120896927-0123-s_lc.fits"
+  },
+  {
+    "product": "tess2018292075959-s0004-0000000120896927-0124-s_lc.fits",
+    "sha256": "a0d03d3e07a18ab133fe1fe31b9f3d45870a8c0f7a00d8dd2e5759bfd2e70f5e",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0004/0000/0001/2089/6927/tess2018292075959-s0004-0000000120896927-0124-s_lc.fits"
+  },
+  {
+    "product": "tess2018234235059-s0002-0000000307210830-0121-s_lc.fits",
+    "sha256": "516d3ee2210ba33214026ac1255d06e112723c6053f5a33872f457b0526ba8d4",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0003/0721/0830/tess2018234235059-s0002-0000000307210830-0121-s_lc.fits"
+  },
+  {
+    "product": "tess2018319095959-s0005-0000000307210830-0125-s_lc.fits",
+    "sha256": "a54fa0f1ec9b4bd860083d9dbef49ccd667f1959e3c210e5c480ee6368e6a0ae",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0005/0000/0003/0721/0830/tess2018319095959-s0005-0000000307210830-0125-s_lc.fits"
+  },
+  {
+    "product": "tess2018234235059-s0002-0000000251848941-0121-s_lc.fits",
+    "sha256": "49647ea17936186db1ebac8b6db7a1332729f855dce4f8d1e49b00b5ef7dd5d1",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0002/5184/8941/tess2018234235059-s0002-0000000251848941-0121-s_lc.fits"
+  },
+  {
+    "product": "tess2020238165205-s0029-0000000251848941-0193-s_lc.fits",
+    "sha256": "1c7a82e7b1b37b2db14c7eaab49fdcf8d4d691a5fc5871832eda5b24d1c69e3c",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0029/0000/0002/5184/8941/tess2020238165205-s0029-0000000251848941-0193-s_lc.fits"
+  },
+  {
+    "product": "tess2019085135100-s0010-0000000260647166-0140-s_lc.fits",
+    "sha256": "b34f550520f07ed1448c8c7e06c0d0ae88a6fd8cea00211be0cd1d7f274d04f4",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0010/0000/0002/6064/7166/tess2019085135100-s0010-0000000260647166-0140-s_lc.fits"
+  },
+  {
+    "product": "tess2019112060037-s0011-0000000260647166-0143-s_lc.fits",
+    "sha256": "71e69b228331b63ed7997b65d94bd720e00af6731a888175743043bd83da6dfc",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0011/0000/0002/6064/7166/tess2019112060037-s0011-0000000260647166-0143-s_lc.fits"
+  },
+  {
+    "product": "tess2019032160000-s0008-0000000377064495-0136-s_lc.fits",
+    "sha256": "c54c0f3f94113e57f293534ac9d13dadf48717b2478cb388321d5486d3e0b884",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0008/0000/0003/7706/4495/tess2019032160000-s0008-0000000377064495-0136-s_lc.fits"
+  },
+  {
+    "product": "tess2019085135100-s0010-0000000306996324-0140-s_lc.fits",
+    "sha256": "70af5b356e80000a194947a1340334bac977b5ca7136c6e88caaf27aebf73fea",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0010/0000/0003/0699/6324/tess2019085135100-s0010-0000000306996324-0140-s_lc.fits"
+  },
+  {
+    "product": "tess2018319095959-s0005-0000000094986319-0125-s_lc.fits",
+    "sha256": "884b71658fe341e29a9c9eb5193cd1b6a98ddf2d296385eed726c41bd0ccfd93",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0005/0000/0000/9498/6319/tess2018319095959-s0005-0000000094986319-0125-s_lc.fits"
+  },
+  {
+    "product": "tess2018349182500-s0006-0000000094986319-0126-s_lc.fits",
+    "sha256": "11282571ce22e836fca68468c9cacd36e4a156662d216bde7ac1501f9a47da1d",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0006/0000/0000/9498/6319/tess2018349182500-s0006-0000000094986319-0126-s_lc.fits"
+  },
+  {
+    "product": "tess2021232031932-s0042-0000000301289516-0213-s_lc.fits",
+    "sha256": "9708ef48f7e7d41fe4c56fbe7c82c5b44d816fd64a1ea1d55e772981202597d6",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0042/0000/0003/0128/9516/tess2021232031932-s0042-0000000301289516-0213-s_lc.fits"
+  },
+  {
+    "product": "tess2019279210107-s0017-0000000269701147-0161-s_lc.fits",
+    "sha256": "ea654e54595c8febbdbe7e6ccf535c99e9a5f57509c43219ddddc12a6372f816",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0017/0000/0002/6970/1147/tess2019279210107-s0017-0000000269701147-0161-s_lc.fits"
+  },
+  {
+    "product": "tess2019331140908-s0019-0000000269701147-0164-s_lc.fits",
+    "sha256": "1dce806f5b422fba4f3f535f6af50151af7575d54205389b7d558b4037521899",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0019/0000/0002/6970/1147/tess2019331140908-s0019-0000000269701147-0164-s_lc.fits"
+  },
+  {
+    "product": "tess2018206045859-s0001-0000000052368076-0120-s_lc.fits",
+    "sha256": "0ce129b74e6e87cf5029dc83f0062466200d6a7cce6dc0d5f39588102e9b57c4",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0001/0000/0000/5236/8076/tess2018206045859-s0001-0000000052368076-0120-s_lc.fits"
+  },
+  {
+    "product": "tess2018234235059-s0002-0000000052368076-0121-s_lc.fits",
+    "sha256": "dfe97448caf7ad1329c9cd48f0f498e55b04e58f980f265f87f8a34e0020fbed",
+    "url": "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0000/5236/8076/tess2018234235059-s0002-0000000052368076-0121-s_lc.fits"
+  }
+]

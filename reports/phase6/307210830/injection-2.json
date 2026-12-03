@@ -1,0 +1,157 @@
+{
+  "blind": {
+    "period_days": 3.692059996275445,
+    "epoch_btjd": 1356.1995988410245,
+    "duration_hours": 1.2750000000000001,
+    "depth_fraction": 0.0015180499157875706,
+    "depth_formal_error_fraction": 5.1507414180284416e-05,
+    "power_log_likelihood_improvement": 440.00054438086494,
+    "depth_snr": 29.47245440188759,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.991340201850406,
+    "trial_period_count": 10221,
+    "expected_events_overlapping_baseline": 7,
+    "observed_events": 6,
+    "passes_event_coverage": true,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1356.1995988410245,
+        "in_transit_cadences": 33
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1359.8916588373,
+        "in_transit_cadences": 38
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1363.5837188335754,
+        "in_transit_cadences": 39
+      },
+      {
+        "cycle": 3,
+        "center_btjd": 1367.2757788298509,
+        "in_transit_cadences": 0
+      },
+      {
+        "cycle": 4,
+        "center_btjd": 1370.9678388261261,
+        "in_transit_cadences": 38
+      },
+      {
+        "cycle": 5,
+        "center_btjd": 1374.6598988224016,
+        "in_transit_cadences": 39
+      },
+      {
+        "cycle": 6,
+        "center_btjd": 1378.351958818677,
+        "in_transit_cadences": 37
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 22.82243520983865,
+    "grid_step_days": 0.0036773303903243626
+  },
+  "masked": {
+    "period_days": 1.7289370430321762,
+    "epoch_btjd": 1354.5120988410245,
+    "duration_hours": 1.725,
+    "depth_fraction": 0.000818667439818467,
+    "depth_formal_error_fraction": 2.961171074326102e-05,
+    "power_log_likelihood_improvement": 398.886084385138,
+    "depth_snr": 27.64674580663253,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.991340201850406,
+    "trial_period_count": 10221,
+    "expected_events_overlapping_baseline": 16,
+    "observed_events": 15,
+    "passes_event_coverage": true,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1354.5120988410245,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1356.2410358840566,
+        "in_transit_cadences": 16
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1357.9699729270887,
+        "in_transit_cadences": 47
+      },
+      {
+        "cycle": 3,
+        "center_btjd": 1359.698909970121,
+        "in_transit_cadences": 51
+      },
+      {
+        "cycle": 4,
+        "center_btjd": 1361.4278470131533,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 5,
+        "center_btjd": 1363.1567840561854,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 6,
+        "center_btjd": 1364.8857210992176,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 7,
+        "center_btjd": 1366.6146581422497,
+        "in_transit_cadences": 43
+      },
+      {
+        "cycle": 8,
+        "center_btjd": 1368.3435951852819,
+        "in_transit_cadences": 0
+      },
+      {
+        "cycle": 9,
+        "center_btjd": 1370.072532228314,
+        "in_transit_cadences": 50
+      },
+      {
+        "cycle": 10,
+        "center_btjd": 1371.8014692713461,
+        "in_transit_cadences": 51
+      },
+      {
+        "cycle": 11,
+        "center_btjd": 1373.5304063143783,
+        "in_transit_cadences": 49
+      },
+      {
+        "cycle": 12,
+        "center_btjd": 1375.2593433574107,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 13,
+        "center_btjd": 1376.9882804004428,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 14,
+        "center_btjd": 1378.717217443475,
+        "in_transit_cadences": 52
+      },
+      {
+        "cycle": 15,
+        "center_btjd": 1380.446154486507,
+        "in_transit_cadences": 40
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 23.232848224481547,
+    "grid_step_days": 0.0008064049290039677
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "evaluation_hosts": [
+    "HD 108236",
+    "TOI-561",
+    "TOI-776",
+    "TOI-421",
+    "GJ 9827",
+    "HD 191939",
+    "TOI-1260",
+    "TOI-125"
+  ],
+  "observed_hosts": [
+    "HD 108236",
+    "TOI-561",
+    "TOI-776",
+    "TOI-421",
+    "GJ 9827",
+    "HD 191939",
+    "TOI-125"
+  ],
+  "injection_gain": 0.14285714285714285,
+  "gain_interval": [
+    0.0,
+    0.2857142857142857
+  ],
+  "gate_hosts": [
+    "TOI-125"
+  ],
+  "methods": {
+    "blind": 4,
+    "masked": 4,
+    "subtracted": 4,
+    "biweight": 5,
+    "tls": 3
+  },
+  "iterative_any": 4,
+  "unmatched_crossings": {
+    "blind": {
+      "reference_recovery_or_companion_period": 4,
+      "unmatched": 0,
+      "incomplete_catalogue": 2
+    },
+    "masked": {
+      "reference_recovery_or_companion_period": 4,
+      "unmatched": 0,
+      "incomplete_catalogue": 1
+    },
+    "subtracted": {
+      "reference_recovery_or_companion_period": 4,
+      "unmatched": 0,
+      "incomplete_catalogue": 1
+    },
+    "biweight": {
+      "reference_recovery_or_companion_period": 5,
+      "unmatched": 0,
+      "incomplete_catalogue": 1
+    }
+  }
+}

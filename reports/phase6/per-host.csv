@@ -1,0 +1,25 @@
+host,split,arm,n,recovered,control_matches,lost_samples
+TOI-270,development,blind,4,0,0,0
+TOI-270,development,masked,4,2,0,0
+HD 15337,previously studied,blind,4,3,0,0
+HD 15337,previously studied,masked,4,3,0,0
+L 98-59,previously studied,blind,4,0,0,0
+L 98-59,previously studied,masked,4,2,0,102
+TOI-178,previously studied,blind,4,1,0,0
+TOI-178,previously studied,masked,4,2,0,206
+HD 108236,evaluation,blind,4,2,0,0
+HD 108236,evaluation,masked,4,4,0,81
+TOI-561,evaluation,blind,4,2,0,0
+TOI-561,evaluation,masked,4,2,0,209
+TOI-776,evaluation,blind,4,2,0,0
+TOI-776,evaluation,masked,4,2,0,0
+TOI-421,evaluation,blind,4,1,0,0
+TOI-421,evaluation,masked,4,3,0,16
+GJ 9827,evaluation,blind,4,2,0,0
+GJ 9827,evaluation,masked,4,2,0,158
+HD 191939,evaluation,blind,4,2,0,0
+HD 191939,evaluation,masked,4,2,0,94
+TOI-1260,evaluation,blind,0,0,0,0
+TOI-1260,evaluation,masked,0,0,0,0
+TOI-125,evaluation,blind,4,1,0,0
+TOI-125,evaluation,masked,4,1,0,0

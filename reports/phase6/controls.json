@@ -1,0 +1,56 @@
+[
+  {
+    "name": "TOI 133.01",
+    "tic": 219338557,
+    "sha256": "43108a91b2b10e98646949d4935dcc579707cb3520521196e0908465b47d762a",
+    "period": 8.207576005365503,
+    "score": 10.705345236218033,
+    "crossing": true,
+    "matched_labelled_period": true
+  },
+  {
+    "name": "TOI 137.01",
+    "tic": 176957796,
+    "sha256": "e05374a9ce28459ed0ac44a22acbdaa117c2ec544f61ac273f9ef337343d1e30",
+    "period": 9.993867040520353,
+    "score": 31.732513413525677,
+    "crossing": true,
+    "matched_labelled_period": false
+  },
+  {
+    "name": "TOI 146.01",
+    "tic": 355636844,
+    "sha256": "6dd14fc9676a68b5b23908b6c483bb4ba6980706cc2fda268c8c31e115c0b4cf",
+    "period": 0.530117521108536,
+    "score": 3.8350769569823413,
+    "crossing": false,
+    "matched_labelled_period": false
+  },
+  {
+    "name": "TOI 147.01",
+    "tic": 220435095,
+    "sha256": "ac5d98f6decb5834e330588e1bdde08e22d8aa65a95a39203b9c457ec7f7598f",
+    "period": 3.423757560635114,
+    "score": 29.173217791859493,
+    "crossing": true,
+    "matched_labelled_period": true
+  },
+  {
+    "name": "TOI 151.01",
+    "tic": 382302241,
+    "sha256": "a3bc88de16a5cdf1de353770d5eb0bb9eb4277418c17fc76866ffe372a6bb8e8",
+    "period": 1.5962055076140025,
+    "score": 9.110395327493404,
+    "crossing": true,
+    "matched_labelled_period": true
+  },
+  {
+    "name": "TOI 203.01",
+    "tic": 259962054,
+    "sha256": "60998f80fce0e038167237c87c20bf37b32d095c53202d48063618228d476423",
+    "period": 0.4033606541741946,
+    "score": 4.619392249123451,
+    "crossing": false,
+    "matched_labelled_period": false
+  }
+]

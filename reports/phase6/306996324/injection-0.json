@@ -1,0 +1,72 @@
+{
+  "blind": {
+    "period_days": 8.237376756330516,
+    "epoch_btjd": 1571.4248025596833,
+    "duration_hours": 2.475,
+    "depth_fraction": 0.0009019928210651705,
+    "depth_formal_error_fraction": 6.309529229734397e-05,
+    "power_log_likelihood_improvement": 103.65930408201348,
+    "depth_snr": 14.295722996486386,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.985569751936843,
+    "trial_period_count": 8822,
+    "expected_events_overlapping_baseline": 3,
+    "observed_events": 3,
+    "passes_event_coverage": true,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1571.4248025596833,
+        "in_transit_cadences": 74
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1579.6621793160139,
+        "in_transit_cadences": 74
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1587.8995560723442,
+        "in_transit_cadences": 74
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 10.555992386217858,
+    "grid_step_days": 0.02120798571136806
+  },
+  "masked": {
+    "period_days": 8.237376756330516,
+    "epoch_btjd": 1571.4248025596833,
+    "duration_hours": 2.475,
+    "depth_fraction": 0.0009078327143389674,
+    "depth_formal_error_fraction": 6.310664558620616e-05,
+    "power_log_likelihood_improvement": 105.00592001490348,
+    "depth_snr": 14.385691172553804,
+    "minimum_tested_period_days": 0.35,
+    "maximum_tested_period_days": 9.985569751936843,
+    "trial_period_count": 8822,
+    "expected_events_overlapping_baseline": 3,
+    "observed_events": 3,
+    "passes_event_coverage": true,
+    "events": [
+      {
+        "cycle": 0,
+        "center_btjd": 1571.4248025596833,
+        "in_transit_cadences": 74
+      },
+      {
+        "cycle": 1,
+        "center_btjd": 1579.6621793160139,
+        "in_transit_cadences": 74
+      },
+      {
+        "cycle": 2,
+        "center_btjd": 1587.8995560723442,
+        "in_transit_cadences": 74
+      }
+    ],
+    "signal_type": "transit-like signal",
+    "score": 11.300183389383385,
+    "grid_step_days": 0.02120798571136806
+  }
+}
