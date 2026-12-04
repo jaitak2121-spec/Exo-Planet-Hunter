@@ -18,6 +18,7 @@ QUERY = ("SELECT source_id,ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaia_dr3_sourc
 
 def acquire(spec):
     url = product_url(spec["tic"],spec["sector"],spec["product"]).replace("_lc.fits","_tp.fits")
+    url = url.replace("https://archive.stsci.edu/missions/tess/", "https://stpubdata.s3.amazonaws.com/tess/public/")
     path = CACHE / url.split("/")[-1]
     if not path.exists():
         body, _ = get_public(url, limit=256*1024**2)

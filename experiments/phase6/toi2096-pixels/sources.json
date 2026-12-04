@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "sector": 53,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0053/0000/0001/4274/8283/tess2022164095748-s0053-0000000142748283-0226-s_tp.fits",
+      "product": "tess2022164095748-s0053-0000000142748283-0226-s_tp.fits",
+      "sha256": "689bd30258fffb2421b910c248bc253a79ca49eab067fb4d4ab95a0efc665798"
+    },
+    {
+      "sector": 60,
+      "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0060/0000/0001/4274/8283/tess2022357055054-s0060-0000000142748283-0249-s_tp.fits",
+      "product": "tess2022357055054-s0060-0000000142748283-0249-s_tp.fits",
+      "sha256": "5ab167e2d3b310275bfad7bacde77ccf6ab91eb6cb56748e388ff4671b9cf473"
+    }
+  ],
+  "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C151.619127342946%2C74.827534125688%2C0.066666666667%29%29+ORDER+BY+phot_g_mean_mag",
+  "gaia_query": "SELECT source_id,ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaia_dr3_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',151.619127342946,74.827534125688,0.066666666667)) ORDER BY phot_g_mean_mag",
+  "gaia_sha256": "203102fb0ee400e53fc26b3bcd1837c61a102442d1e0251034d7d48c1e7ccef8"
+}
