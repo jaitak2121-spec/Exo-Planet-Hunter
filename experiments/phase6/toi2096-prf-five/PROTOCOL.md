@@ -1,0 +1,3 @@
+# Five-sector TOI-2096 PRF comparison
+
+Apply the frozen two-sector PRF procedure to sectors 40, 41 and 47, including both residual clocks, the known-c control, 31 shifted phases and 500 event resamples. Use the existing Gaia field, planet mask, TESS light-curve roster and bracketing MAST detector calibrations. Preserve sectors 53 and 60 by reading their saved fits. In the five-sector comparison count positive, negative and tied target-minus-neighbor improvements separately for each clock. Report phase ranks and intervals even where a fit has zero amplitude. A preference in every sector would still need phase specificity and consistent event-resampling support. Do not tune positions, phases or sector weights.
