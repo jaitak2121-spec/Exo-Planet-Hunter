@@ -41,10 +41,10 @@ def templates(receipt, calibrations, shape, sources):
     return result
 
 
-def fit_group(t,flux,model,width,region,template,frozen):
+def fit_group(t,flux,model,width,region,template,frozen=None):
     samples = [pixels.event_images(t,flux,model,width,i/32) for i in range(32)]
     stack = np.array([np.nanmedian(a,axis=0) for a in samples])
-    if not np.array_equal(stack[0], np.array(frozen,dtype=float), equal_nan=True):
+    if frozen is not None and not np.array_equal(stack[0], np.array(frozen,dtype=float), equal_nan=True):
         raise ValueError("On-clock image does not match the frozen localization")
     keep = region & np.isfinite(stack).all(axis=0)
     sigma = stack[1:,keep].std(axis=0,ddof=1)
@@ -75,6 +75,20 @@ def fit_group(t,flux,model,width,region,template,frozen):
                 phases=scores.tolist())
 
 
+def fit_sector(spec, receipt, calibrations, fit, refs, originals=None):
+    t, flux, aperture, region, _, sources = pixels.pixel_data(spec,receipt)
+    template = templates(receipt,calibrations,aperture.shape,sources)
+    b,c = refs
+    known = ~pixels.transit_window(t,b)
+    clean = known & ~pixels.transit_window(t,c)
+    planet = dict(coefficients=[float(c["epoch_bjd"])-2457000,float(c["period_days"]),0.,0.],frequency=0.)
+    groups = [(k,m,fit["width"],clean) for k,m in fit["winners"].items()]
+    groups.append(("known_c",planet,float(c["duration_hours"])/24,known))
+    return {k:fit_group(t[mask],flux[mask],model,width,region,template,
+                        None if originals is None else originals[k]["image"])
+            for k,model,width,mask in groups}
+
+
 def main():
     source = pixels.audit.source
     original = source.read(pixels.OUT/"diagnostics.json")
@@ -85,23 +99,15 @@ def main():
     calibrations = source.read(BASE/"calibrations.json")
     with pixels.audit.REFS.open() as stream:
         b,c = [r for r in csv.DictReader(stream) if r["planet"].startswith("TOI-2096 ")]
-    planet = dict(coefficients=[float(c["epoch_bjd"])-2457000,float(c["period_days"]),0.,0.],frequency=0.)
     results = {}
     for spec in pixels.inputs(source,"TOI-2096",5):
         sector = str(spec["sector"])
         if sector not in original:
             continue
         rec = next(r for r in receipt["products"] if r["sector"]==spec["sector"])
-        t, flux, aperture, region, target, sources = pixels.pixel_data(spec,rec)
-        template = templates(rec,[r for r in calibrations if r["sector"]==spec["sector"]],
-                             aperture.shape,sources)
-        clean = ~(pixels.transit_window(t,b)|pixels.transit_window(t,c))
-        known = ~pixels.transit_window(t,b)
-        groups = [(k,m,fit["width"],clean) for k,m in fit["winners"].items()]
-        groups.append(("known_c",planet,float(c["duration_hours"])/24,known))
-        results[sector] = {k:fit_group(t[mask],flux[mask],model,width,region,template,
-                                     original[sector]["diagnostics"][k]["image"])
-                           for k,model,width,mask in groups}
+        sector_calibrations = [r for r in calibrations if r["sector"]==spec["sector"]]
+        results[sector] = fit_sector(spec,rec,sector_calibrations,fit,(b,c),
+                                     original[sector]["diagnostics"])
     write_json(OUT/"fits.json",dict(sectors=results, source_ids=SOURCES,
                                   frozen_images_sha256=digest(pixels.OUT/"diagnostics.json"),
                                   calibration_sha256=digest(BASE/"calibrations.json")))

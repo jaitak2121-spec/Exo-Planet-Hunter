@@ -1,0 +1,20 @@
+[
+  {
+    "sector": 40,
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0001/4274/8283/tess2021175071901-s0040-0000000142748283-0211-s_tp.fits",
+    "product": "tess2021175071901-s0040-0000000142748283-0211-s_tp.fits",
+    "sha256": "cdceb19df00f57e1597c2c7fffa5becb4a24e436eebb2865bff9ce22cb116dca"
+  },
+  {
+    "sector": 41,
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0001/4274/8283/tess2021204101404-s0041-0000000142748283-0212-s_tp.fits",
+    "product": "tess2021204101404-s0041-0000000142748283-0212-s_tp.fits",
+    "sha256": "ccd2b99c72d5ab8f4ebb10e17c55383063c2920882ea9a600116da1319b37851"
+  },
+  {
+    "sector": 47,
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0001/4274/8283/tess2021364111932-s0047-0000000142748283-0218-s_tp.fits",
+    "product": "tess2021364111932-s0047-0000000142748283-0218-s_tp.fits",
+    "sha256": "91196b4a23d4a424446fa2849e3e83fc50ddf9ffd3789149e617d59d5f1944bf"
+  }
+]
