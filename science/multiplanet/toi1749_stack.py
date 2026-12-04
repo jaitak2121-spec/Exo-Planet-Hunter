@@ -29,8 +29,8 @@ def inputs(source=repeat, host_name="TOI-1749", sector_count=34):
     return specs
 
 
-def sector_grid(spec, fit):
-    lc = curve(spec)
+def sector_grid(spec, fit, *, prepared=None):
+    lc = curve(spec) if prepared is None else prepared
     rows = []
     for name in CLOCKS:
         model = fit["winners"][name]
@@ -47,7 +47,7 @@ def sector_grid(spec, fit):
     return rows
 
 
-def analyze(rows, sectors):
+def analyze(rows, sectors, *, paired_draws=None):
     matrices = {}
     for name in CLOCKS:
         values = {(r["sector"], r["phase_index"]): r["median_ppm"] for r in rows if r["clock"] == name}
@@ -56,6 +56,8 @@ def analyze(rows, sectors):
     phases = np.random.default_rng(2096).integers(GRID, size=(9999, n))
     draws = np.random.default_rng(1749).integers(n, size=(10000, n))
     simulated = {k: v[np.arange(n), phases].mean(axis=1) for k, v in matrices.items()}
+    if paired_draws is not None:
+        paired_draws.update(simulated)
     max_null = np.maximum(simulated["linear"], simulated["modulated"])
     summary = {}
     for name, matrix in matrices.items():

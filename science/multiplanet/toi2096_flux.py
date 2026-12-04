@@ -26,7 +26,7 @@ def prepare_products(obs):
     return products
 
 
-def audit(spec, refs, fit):
+def audit(spec, refs, fit, *, collect=None):
     obs, meta = fetch(spec, Path(spec["cache"]), offline=True)
     if meta["sha256"] != spec["sha256"]:
         raise ValueError("Frozen observation differs")
@@ -50,6 +50,8 @@ def audit(spec, refs, fit):
             lc = subset(lc, np.isin(lc.time,times))
             if not np.array_equal(lc.time,times):
                 raise ValueError("Unmatched timestamps")
+            if collect is not None:
+                collect[(stage, name)] = lc
             depths[stage][name] = {}
             for kind,model in fit["winners"].items():
                 measurement = score(lc,[],model,fit["width"])
