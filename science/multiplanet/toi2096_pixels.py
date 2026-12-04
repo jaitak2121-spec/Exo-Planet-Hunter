@@ -94,7 +94,7 @@ def catalogue(wcs, year, shape):
     return result
 
 
-def sector(spec,receipt,fit,refs):
+def pixel_data(spec,receipt):
     path=CACHE/receipt["product"]
     if digest(path)!=receipt["sha256"]:
         raise ValueError("Pixel digest changed")
@@ -122,11 +122,16 @@ def sector(spec,receipt,fit,refs):
         wcs=WCS(hdus["APERTURE"].header).celestial
         target=list(map(float,wcs.world_to_pixel_values(h["RA_OBJ"],h["DEC_OBJ"])))
     sources=catalogue(wcs,Time(2457000+np.median(t),format="jd",scale="tdb").jyear,aperture.shape)
+    return t,flux,aperture,region,target,sources
+
+
+def sector(spec,receipt,fit,refs):
+    t,flux,aperture,region,target,sources = pixel_data(spec,receipt)
     b,c=refs
-    masked=transit_window(common,b)|transit_window(common,c)
+    masked=transit_window(t,b)|transit_window(t,c)
     stats={k:diagnose(t[~masked],flux[~masked],m,fit["width"],aperture,region,sources,target)
            for k,m in fit["winners"].items()}
-    remove=transit_window(common,b)
+    remove=transit_window(t,b)
     planet=dict(coefficients=[float(c["epoch_bjd"])-2457000,float(c["period_days"]),0.,0.],frequency=0.)
     stats["known_c"]=diagnose(t[~remove],flux[~remove],planet,float(c["duration_hours"])/24,aperture,region,sources,target)
     return dict(target_xy=target,sources=sources,aperture=aperture.tolist(),search_region=region.tolist(),
