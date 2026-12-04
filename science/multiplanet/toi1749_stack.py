@@ -14,16 +14,17 @@ CLOCKS = ("linear", "modulated")
 GRID = 64
 
 
-def inputs():
-    prior = read(repeat.OUT / "measurements.json")
-    if digest(repeat.FIT) != repeat.FIT_HASH or digest(repeat.INVENTORY) != prior["inventory_sha256"]:
+def inputs(source=repeat, host_name="TOI-1749", sector_count=34):
+    prior = read(source.OUT / "measurements.json")
+    if digest(source.FIT) != source.FIT_HASH or digest(source.INVENTORY) != prior["inventory_sha256"]:
         raise ValueError("Fit or inventory changed")
-    specs = [dict(s, cache=str(repeat.CACHE)) for s in prior["sectors"]]
-    host = next(h for h in read(MANIFEST) if h["host"] == "TOI-1749")
-    control = next(r for r in read(repeat.FIT.with_name("test.json"))["rows"] if r["arm"] == "tracked")
+    specs = [dict(s, cache=str(source.CACHE)) for s in prior["sectors"]]
+    host = next(h for h in read(MANIFEST) if h["host"] == host_name)
+    control = next(r for r in read(source.FIT.with_name("test.json"))["rows"] if r["arm"] == "tracked")
     specs.append(dict(host["test"][0], depths_ppm={k: control["models"][k]["depths_ppm"] for k in CLOCKS}))
-    expected = [p["sector"] for p in read(repeat.INVENTORY)["products"] if p["sector"] > 16]
-    if [s["sector"] for s in specs] != expected or len(specs) != 34:
+    last_training = max(s["sector"] for s in host["training"])
+    expected = [p["sector"] for p in read(source.INVENTORY)["products"] if p["sector"] > last_training]
+    if [s["sector"] for s in specs] != expected or len(specs) != sector_count:
         raise ValueError("Unexpected sector roster")
     return specs
 
@@ -73,7 +74,7 @@ def analyze(rows, sectors):
     return summary
 
 
-def plot(summary):
+def plot(summary, output=OUT, title="TOI-1749 · 34 post-training TESS sectors"):
     import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(8, 3.7), layout="constrained")
     for name in CLOCKS:
@@ -82,9 +83,9 @@ def plot(summary):
         ax.scatter([0], [values[0]], color=line.get_color(), zorder=4)
     ax.axhline(0, color="gray", linewidth=.7)
     ax.set(xlabel="Common shift (fraction of linear period; zero = frozen clock)",
-           ylabel="Sector-balanced depth (ppm)", title="TOI-1749 · 34 post-training TESS sectors")
+           ylabel="Sector-balanced depth (ppm)", title=title)
     ax.legend()
-    fig.savefig(OUT / "phase-controls.png", dpi=180)
+    fig.savefig(output / "phase-controls.png", dpi=180)
     plt.close(fig)
 
 
