@@ -1,5 +1,5 @@
 """Retrieve two fixed TESS target-pixel files and the Gaia comparison field."""
-import argparse
+from hashlib import sha256
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -34,11 +34,11 @@ def main():
     body, url = get_public(GAIA,params=dict(REQUEST="doQuery",LANG="ADQL",FORMAT="csv",QUERY=QUERY),limit=1024**2)
     if b"source_id" not in body.splitlines()[0]:
         raise ValueError("Unexpected catalogue response")
-    write_bytes(BASE/"gaia.csv",body)
-    receipt = dict(products=products,gaia_url=url,gaia_query=QUERY,gaia_sha256=digest(BASE/"gaia.csv"))
+    receipt = dict(products=products,gaia_url=url,gaia_query=QUERY,gaia_sha256=sha256(body).hexdigest())
     path = BASE/"sources.json"
     if path.exists() and source.read(path)!=receipt:
         raise ValueError("Input versions differ from frozen receipt")
+    write_bytes(BASE/"gaia.csv",body)
     write_json(path,receipt)
 
 
