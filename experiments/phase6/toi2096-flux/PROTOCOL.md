@@ -1,0 +1,7 @@
+# TOI-2096 two-product robustness check
+
+Audit sectors 53 and 60 because they supplied the largest modulated depths in the earlier five-sector stack. Use the original two-minute FITS and both saved clocks without changing their coefficients, event durations or sidebands. Verify native unmasked PDCSAP event depths against the frozen record. Prepare SAP and PDCSAP independently using their own errors and the original quality and reflected segment-wise median trend settings. Compare fluxes only at timestamps usable in both products.
+
+Primary comparison: after detrending, excise the union of the b and c windows from all signal and sideband cadences using the previous attribution protocol's published clocks, half-duration plus twice the propagated timing uncertainty. Report common-cadence depths before and after masking and the inherited contrast for each product, sector and clock. Sensitivity check: also exclude these cadences before estimating either trend, then remeasure on common timestamps. This can split segments and change the trend near gaps. Record event depths, removed cadence counts and mask-order sensitivity.
+
+Distinguish descriptive persistence (positive median in both products in the specified sector and clock) from repeat support (both contrasts ≥3 with at least three windows). The two photometric products share the same exposures, and sectors were selected after inspecting earlier results. No phase fitting, stacking or independent discovery claim.
