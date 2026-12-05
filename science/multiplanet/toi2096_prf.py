@@ -75,7 +75,7 @@ def fit_group(t,flux,model,width,region,template,frozen=None):
                 phases=scores.tolist())
 
 
-def fit_sector(spec, receipt, calibrations, fit, refs, originals=None):
+def fit_sector(spec, receipt, calibrations, fit, refs, originals=None, *, fit_images=fit_group):
     t, flux, aperture, region, _, sources = pixels.pixel_data(spec,receipt)
     template = templates(receipt,calibrations,aperture.shape,sources)
     b,c = refs
@@ -84,7 +84,7 @@ def fit_sector(spec, receipt, calibrations, fit, refs, originals=None):
     planet = dict(coefficients=[float(c["epoch_bjd"])-2457000,float(c["period_days"]),0.,0.],frequency=0.)
     groups = [(k,m,fit["width"],clean) for k,m in fit["winners"].items()]
     groups.append(("known_c",planet,float(c["duration_hours"])/24,known))
-    return {k:fit_group(t[mask],flux[mask],model,width,region,template,
+    return {k:fit_images(t[mask],flux[mask],model,width,region,template,
                         None if originals is None else originals[k]["image"])
             for k,model,width,mask in groups}
 
