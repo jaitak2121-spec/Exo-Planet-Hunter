@@ -1,0 +1,373 @@
+{
+  "n": 320,
+  "class_counts": {
+    "confirmed": 160,
+    "FP": 160
+  },
+  "sectors": 86,
+  "reports": {
+    "majority": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.5,
+      "pr_auc_average_precision": 0.5,
+      "false_positive_rate": 0.0,
+      "confusion": [
+        [
+          160,
+          0
+        ],
+        [
+          160,
+          0
+        ]
+      ],
+      "threshold": 0.5,
+      "brier": 0.5,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 0,
+          "false_flags": 0
+        }
+      }
+    },
+    "snr": {
+      "precision": 0.5,
+      "recall": 0.98125,
+      "f1": 0.6624472573839663,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.59171875,
+      "pr_auc_average_precision": 0.5936225465485302,
+      "false_positive_rate": 0.98125,
+      "confusion": [
+        [
+          3,
+          157
+        ],
+        [
+          3,
+          157
+        ]
+      ],
+      "threshold": 7.276363539590513,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 157,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 157
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 26,
+          "false_flags": 35
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 4,
+          "false_flags": 15
+        }
+      }
+    },
+    "rules": {
+      "precision": 0.49842271293375395,
+      "recall": 0.9875,
+      "f1": 0.6624737945492662,
+      "balanced_accuracy": 0.496875,
+      "roc_auc": 0.598984375,
+      "pr_auc_average_precision": 0.5968286992282168,
+      "false_positive_rate": 0.99375,
+      "confusion": [
+        [
+          1,
+          159
+        ],
+        [
+          2,
+          158
+        ]
+      ],
+      "threshold": 1.4548633675079827,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 158,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 159
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 26,
+          "false_flags": 36
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 4,
+          "false_flags": 15
+        }
+      }
+    },
+    "logistic": {
+      "precision": 0.563265306122449,
+      "recall": 0.8625,
+      "f1": 0.6814814814814815,
+      "balanced_accuracy": 0.596875,
+      "roc_auc": 0.676875,
+      "pr_auc_average_precision": 0.6356469552821769,
+      "false_positive_rate": 0.66875,
+      "confusion": [
+        [
+          53,
+          107
+        ],
+        [
+          22,
+          138
+        ]
+      ],
+      "threshold": 0.37361312600026964,
+      "brier": 0.24339498393684816,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 138,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 107
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 15,
+          "false_flags": 14
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 0,
+          "false_flags": 1
+        }
+      }
+    },
+    "forest": {
+      "precision": 0.5532786885245902,
+      "recall": 0.84375,
+      "f1": 0.6683168316831684,
+      "balanced_accuracy": 0.58125,
+      "roc_auc": 0.6969921875,
+      "pr_auc_average_precision": 0.7280009562480783,
+      "false_positive_rate": 0.68125,
+      "confusion": [
+        [
+          51,
+          109
+        ],
+        [
+          25,
+          135
+        ]
+      ],
+      "threshold": 0.44115846653346646,
+      "brier": 0.23765458368093623,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 135,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 109
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 14,
+          "false_flags": 9
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 2,
+          "false_flags": 7
+        }
+      }
+    },
+    "boosted": {
+      "precision": 0.4983388704318937,
+      "recall": 0.9375,
+      "f1": 0.6507592190889371,
+      "balanced_accuracy": 0.496875,
+      "roc_auc": 0.6670312499999999,
+      "pr_auc_average_precision": 0.6971352525937655,
+      "false_positive_rate": 0.94375,
+      "confusion": [
+        [
+          9,
+          151
+        ],
+        [
+          10,
+          150
+        ]
+      ],
+      "threshold": 0.05518529184591637,
+      "brier": 0.271556025477653,
+      "slices": {
+        "confirmed": {
+          "n": 160,
+          "positives": 160,
+          "true_flags": 150,
+          "false_flags": 0
+        },
+        "FP": {
+          "n": 160,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 151
+        },
+        "FA": {
+          "n": 0,
+          "positives": 0,
+          "true_flags": 0,
+          "false_flags": 0
+        },
+        "weak": {
+          "n": 63,
+          "positives": 26,
+          "true_flags": 19,
+          "false_flags": 30
+        },
+        "near_gap": {
+          "n": 19,
+          "positives": 4,
+          "true_flags": 3,
+          "false_flags": 12
+        }
+      }
+    }
+  },
+  "primary": "logistic",
+  "bootstrap_draws": 2000,
+  "paired_differences": {
+    "logistic": {
+      "delta_average_precision": 0.038818256053960054,
+      "paired_95": [
+        -0.0215813011909209,
+        0.09869812217735878
+      ],
+      "model_ap_95": [
+        0.5792818745798975,
+        0.7117553643898757
+      ]
+    },
+    "forest": {
+      "delta_average_precision": 0.13117225701986146,
+      "paired_95": [
+        0.05681866715008596,
+        0.19385390128490113
+      ],
+      "model_ap_95": [
+        0.6663091371218817,
+        0.7901472084928697
+      ],
+      "secondary_bonferroni_95": [
+        0.04854815765949338,
+        0.20325264158534923
+      ]
+    },
+    "boosted": {
+      "delta_average_precision": 0.10030655336554872,
+      "paired_95": [
+        0.007494058486071309,
+        0.17613506109777802
+      ],
+      "model_ap_95": [
+        0.638571565499111,
+        0.7529633149788186
+      ],
+      "secondary_bonferroni_95": [
+        -0.004564080678809802,
+        0.18973283148183273
+      ]
+    }
+  },
+  "logistic_abstained": 50,
+  "logistic_resolved_correct": 169
+}

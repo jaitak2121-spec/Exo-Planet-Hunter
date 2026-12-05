@@ -43,9 +43,9 @@ def main():
         ax.scatter(x, i, color=colors[name], zorder=3)
     ax.axvline(0, color=".5", linestyle="--", linewidth=1)
     ax.set(yticks=range(3), yticklabels=[labels[n] for n in data["paired_differences"]],
-           xlabel="Average precision difference (model minus vetting rule)", ylim=(2.6, -.6),
-           title="Paired host bootstrap across the three catalogue strata")
-    fig.text(.5, -.01, "95% primary interval and multiplicity-adjusted secondary intervals", ha="center", fontsize=8)
+           xlabel="Average precision difference (model − vetting rule)\n"
+                  "95% primary interval · adjusted secondary intervals",
+           ylim=(2.6, -.6), title=f"Paired comparison on {len(y)} fresh hosts")
     save(fig, "paired-model-rule-differences")
 
 
