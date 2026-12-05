@@ -1,0 +1,1922 @@
+[
+  {
+    "tic": 278892590,
+    "product": "tess2023263165758-s0070-0000000278892590-0265-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0070/0000/0002/7889/2590/tess2023263165758-s0070-0000000278892590-0265-s_lc.fits",
+    "sha256": "025cdaf0edca26fea87d74f5d62ac8becb8a552296120e8a7e28d48f172e3e3b"
+  },
+  {
+    "tic": 358107516,
+    "product": "tess2020186164531-s0027-0000000358107516-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0003/5810/7516/tess2020186164531-s0027-0000000358107516-0189-s_lc.fits",
+    "sha256": "4d881b550f8957601911c2683900a57f945886358e92c53be9e35d491e2edaa5"
+  },
+  {
+    "tic": 354619337,
+    "product": "tess2022217014003-s0055-0000000354619337-0242-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0003/5461/9337/tess2022217014003-s0055-0000000354619337-0242-s_lc.fits",
+    "sha256": "5906a5a9c7948d9ba08729c7ce019958db63f743bb9c1383828a29586df7ce76"
+  },
+  {
+    "tic": 409794137,
+    "product": "tess2021014023720-s0034-0000000409794137-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0004/0979/4137/tess2021014023720-s0034-0000000409794137-0204-s_lc.fits",
+    "sha256": "a09bd5d2e03abb00cd76102b1e256493490c98e8bacaa13edece4a8a62372166"
+  },
+  {
+    "tic": 35516889,
+    "product": "tess2019058134432-s0009-0000000035516889-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0000/3551/6889/tess2019058134432-s0009-0000000035516889-0139-s_lc.fits",
+    "sha256": "70a40881930e7b374632a7afabb34ba2b18ff81841f6a622f03cf1d0268a06c0"
+  },
+  {
+    "tic": 356473034,
+    "product": "tess2019357164649-s0020-0000000356473034-0165-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0020/0000/0003/5647/3034/tess2019357164649-s0020-0000000356473034-0165-s_lc.fits",
+    "sha256": "4751fb1e49bcee9ae9cf94eba27815fdb38afdd10bec8aef7f368545bb06ef51"
+  },
+  {
+    "tic": 101721385,
+    "product": "tess2020133194932-s0025-0000000101721385-0182-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0025/0000/0001/0172/1385/tess2020133194932-s0025-0000000101721385-0182-s_lc.fits",
+    "sha256": "37c9c18ff7dab4a4f787a5d958b75fc8e9ee7c5e31a7209b2210c424959267f4"
+  },
+  {
+    "tic": 207077681,
+    "product": "tess2020212050318-s0028-0000000207077681-0190-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0028/0000/0002/0707/7681/tess2020212050318-s0028-0000000207077681-0190-s_lc.fits",
+    "sha256": "1c03ba11a302771b1d68c39609f1fac4050f8ba48c0dd17be283b5a273f822ff"
+  },
+  {
+    "tic": 417646390,
+    "product": "tess2022138205153-s0052-0000000417646390-0224-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0004/1764/6390/tess2022138205153-s0052-0000000417646390-0224-s_lc.fits",
+    "sha256": "3d01d9aea6b7b15b2294e461783edc3554ba6d6418f0bdd515c541623589de87"
+  },
+  {
+    "tic": 245392284,
+    "product": "tess2022302161335-s0058-0000000245392284-0247-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0002/4539/2284/tess2022302161335-s0058-0000000245392284-0247-s_lc.fits",
+    "sha256": "727667a8c473afb694e26b7db10033de4c7149bce92413a8c8871925cbfbf358"
+  },
+  {
+    "tic": 127530399,
+    "product": "tess2021118034608-s0038-0000000127530399-0209-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0038/0000/0001/2753/0399/tess2021118034608-s0038-0000000127530399-0209-s_lc.fits",
+    "sha256": "64c51d0e1bb8f66bc3f25c6c224dc29bc9981cc81e5d698466da746cd02f2582"
+  },
+  {
+    "tic": 281885301,
+    "product": "tess2021336043614-s0046-0000000281885301-0217-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0046/0000/0002/8188/5301/tess2021336043614-s0046-0000000281885301-0217-s_lc.fits",
+    "sha256": "ebf45c2f7cd5638be6c57704055847ea9fa334a465e4e12b893a1921fca3c46d"
+  },
+  {
+    "tic": 283419843,
+    "product": "tess2022217014003-s0055-0000000283419843-0242-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0002/8341/9843/tess2022217014003-s0055-0000000283419843-0242-s_lc.fits",
+    "sha256": "c648da2f9b93b184c3d5cc10cc6cc6a938c990ef6835a3dd6c6042038fa97ecd"
+  },
+  {
+    "tic": 68577662,
+    "product": "tess2021258175143-s0043-0000000068577662-0214-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0043/0000/0000/6857/7662/tess2021258175143-s0043-0000000068577662-0214-s_lc.fits",
+    "sha256": "91bd611f332ec04bbc421f43c6f0022ff630910fff9dc0969866442e67fee432"
+  },
+  {
+    "tic": 391903064,
+    "product": "tess2019169103026-s0013-0000000391903064-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0003/9190/3064/tess2019169103026-s0013-0000000391903064-0146-s_lc.fits",
+    "sha256": "70d27c89d864ba34f84af71fd3a2617c1f63a6a45249e6ccd6a4c2f882a8f1cc"
+  },
+  {
+    "tic": 224225541,
+    "product": "tess2018234235059-s0002-0000000224225541-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0002/2422/5541/tess2018234235059-s0002-0000000224225541-0121-s_lc.fits",
+    "sha256": "9843fcf739287a568923c2a7bc694ab55527d17c140163eaeeea3b66913a18a5"
+  },
+  {
+    "tic": 408310006,
+    "product": "tess2019032160000-s0008-0000000408310006-0136-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0008/0000/0004/0831/0006/tess2019032160000-s0008-0000000408310006-0136-s_lc.fits",
+    "sha256": "ad53ec25d903284fd9bdcb894e17b507d7f3c7b9b4ea7bd0c7c46daf7667e3c0"
+  },
+  {
+    "tic": 381856447,
+    "product": "tess2020186164531-s0027-0000000381856447-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0003/8185/6447/tess2020186164531-s0027-0000000381856447-0189-s_lc.fits",
+    "sha256": "377f03ccc39c0e7b176326f923f8e32c5609b4851b758b8c6138603c5f6ac13d"
+  },
+  {
+    "tic": 370133522,
+    "product": "tess2019169103026-s0013-0000000370133522-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0003/7013/3522/tess2019169103026-s0013-0000000370133522-0146-s_lc.fits",
+    "sha256": "be511a56fde44bff7eb38e142f24b8a25e1bfee2d323d704c9d603bd5c6bf4f5"
+  },
+  {
+    "tic": 48506505,
+    "product": "tess2021204101404-s0041-0000000048506505-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0000/4850/6505/tess2021204101404-s0041-0000000048506505-0212-s_lc.fits",
+    "sha256": "bfbcaf4ffc3ba986b1d132793480e798bcb5334b08d290c149b1d1278f849ae2"
+  },
+  {
+    "tic": 71841620,
+    "product": "tess2025127075000-s0092-0000000071841620-0289-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0092/0000/0000/7184/1620/tess2025127075000-s0092-0000000071841620-0289-s_lc.fits",
+    "sha256": "5ebc063fdb6bf7b796254ad2c1f0d1af3503c28aeae355d8ce78adab65445f5f"
+  },
+  {
+    "tic": 233948455,
+    "product": "tess2021204101404-s0041-0000000233948455-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0002/3394/8455/tess2021204101404-s0041-0000000233948455-0212-s_lc.fits",
+    "sha256": "a75de131a3e57e29876c965afe05ff1e2f1523b8549df712aa73bf0a725ff889"
+  },
+  {
+    "tic": 252479260,
+    "product": "tess2020020091053-s0021-0000000252479260-0167-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0021/0000/0002/5247/9260/tess2020020091053-s0021-0000000252479260-0167-s_lc.fits",
+    "sha256": "1d746bce9ccd757990d8b0a5714c9f00221f3c98ce7183117679d9c307b8262d"
+  },
+  {
+    "tic": 444013020,
+    "product": "tess2021014023720-s0034-0000000444013020-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0004/4401/3020/tess2021014023720-s0034-0000000444013020-0204-s_lc.fits",
+    "sha256": "1b66c95f7bd4bb0431e9fa820f71754c8f16f1729e631a8d92e3e13a087e077e"
+  },
+  {
+    "tic": 53735810,
+    "product": "tess2019058134432-s0009-0000000053735810-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0000/5373/5810/tess2019058134432-s0009-0000000053735810-0139-s_lc.fits",
+    "sha256": "6e51fd7091824db97cca69e9a3ee01fe80e13fed83e48adbaf5d5ae5c804f3af"
+  },
+  {
+    "tic": 73228647,
+    "product": "tess2019085135100-s0010-0000000073228647-0140-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0000/7322/8647/tess2019085135100-s0010-0000000073228647-0140-s_lc.fits",
+    "sha256": "5b9dc58aae09ef94f084bac1999c29a77b6dbfc7737246d6c2ec239682a13130"
+  },
+  {
+    "tic": 342642208,
+    "product": "tess2022164095748-s0053-0000000342642208-0226-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0053/0000/0003/4264/2208/tess2022164095748-s0053-0000000342642208-0226-s_lc.fits",
+    "sha256": "8c33c7b4a98e514f0e6170c19f7c7074dc12cf8ab4023586cd086951023331ea"
+  },
+  {
+    "tic": 305424003,
+    "product": "tess2019140104343-s0012-0000000305424003-0144-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0012/0000/0003/0542/4003/tess2019140104343-s0012-0000000305424003-0144-s_lc.fits",
+    "sha256": "873fd6669adcf644679ea0437553b3962b3215f930504ea02cde5e3fa4fe0dc9"
+  },
+  {
+    "tic": 5882269,
+    "product": "tess2021310001228-s0045-0000000005882269-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0000/0588/2269/tess2021310001228-s0045-0000000005882269-0216-s_lc.fits",
+    "sha256": "b213fbd165570b628934473f61be0c50257337822583bad296d5e172813b428b"
+  },
+  {
+    "tic": 219189765,
+    "product": "tess2019058134432-s0009-0000000219189765-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0002/1918/9765/tess2019058134432-s0009-0000000219189765-0139-s_lc.fits",
+    "sha256": "4d24b8c01186146caac604069b301125d31ffabd9008c978c5f9b390bcf19644"
+  },
+  {
+    "tic": 36734222,
+    "product": "tess2019058134432-s0009-0000000036734222-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0000/3673/4222/tess2019058134432-s0009-0000000036734222-0139-s_lc.fits",
+    "sha256": "24e025d8efb700db1b83981d7d40d5145b116f06f3b387822e2f4af1fe136374"
+  },
+  {
+    "tic": 260647166,
+    "product": "tess2021091135823-s0037-0000000260647166-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0002/6064/7166/tess2021091135823-s0037-0000000260647166-0208-s_lc.fits",
+    "sha256": "72cd02e56f399e8bf63e43c3e348cc7594369aa20f420a922e3a2798df403fba"
+  },
+  {
+    "tic": 73448352,
+    "product": "tess2022302161335-s0058-0000000073448352-0247-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0000/7344/8352/tess2022302161335-s0058-0000000073448352-0247-s_lc.fits",
+    "sha256": "13c8ccff39c5a25efbaa402dcc4d6f2a38d94c6495ab276df702d5b45b261fa9"
+  },
+  {
+    "tic": 172598832,
+    "product": "tess2020351194500-s0033-0000000172598832-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0001/7259/8832/tess2020351194500-s0033-0000000172598832-0203-s_lc.fits",
+    "sha256": "071ed1b12b87d0c5bc03cc2e6e940e592c4fcb6f0e6f288ad63478de611f7cdd"
+  },
+  {
+    "tic": 402026209,
+    "product": "tess2018234235059-s0002-0000000402026209-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0004/0202/6209/tess2018234235059-s0002-0000000402026209-0121-s_lc.fits",
+    "sha256": "5fa487ee43dba32c196901277234570f781e3d6ff82b8b1cab777617e3f6a783"
+  },
+  {
+    "tic": 170102285,
+    "product": "tess2018349182500-s0006-0000000170102285-0126-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0006/0000/0001/7010/2285/tess2018349182500-s0006-0000000170102285-0126-s_lc.fits",
+    "sha256": "fb3966e7181de60de34ba93776bbf5373e4653914bb7e9d8a01c219236e14a65"
+  },
+  {
+    "tic": 39926974,
+    "product": "tess2021232031932-s0042-0000000039926974-0213-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0042/0000/0000/3992/6974/tess2021232031932-s0042-0000000039926974-0213-s_lc.fits",
+    "sha256": "0dd1a622ec521843078bfba59d40770410224f80f68db9082a6a898136041b13"
+  },
+  {
+    "tic": 21744120,
+    "product": "tess2020133194932-s0025-0000000021744120-0182-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0025/0000/0000/2174/4120/tess2020133194932-s0025-0000000021744120-0182-s_lc.fits",
+    "sha256": "03499e3bc77eff4340659905bb0689bdb5a6efe1c8cf74756f0b3d0bee527f02"
+  },
+  {
+    "tic": 298297931,
+    "product": "tess2024223182411-s0082-0000000298297931-0278-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0082/0000/0002/9829/7931/tess2024223182411-s0082-0000000298297931-0278-s_lc.fits",
+    "sha256": "3201d7f9667e560aacb9b13963bdba1a734e0aeb7b4a8b3e37e4fcd9cf235349"
+  },
+  {
+    "tic": 452866790,
+    "product": "tess2019006130736-s0007-0000000452866790-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0004/5286/6790/tess2019006130736-s0007-0000000452866790-0131-s_lc.fits",
+    "sha256": "493848c33b7ea8c84cf9967fa25c441f13f1eb6418466825105dbf77956a318d"
+  },
+  {
+    "tic": 304130406,
+    "product": "tess2023181235917-s0067-0000000304130406-0261-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0067/0000/0003/0413/0406/tess2023181235917-s0067-0000000304130406-0261-s_lc.fits",
+    "sha256": "d8b21bbc0f0b38b58bfb1c9b756f1fa7d1c1d095a86457c05a860c9d3a178026"
+  },
+  {
+    "tic": 28900646,
+    "product": "tess2019331140908-s0019-0000000028900646-0164-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0000/2890/0646/tess2019331140908-s0019-0000000028900646-0164-s_lc.fits",
+    "sha256": "e096453ed325ce74b0f1ab9ee32a273a137484bb0fc8ea56d631f80ceeccea29"
+  },
+  {
+    "tic": 14344979,
+    "product": "tess2021039152502-s0035-0000000014344979-0205-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0035/0000/0000/1434/4979/tess2021039152502-s0035-0000000014344979-0205-s_lc.fits",
+    "sha256": "204e080821357f739cabd8985c8387eaa2e75e4962129a08432af015c40528ad"
+  },
+  {
+    "tic": 101955023,
+    "product": "tess2019058134432-s0009-0000000101955023-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/0195/5023/tess2019058134432-s0009-0000000101955023-0139-s_lc.fits",
+    "sha256": "7ddb1254e7ba03d2670fcadd419d039f0abf9aa383afa0ffd5ceb8049786a0d4"
+  },
+  {
+    "tic": 183985250,
+    "product": "tess2018234235059-s0002-0000000183985250-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0001/8398/5250/tess2018234235059-s0002-0000000183985250-0121-s_lc.fits",
+    "sha256": "d8d264184915509dc8df0ebc77ce3d96f252de99759af46b260187a2ee2ebc0b"
+  },
+  {
+    "tic": 308073360,
+    "product": "tess2021310001228-s0045-0000000308073360-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0003/0807/3360/tess2021310001228-s0045-0000000308073360-0216-s_lc.fits",
+    "sha256": "7a2be674561763f410656c47e986ba82fa622f6af6d2e0b770585e1df1bd53c7"
+  },
+  {
+    "tic": 168699373,
+    "product": "tess2020078014623-s0023-0000000168699373-0177-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0023/0000/0001/6869/9373/tess2020078014623-s0023-0000000168699373-0177-s_lc.fits",
+    "sha256": "36960c10d44b32e5b943518d25990eb1c2c9ab7430b688d68140b3638a612755"
+  },
+  {
+    "tic": 17746821,
+    "product": "tess2019006130736-s0007-0000000017746821-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0000/1774/6821/tess2019006130736-s0007-0000000017746821-0131-s_lc.fits",
+    "sha256": "01c67d1d94aff7197b66c854dd0039193a6f48b286ae0bdcb70f54d7a3fa01d3"
+  },
+  {
+    "tic": 21535395,
+    "product": "tess2020020091053-s0021-0000000021535395-0167-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0021/0000/0000/2153/5395/tess2020020091053-s0021-0000000021535395-0167-s_lc.fits",
+    "sha256": "8f465be6ef4713a50b13d575c545c21f6f682e47d871e16b334cd7b3ed71b97e"
+  },
+  {
+    "tic": 411608801,
+    "product": "tess2021232031932-s0042-0000000411608801-0213-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0042/0000/0004/1160/8801/tess2021232031932-s0042-0000000411608801-0213-s_lc.fits",
+    "sha256": "5a6c5b062363d1b9eaac9618dcd318fb8e962be85b20988b3411291966340453"
+  },
+  {
+    "tic": 9348006,
+    "product": "tess2020020091053-s0021-0000000009348006-0167-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0021/0000/0000/0934/8006/tess2020020091053-s0021-0000000009348006-0167-s_lc.fits",
+    "sha256": "eec2fb852c4b055cabba00483236d1e33b237ff26696fa2bc60b39411cea81ae"
+  },
+  {
+    "tic": 245509452,
+    "product": "tess2022302161335-s0058-0000000245509452-0247-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0002/4550/9452/tess2022302161335-s0058-0000000245509452-0247-s_lc.fits",
+    "sha256": "10a5dad25725eb4b25f6ebf071947d2ca78c9d4cfeb4fc90407ea9209c6c4aac"
+  },
+  {
+    "tic": 161687211,
+    "product": "tess2024058030222-s0076-0000000161687211-0271-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0076/0000/0001/6168/7211/tess2024058030222-s0076-0000000161687211-0271-s_lc.fits",
+    "sha256": "e9a6a16dd362c0eeace3b319fab86acdafbb93780cfd5dde2e6a5bcd2d9c3c36"
+  },
+  {
+    "tic": 254113311,
+    "product": "tess2020186164531-s0027-0000000254113311-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0002/5411/3311/tess2020186164531-s0027-0000000254113311-0189-s_lc.fits",
+    "sha256": "cee5d681a636d2aa1d7af49d375b846770f93760c28eb5716d2ef4136b61c826"
+  },
+  {
+    "tic": 17865622,
+    "product": "tess2022244194134-s0056-0000000017865622-0243-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0056/0000/0000/1786/5622/tess2022244194134-s0056-0000000017865622-0243-s_lc.fits",
+    "sha256": "e1b72354d4ea90a84221707e85eb46906ffc96548fb2edd336e066c5756f9bd0"
+  },
+  {
+    "tic": 119292328,
+    "product": "tess2019006130736-s0007-0000000119292328-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0001/1929/2328/tess2019006130736-s0007-0000000119292328-0131-s_lc.fits",
+    "sha256": "ae5b4256e1748cee053cb6cfda885b0c03db1de0c39aaee4ebb431c753ce41d1"
+  },
+  {
+    "tic": 116242971,
+    "product": "tess2020133194932-s0025-0000000116242971-0182-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0025/0000/0001/1624/2971/tess2020133194932-s0025-0000000116242971-0182-s_lc.fits",
+    "sha256": "6175e56322f049e12ffec2ff6dcecd35b39b57b18fd4a37bee30275b1e5ddae8"
+  },
+  {
+    "tic": 175772482,
+    "product": "tess2022112184951-s0051-0000000175772482-0223-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0051/0000/0001/7577/2482/tess2022112184951-s0051-0000000175772482-0223-s_lc.fits",
+    "sha256": "c3a3f818435c2b94814ee74f9769a610c1d6ff3604afba2d182f2f9298fbd62f"
+  },
+  {
+    "tic": 398895470,
+    "product": "tess2022190063128-s0054-0000000398895470-0227-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0003/9889/5470/tess2022190063128-s0054-0000000398895470-0227-s_lc.fits",
+    "sha256": "061e68c1cba0e8519e65e9abb8474886a47f8f5cebe57118be2da0d55ede0583"
+  },
+  {
+    "tic": 206284139,
+    "product": "tess2025127075000-s0092-0000000206284139-0289-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0092/0000/0002/0628/4139/tess2025127075000-s0092-0000000206284139-0289-s_lc.fits",
+    "sha256": "fcdf27d0bd1a2e49e6b20cb94b774e063b9c90ab7f27b766beb43f8b2d12e165"
+  },
+  {
+    "tic": 49043968,
+    "product": "tess2023069172124-s0063-0000000049043968-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0000/4904/3968/tess2023069172124-s0063-0000000049043968-0255-s_lc.fits",
+    "sha256": "f5dc20772c4593ae5384447ce4e2a5cac8e409815c162aee258c2059c48274cf"
+  },
+  {
+    "tic": 116483514,
+    "product": "tess2019253231442-s0016-0000000116483514-0152-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0016/0000/0001/1648/3514/tess2019253231442-s0016-0000000116483514-0152-s_lc.fits",
+    "sha256": "50b8c161643ff7a987f005e2a76993c1ce172db3a5b43dd3c585835362384368"
+  },
+  {
+    "tic": 77044471,
+    "product": "tess2018234235059-s0002-0000000077044471-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0000/7704/4471/tess2018234235059-s0002-0000000077044471-0121-s_lc.fits",
+    "sha256": "910381fa2f431de54a884bae71d299606225e201f34f5213215060a9129e75fc"
+  },
+  {
+    "tic": 320798691,
+    "product": "tess2020160202036-s0026-0000000320798691-0188-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0003/2079/8691/tess2020160202036-s0026-0000000320798691-0188-s_lc.fits",
+    "sha256": "c21664699ab42df62d2b2b0580869b0773f248498790b8bc946fd8f4960117e7"
+  },
+  {
+    "tic": 4070275,
+    "product": "tess2018319095959-s0005-0000000004070275-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0000/0407/0275/tess2018319095959-s0005-0000000004070275-0125-s_lc.fits",
+    "sha256": "69c6d0bd5c51b10b8995d9a707237ea41857d71c9a2e4770e0e3fab7682a6431"
+  },
+  {
+    "tic": 311133118,
+    "product": "tess2022085151738-s0050-0000000311133118-0222-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0050/0000/0003/1113/3118/tess2022085151738-s0050-0000000311133118-0222-s_lc.fits",
+    "sha256": "bf3ad37ccd9b9a6344e178fc759fcf6026775cbba47949136f0af8d132c0219e"
+  },
+  {
+    "tic": 106402532,
+    "product": "tess2019058134432-s0009-0000000106402532-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/0640/2532/tess2019058134432-s0009-0000000106402532-0139-s_lc.fits",
+    "sha256": "970bc8450db959d8301e191aa682eedd612d333c74c2d6e5ca9b0e2f61111469"
+  },
+  {
+    "tic": 151759246,
+    "product": "tess2022190063128-s0054-0000000151759246-0227-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0001/5175/9246/tess2022190063128-s0054-0000000151759246-0227-s_lc.fits",
+    "sha256": "1827d695648487d144c93f96fa29a4c70a09d4846a49239c353c313a26404f87"
+  },
+  {
+    "tic": 27649847,
+    "product": "tess2019006130736-s0007-0000000027649847-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0000/2764/9847/tess2019006130736-s0007-0000000027649847-0131-s_lc.fits",
+    "sha256": "7fb50b685305dc327419cc6cf7c7bd1d7fe01bc712a9e626ca3fe80622569a22"
+  },
+  {
+    "tic": 166527623,
+    "product": "tess2021118034608-s0038-0000000166527623-0209-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0038/0000/0001/6652/7623/tess2021118034608-s0038-0000000166527623-0209-s_lc.fits",
+    "sha256": "716e4f6a566ffd3916e6426ddd1100d0763885eadd4a550cf0380d150e24ba47"
+  },
+  {
+    "tic": 358070912,
+    "product": "tess2023069172124-s0063-0000000358070912-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0003/5807/0912/tess2023069172124-s0063-0000000358070912-0255-s_lc.fits",
+    "sha256": "bc12501d7b43ac410484b827472778cb7010038359af4ebe50ef4e9d98fbefef"
+  },
+  {
+    "tic": 179317684,
+    "product": "tess2019058134432-s0009-0000000179317684-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/7931/7684/tess2019058134432-s0009-0000000179317684-0139-s_lc.fits",
+    "sha256": "c229025c5e5c6ae4230c2c81cdd79cad4e24e72ab482a48e1b09664caf0b96cd"
+  },
+  {
+    "tic": 52689469,
+    "product": "tess2020351194500-s0033-0000000052689469-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0000/5268/9469/tess2020351194500-s0033-0000000052689469-0203-s_lc.fits",
+    "sha256": "24f41e4fe7731e3a4f6c91aced77f2572a88a54c5356add5cc278de304c2cfe3"
+  },
+  {
+    "tic": 63211674,
+    "product": "tess2021204101404-s0041-0000000063211674-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0000/6321/1674/tess2021204101404-s0041-0000000063211674-0212-s_lc.fits",
+    "sha256": "acb17c1bb5a37aec68c29122fb132eef2bee9392a3a5a06bd217ed785b3906d7"
+  },
+  {
+    "tic": 62483237,
+    "product": "tess2018206045859-s0001-0000000062483237-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0000/6248/3237/tess2018206045859-s0001-0000000062483237-0120-s_lc.fits",
+    "sha256": "cae1422a0ac4b752568213d1fcaa8a8ae612106f9ca9fbe9b7fff75a7a082241"
+  },
+  {
+    "tic": 26826078,
+    "product": "tess2021284114741-s0044-0000000026826078-0215-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0000/2682/6078/tess2021284114741-s0044-0000000026826078-0215-s_lc.fits",
+    "sha256": "3986ecc6ffffa04fe473d554e7619a9b315899796ee0bcf7697b353ead08e2b6"
+  },
+  {
+    "tic": 145368316,
+    "product": "tess2025099153000-s0091-0000000145368316-0288-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0091/0000/0001/4536/8316/tess2025099153000-s0091-0000000145368316-0288-s_lc.fits",
+    "sha256": "d585ad7d60b2ee26e539ba8af6291300f9708d4695dbc770cabed83aaad872e4"
+  },
+  {
+    "tic": 198008005,
+    "product": "tess2020266004630-s0030-0000000198008005-0195-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0030/0000/0001/9800/8005/tess2020266004630-s0030-0000000198008005-0195-s_lc.fits",
+    "sha256": "dc1e00d20c60daf9a4fc73f966b63168f2da4b625c388b8a61c07ca9a9ef3c08"
+  },
+  {
+    "tic": 368805700,
+    "product": "tess2022112184951-s0051-0000000368805700-0223-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0051/0000/0003/6880/5700/tess2022112184951-s0051-0000000368805700-0223-s_lc.fits",
+    "sha256": "68a46090d015e483a98d7f1ecb2e455f5cd30409b2b5a04eca256f71e762422b"
+  },
+  {
+    "tic": 63452790,
+    "product": "tess2021175071901-s0040-0000000063452790-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0000/6345/2790/tess2021175071901-s0040-0000000063452790-0211-s_lc.fits",
+    "sha256": "1cc68c14e791c174bf7495320b63be7af57c7ea42cf37e22fb4d5880a55ef009"
+  },
+  {
+    "tic": 468987719,
+    "product": "tess2019006130736-s0007-0000000468987719-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0004/6898/7719/tess2019006130736-s0007-0000000468987719-0131-s_lc.fits",
+    "sha256": "05b5332b4927018c0c1828ab55c0e208638af28778a3acbf1904bc271fee4287"
+  },
+  {
+    "tic": 55650590,
+    "product": "tess2018234235059-s0002-0000000055650590-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0000/5565/0590/tess2018234235059-s0002-0000000055650590-0121-s_lc.fits",
+    "sha256": "1c71c8c72f51a49f5f1734c421fb3671383b1e55bd2374fcca45ba0e8a70b59f"
+  },
+  {
+    "tic": 224245334,
+    "product": "tess2020238165205-s0029-0000000224245334-0193-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0029/0000/0002/2424/5334/tess2020238165205-s0029-0000000224245334-0193-s_lc.fits",
+    "sha256": "28451f61eecc7a05eba5611b7ef774831cff86629b4aebdf86e1c07f7c405475"
+  },
+  {
+    "tic": 307733361,
+    "product": "tess2021284114741-s0044-0000000307733361-0215-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0003/0773/3361/tess2021284114741-s0044-0000000307733361-0215-s_lc.fits",
+    "sha256": "d1651e2cb5899ed0a2ef09da9a1efbd62c64b037526c009e7b69492a4b6d0fd9"
+  },
+  {
+    "tic": 290348383,
+    "product": "tess2019169103026-s0013-0000000290348383-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0002/9034/8383/tess2019169103026-s0013-0000000290348383-0146-s_lc.fits",
+    "sha256": "d00ec1d2b23ee42e28b7bdeaa73b9c6323fde9365b7e257936c6a26bc56638e6"
+  },
+  {
+    "tic": 257060897,
+    "product": "tess2021204101404-s0041-0000000257060897-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0002/5706/0897/tess2021204101404-s0041-0000000257060897-0212-s_lc.fits",
+    "sha256": "dc6900976e78b2b3fb0254166c903946540b326575b6c546959f2475dd1cece8"
+  },
+  {
+    "tic": 117275513,
+    "product": "tess2021336043614-s0046-0000000117275513-0217-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0046/0000/0001/1727/5513/tess2021336043614-s0046-0000000117275513-0217-s_lc.fits",
+    "sha256": "36b6697a55a39c6ff2a5e593493167623b85b680071527e11a837837581906e7"
+  },
+  {
+    "tic": 391949880,
+    "product": "tess2018206045859-s0001-0000000391949880-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0003/9194/9880/tess2018206045859-s0001-0000000391949880-0120-s_lc.fits",
+    "sha256": "3570686e2cf4eebedbf2ff992b355678e2b1b3211f30f608ebc3ceda39351329"
+  },
+  {
+    "tic": 88992642,
+    "product": "tess2020160202036-s0026-0000000088992642-0188-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0000/8899/2642/tess2020160202036-s0026-0000000088992642-0188-s_lc.fits",
+    "sha256": "84d68f8585c317cc1ddccfd128169de99f1640da35d35b8197cac3ee271193a8"
+  },
+  {
+    "tic": 159098316,
+    "product": "tess2021204101404-s0041-0000000159098316-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0001/5909/8316/tess2021204101404-s0041-0000000159098316-0212-s_lc.fits",
+    "sha256": "56988dec03b15fa6377bbbe949223f6d1572d71aff1fdf617a43b3ce7d308eac"
+  },
+  {
+    "tic": 243921117,
+    "product": "tess2022190063128-s0054-0000000243921117-0227-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0002/4392/1117/tess2022190063128-s0054-0000000243921117-0227-s_lc.fits",
+    "sha256": "cc6a01fbc5090a11aa09d7c9c785152405dea520d6008460242ad2c2448964c8"
+  },
+  {
+    "tic": 448589187,
+    "product": "tess2021065132309-s0036-0000000448589187-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0004/4858/9187/tess2021065132309-s0036-0000000448589187-0207-s_lc.fits",
+    "sha256": "1e06a3f6d479b8f17ead18674370a2959fd0ec865db1213f58839e9474e62b08"
+  },
+  {
+    "tic": 189013224,
+    "product": "tess2018319095959-s0005-0000000189013224-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0001/8901/3224/tess2018319095959-s0005-0000000189013224-0125-s_lc.fits",
+    "sha256": "1c8240b01cc94cb80f809efec7d991403c6d8046764b9ecf91a071d509fccc3d"
+  },
+  {
+    "tic": 308098254,
+    "product": "tess2021065132309-s0036-0000000308098254-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0003/0809/8254/tess2021065132309-s0036-0000000308098254-0207-s_lc.fits",
+    "sha256": "cf883aeb8985161b11b2f69c3463912e88de6c0e820d0890ffe878c13ad60173"
+  },
+  {
+    "tic": 198153540,
+    "product": "tess2020049080258-s0022-0000000198153540-0174-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0022/0000/0001/9815/3540/tess2020049080258-s0022-0000000198153540-0174-s_lc.fits",
+    "sha256": "da8656a2ea55392f39fdf439bf9ae02b00604bc68acec0c9d200e8d49387eed9"
+  },
+  {
+    "tic": 81247740,
+    "product": "tess2022085151738-s0050-0000000081247740-0222-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0050/0000/0000/8124/7740/tess2022085151738-s0050-0000000081247740-0222-s_lc.fits",
+    "sha256": "baa111e040385c220fc91fa03f829518b796eecb35fa64a7d9d4236e71a38667"
+  },
+  {
+    "tic": 166833457,
+    "product": "tess2018292075959-s0004-0000000166833457-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0001/6683/3457/tess2018292075959-s0004-0000000166833457-0124-s_lc.fits",
+    "sha256": "110f28155cc434b163b9eed5778fa67bb659b52bea2c34f606e79f87e3a91781"
+  },
+  {
+    "tic": 350020859,
+    "product": "tess2021310001228-s0045-0000000350020859-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0003/5002/0859/tess2021310001228-s0045-0000000350020859-0216-s_lc.fits",
+    "sha256": "e82a6aad1cc730ae11b72de7925f2d695ed508129901b9765e2032aa2c9199d4"
+  },
+  {
+    "tic": 38087018,
+    "product": "tess2021310001228-s0045-0000000038087018-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0000/3808/7018/tess2021310001228-s0045-0000000038087018-0216-s_lc.fits",
+    "sha256": "fef7f77a46d019006cb1f9a8b57086b1ef4e0689d36ef6bd1e7b492e85de8e15"
+  },
+  {
+    "tic": 283621618,
+    "product": "tess2022244194134-s0056-0000000283621618-0243-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0056/0000/0002/8362/1618/tess2022244194134-s0056-0000000283621618-0243-s_lc.fits",
+    "sha256": "19fa9d9a708e51e30307369164b4719ff28bfaa0fe00ede472591ee872d930f7"
+  },
+  {
+    "tic": 97409519,
+    "product": "tess2018206045859-s0001-0000000097409519-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0000/9740/9519/tess2018206045859-s0001-0000000097409519-0120-s_lc.fits",
+    "sha256": "29e9b7a3289f66231c1cf69896e8d5908120fb0f3b2150ed532fdd6ee25174b4"
+  },
+  {
+    "tic": 224297258,
+    "product": "tess2019226182529-s0015-0000000224297258-0151-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0015/0000/0002/2429/7258/tess2019226182529-s0015-0000000224297258-0151-s_lc.fits",
+    "sha256": "efaaa5950087774bd4dec40324b25c7966367ce0f17fea5eb5dfce0de7389f68"
+  },
+  {
+    "tic": 386259537,
+    "product": "tess2021014023720-s0034-0000000386259537-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0003/8625/9537/tess2021014023720-s0034-0000000386259537-0204-s_lc.fits",
+    "sha256": "ecca0d7d3c3f97e127ccbc80e3e78ab846aedec8abe1756ad035f5c8c84bcc18"
+  },
+  {
+    "tic": 147977348,
+    "product": "tess2020351194500-s0033-0000000147977348-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0001/4797/7348/tess2020351194500-s0033-0000000147977348-0203-s_lc.fits",
+    "sha256": "f4b3cc5d16530667047552814ea30226c063f6495c69d02d0f99334d3e32fe67"
+  },
+  {
+    "tic": 142211778,
+    "product": "tess2023069172124-s0063-0000000142211778-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0001/4221/1778/tess2023069172124-s0063-0000000142211778-0255-s_lc.fits",
+    "sha256": "c9c30793727046f5fc8155b82dd2512632c3cfe1f0ee625d91e829c1c56b8abf"
+  },
+  {
+    "tic": 102068384,
+    "product": "tess2025127075000-s0092-0000000102068384-0289-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0092/0000/0001/0206/8384/tess2025127075000-s0092-0000000102068384-0289-s_lc.fits",
+    "sha256": "9fdd521edf6ea160b064f3734acacd7c3915c778f37a2490d5ea0fce07464e72"
+  },
+  {
+    "tic": 239154970,
+    "product": "tess2019357164649-s0020-0000000239154970-0165-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0020/0000/0002/3915/4970/tess2019357164649-s0020-0000000239154970-0165-s_lc.fits",
+    "sha256": "719a8f121e4bf040b584d78e944df59d556954be9722828556c61d143ed358cf"
+  },
+  {
+    "tic": 317548889,
+    "product": "tess2018349182500-s0006-0000000317548889-0126-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0006/0000/0003/1754/8889/tess2018349182500-s0006-0000000317548889-0126-s_lc.fits",
+    "sha256": "d6f9ee23612fad38452d1f1b79817f923eceaa626ecd83f67cb09dd4ddf8d802"
+  },
+  {
+    "tic": 102192004,
+    "product": "tess2021091135823-s0037-0000000102192004-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0001/0219/2004/tess2021091135823-s0037-0000000102192004-0208-s_lc.fits",
+    "sha256": "3592526cfae3bea922201fe8e9ae1875c96841b75a5716be85337b2452c9c6fc"
+  },
+  {
+    "tic": 263179590,
+    "product": "tess2020351194500-s0033-0000000263179590-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0002/6317/9590/tess2020351194500-s0033-0000000263179590-0203-s_lc.fits",
+    "sha256": "590d7f996359403874bb175153d60c0b2a5b3f1a0b4bf9a58960201d4a851c4c"
+  },
+  {
+    "tic": 6663331,
+    "product": "tess2019169103026-s0013-0000000006663331-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0000/0666/3331/tess2019169103026-s0013-0000000006663331-0146-s_lc.fits",
+    "sha256": "50e0bc6beb479e58edb04cc064baf22fbc1c1780b9cac5844f874736ce659d3e"
+  },
+  {
+    "tic": 348835438,
+    "product": "tess2023018032328-s0061-0000000348835438-0250-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0003/4883/5438/tess2023018032328-s0061-0000000348835438-0250-s_lc.fits",
+    "sha256": "d53e8fd8d8608d98bf6fd0f4b05b467d60d67c423df6f993a7806b8fa66991d3"
+  },
+  {
+    "tic": 246965431,
+    "product": "tess2022302161335-s0058-0000000246965431-0247-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0002/4696/5431/tess2022302161335-s0058-0000000246965431-0247-s_lc.fits",
+    "sha256": "98a2d9aec3dcbe9fd2cc9b26b5f1eeb7952c956f8b8e7e9714dad9edd8539c54"
+  },
+  {
+    "tic": 359271092,
+    "product": "tess2019058134432-s0009-0000000359271092-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0003/5927/1092/tess2019058134432-s0009-0000000359271092-0139-s_lc.fits",
+    "sha256": "0cf7d664c91ad003c6f844d7898849d8081ce10caafc06e36614a54eb334176c"
+  },
+  {
+    "tic": 366576758,
+    "product": "tess2019006130736-s0007-0000000366576758-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0003/6657/6758/tess2019006130736-s0007-0000000366576758-0131-s_lc.fits",
+    "sha256": "cfd11c4141230ebda12f8ac70b78fc752d38a865382ba870c03d6d37d6d46ae1"
+  },
+  {
+    "tic": 219850915,
+    "product": "tess2019198215352-s0014-0000000219850915-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0002/1985/0915/tess2019198215352-s0014-0000000219850915-0150-s_lc.fits",
+    "sha256": "2fcaefe5a50ff8f80363e7c842cd55c52fe5dc892042eefafb90b1ce89d4c8a9"
+  },
+  {
+    "tic": 27491137,
+    "product": "tess2019253231442-s0016-0000000027491137-0152-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0016/0000/0000/2749/1137/tess2019253231442-s0016-0000000027491137-0152-s_lc.fits",
+    "sha256": "a72f80f92d96833109862eaa245a500f213f730101246b76812d8da26328c5c5"
+  },
+  {
+    "tic": 442530946,
+    "product": "tess2025127075000-s0092-0000000442530946-0289-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0092/0000/0004/4253/0946/tess2025127075000-s0092-0000000442530946-0289-s_lc.fits",
+    "sha256": "62823ae9f2656b45e84386b5404ab44b49cb36691a44212dae12dca2cbccee11"
+  },
+  {
+    "tic": 156648452,
+    "product": "tess2022085151738-s0050-0000000156648452-0222-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0050/0000/0001/5664/8452/tess2022085151738-s0050-0000000156648452-0222-s_lc.fits",
+    "sha256": "1371df8e900587cebfba97e4f98517c7ed07dfcd6dae77d361d39e319d6c6ba7"
+  },
+  {
+    "tic": 27318774,
+    "product": "tess2021204101404-s0041-0000000027318774-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0000/2731/8774/tess2021204101404-s0041-0000000027318774-0212-s_lc.fits",
+    "sha256": "d1fa55f9734696508636e0cc7fbe0b27824e8ed7b376f1d735f6d1ea4f4ae10f"
+  },
+  {
+    "tic": 70899085,
+    "product": "tess2018319095959-s0005-0000000070899085-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0000/7089/9085/tess2018319095959-s0005-0000000070899085-0125-s_lc.fits",
+    "sha256": "0892a58f5b0a2301001f117e20101e0245ba32e2e1ca018b3e15adc610d17376"
+  },
+  {
+    "tic": 17993892,
+    "product": "tess2020049080258-s0022-0000000017993892-0174-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0022/0000/0000/1799/3892/tess2020049080258-s0022-0000000017993892-0174-s_lc.fits",
+    "sha256": "7ae602f8f44e3da6fbfb21e35e50d8f36885a0912daee59a39d993431b004018"
+  },
+  {
+    "tic": 366804698,
+    "product": "tess2025099153000-s0091-0000000366804698-0288-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0091/0000/0003/6680/4698/tess2025099153000-s0091-0000000366804698-0288-s_lc.fits",
+    "sha256": "50b209faf08771cd7b0483bc98e622175d17ef2431819c2bae1f920c48a0fa77"
+  },
+  {
+    "tic": 160148385,
+    "product": "tess2018234235059-s0002-0000000160148385-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0001/6014/8385/tess2018234235059-s0002-0000000160148385-0121-s_lc.fits",
+    "sha256": "c6f7473b65a80c7e05f59c040eef91b02f49cdf43c583f13fd41e68733d4f55f"
+  },
+  {
+    "tic": 77031414,
+    "product": "tess2018234235059-s0002-0000000077031414-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0000/7703/1414/tess2018234235059-s0002-0000000077031414-0121-s_lc.fits",
+    "sha256": "b36451b7db0b0663c64733eff4adc269702694111289acce355777cc1b07d7cb"
+  },
+  {
+    "tic": 389352124,
+    "product": "tess2020186164531-s0027-0000000389352124-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0003/8935/2124/tess2020186164531-s0027-0000000389352124-0189-s_lc.fits",
+    "sha256": "73055415ccf5a49b86241d75ea950b5c8abf4bf201dcf633234f5cda435ffec0"
+  },
+  {
+    "tic": 158170594,
+    "product": "tess2019198215352-s0014-0000000158170594-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0001/5817/0594/tess2019198215352-s0014-0000000158170594-0150-s_lc.fits",
+    "sha256": "a86e68b642a5532df6fd0b871f5311c98a61847b9cdb8f823428b9347146615f"
+  },
+  {
+    "tic": 14770122,
+    "product": "tess2021284114741-s0044-0000000014770122-0215-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0000/1477/0122/tess2021284114741-s0044-0000000014770122-0215-s_lc.fits",
+    "sha256": "22ec02914fbebb2ac868a1d9f1e817540cf69ff696c27050805b51811214c7fe"
+  },
+  {
+    "tic": 240681314,
+    "product": "tess2019279210107-s0017-0000000240681314-0161-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0017/0000/0002/4068/1314/tess2019279210107-s0017-0000000240681314-0161-s_lc.fits",
+    "sha256": "2120e0d4d956b638cee93276497566a5211be36d3ec3b4355148561e11b7af2d"
+  },
+  {
+    "tic": 229781583,
+    "product": "tess2019198215352-s0014-0000000229781583-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0002/2978/1583/tess2019198215352-s0014-0000000229781583-0150-s_lc.fits",
+    "sha256": "ef23643fcbd140cf493fbfb895a61a7c5c8a2904f882404a5e7748c068c0b4e9"
+  },
+  {
+    "tic": 305243225,
+    "product": "tess2022190063128-s0054-0000000305243225-0227-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0003/0524/3225/tess2022190063128-s0054-0000000305243225-0227-s_lc.fits",
+    "sha256": "a9872ccbabeddc6a129a64bb9e1a9a849b1668bd7b1ef5902184b662556e6df2"
+  },
+  {
+    "tic": 398572544,
+    "product": "tess2021232031932-s0042-0000000398572544-0213-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0042/0000/0003/9857/2544/tess2021232031932-s0042-0000000398572544-0213-s_lc.fits",
+    "sha256": "b094ebf86704fd5b3ce3893b5ab3960cba446598793ca5af1b033eab4fb0d006"
+  },
+  {
+    "tic": 230001847,
+    "product": "tess2021175071901-s0040-0000000230001847-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0002/3000/1847/tess2021175071901-s0040-0000000230001847-0211-s_lc.fits",
+    "sha256": "249b07cb45a008afe33610b3e1c4dba40b91e9122b6797debb1ba434a3001db1"
+  },
+  {
+    "tic": 394561119,
+    "product": "tess2021118034608-s0038-0000000394561119-0209-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0038/0000/0003/9456/1119/tess2021118034608-s0038-0000000394561119-0209-s_lc.fits",
+    "sha256": "a9199f1e888b63811ee3e7bb32b9b732174d4df25ddba9df6d1544a3468450fd"
+  },
+  {
+    "tic": 142276270,
+    "product": "tess2019198215352-s0014-0000000142276270-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0001/4227/6270/tess2019198215352-s0014-0000000142276270-0150-s_lc.fits",
+    "sha256": "f7807177bd7275b427949f3cb91d6fefec5ed1b39d644e6caec94fdba0517e62"
+  },
+  {
+    "tic": 429358906,
+    "product": "tess2021065132309-s0036-0000000429358906-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0004/2935/8906/tess2021065132309-s0036-0000000429358906-0207-s_lc.fits",
+    "sha256": "31f9158951a7ded8747aedae869ba30376855a249c161542b4db07acb7fd0cb9"
+  },
+  {
+    "tic": 466840711,
+    "product": "tess2019112060037-s0011-0000000466840711-0143-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0011/0000/0004/6684/0711/tess2019112060037-s0011-0000000466840711-0143-s_lc.fits",
+    "sha256": "8f0c0f0aa45894e088405188583b234da5a854f1d72cba3907d7f0bef5f11200"
+  },
+  {
+    "tic": 243185500,
+    "product": "tess2019279210107-s0017-0000000243185500-0161-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0017/0000/0002/4318/5500/tess2019279210107-s0017-0000000243185500-0161-s_lc.fits",
+    "sha256": "002d07f24a2fa4151f046fa467575f0b90015edba5d7d4ab758c371faae87ae0"
+  },
+  {
+    "tic": 85593751,
+    "product": "tess2021232031932-s0042-0000000085593751-0213-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0042/0000/0000/8559/3751/tess2021232031932-s0042-0000000085593751-0213-s_lc.fits",
+    "sha256": "07e2a4d5d05a27f526ff0b82019541f62d11364ed2235355c6a1fea8fa017bce"
+  },
+  {
+    "tic": 6893917,
+    "product": "tess2021284114741-s0044-0000000006893917-0215-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0000/0689/3917/tess2021284114741-s0044-0000000006893917-0215-s_lc.fits",
+    "sha256": "97181612770bf1836566e5b9bd8c011b1638062918e96b70db4b0b3ef5471b80"
+  },
+  {
+    "tic": 327369524,
+    "product": "tess2022273165103-s0057-0000000327369524-0245-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0057/0000/0003/2736/9524/tess2022273165103-s0057-0000000327369524-0245-s_lc.fits",
+    "sha256": "eb87b2f63594235f62a28ece42d655ee639ee319e43259fb4bd016c264fbfbd7"
+  },
+  {
+    "tic": 284326455,
+    "product": "tess2021258175143-s0043-0000000284326455-0214-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0043/0000/0002/8432/6455/tess2021258175143-s0043-0000000284326455-0214-s_lc.fits",
+    "sha256": "65b5cd4b5347ece35b7d10b9856656d27551389feaa464f24085e60c453da277"
+  },
+  {
+    "tic": 460984940,
+    "product": "tess2019085135100-s0010-0000000460984940-0140-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0004/6098/4940/tess2019085135100-s0010-0000000460984940-0140-s_lc.fits",
+    "sha256": "536dcab673f66a2add5e2c4a095e143ff3902313d2ee19c63e676875373d8698"
+  },
+  {
+    "tic": 124379043,
+    "product": "tess2024353092137-s0087-0000000124379043-0284-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0087/0000/0001/2437/9043/tess2024353092137-s0087-0000000124379043-0284-s_lc.fits",
+    "sha256": "2f55b6a609931d1527c6c3ca36c8a3f754c0798496f3e57b0ebb5bc1fad615f0"
+  },
+  {
+    "tic": 382602147,
+    "product": "tess2020212050318-s0028-0000000382602147-0190-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0028/0000/0003/8260/2147/tess2020212050318-s0028-0000000382602147-0190-s_lc.fits",
+    "sha256": "01e94eb156a4581467ebe98626d0ea160a305a345bffa2c14b680105c9c9d3fd"
+  },
+  {
+    "tic": 144193715,
+    "product": "tess2018206045859-s0001-0000000144193715-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0001/4419/3715/tess2018206045859-s0001-0000000144193715-0120-s_lc.fits",
+    "sha256": "299d161b45860ed74db29b0433a7ef4846700fd9d9b5afe6fc48fa8b19001083"
+  },
+  {
+    "tic": 162802770,
+    "product": "tess2021065132309-s0036-0000000162802770-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0001/6280/2770/tess2021065132309-s0036-0000000162802770-0207-s_lc.fits",
+    "sha256": "91db84c00f5dd89db131686ab270b36d1de28c516ccf33e7072d7048cadf4853"
+  },
+  {
+    "tic": 278348461,
+    "product": "tess2019198215352-s0014-0000000278348461-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0002/7834/8461/tess2019198215352-s0014-0000000278348461-0150-s_lc.fits",
+    "sha256": "d412d818952ce588a212ac99370202e20c0218e5a6b0453ed2103c00db3661b2"
+  },
+  {
+    "tic": 137402055,
+    "product": "tess2022217014003-s0055-0000000137402055-0242-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0001/3740/2055/tess2022217014003-s0055-0000000137402055-0242-s_lc.fits",
+    "sha256": "d3a06723791b7b2e43ac755e19ccd5e515f4b8e004c50282c2218d3b06bd6970"
+  },
+  {
+    "tic": 122785299,
+    "product": "tess2024196212429-s0081-0000000122785299-0276-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0081/0000/0001/2278/5299/tess2024196212429-s0081-0000000122785299-0276-s_lc.fits",
+    "sha256": "ac147c82390a84af268994734ea498d275b303586285ac4fdd1097e83b2fe6c4"
+  },
+  {
+    "tic": 203189770,
+    "product": "tess2021204101404-s0041-0000000203189770-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0002/0318/9770/tess2021204101404-s0041-0000000203189770-0212-s_lc.fits",
+    "sha256": "96fcd8f6053a3da8107f2268b0dae03b506ca8afb91ba48f8f314a546898c842"
+  },
+  {
+    "tic": 134537478,
+    "product": "tess2019006130736-s0007-0000000134537478-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0001/3453/7478/tess2019006130736-s0007-0000000134537478-0131-s_lc.fits",
+    "sha256": "226eb61d95634ba30c726dc53d59b835008c236e3bbfd553a7de4c8f343d8707"
+  },
+  {
+    "tic": 158561566,
+    "product": "tess2019198215352-s0014-0000000158561566-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0001/5856/1566/tess2019198215352-s0014-0000000158561566-0150-s_lc.fits",
+    "sha256": "b0ebbf5a4b4b0fc3a013ff1b45d17988a08b329aa1f453e82b0cff16e42e950f"
+  },
+  {
+    "tic": 353475866,
+    "product": "tess2019331140908-s0019-0000000353475866-0164-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0003/5347/5866/tess2019331140908-s0019-0000000353475866-0164-s_lc.fits",
+    "sha256": "f90127c8371bc1f78fcf7fa685277c222e52c419f53ab6b4a37c6bd8f8b87861"
+  },
+  {
+    "tic": 178709444,
+    "product": "tess2019085135100-s0010-0000000178709444-0140-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0001/7870/9444/tess2019085135100-s0010-0000000178709444-0140-s_lc.fits",
+    "sha256": "04efe282bada6227452fb6ede9ecb23964b81d9e6ec41e8404d868863b0419b1"
+  },
+  {
+    "tic": 294301883,
+    "product": "tess2019085135100-s0010-0000000294301883-0140-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0002/9430/1883/tess2019085135100-s0010-0000000294301883-0140-s_lc.fits",
+    "sha256": "830c6836e04e89e628ade3549d6a088d24e7c7176782a6625380c146abf819d6"
+  },
+  {
+    "tic": 32499655,
+    "product": "tess2018319095959-s0005-0000000032499655-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0000/3249/9655/tess2018319095959-s0005-0000000032499655-0125-s_lc.fits",
+    "sha256": "5594d360ee7eb26ec28c91d739ec390624f959c03578344d0830fecabe64325d"
+  },
+  {
+    "tic": 427761355,
+    "product": "tess2022273165103-s0057-0000000427761355-0245-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0057/0000/0004/2776/1355/tess2022273165103-s0057-0000000427761355-0245-s_lc.fits",
+    "sha256": "ebb050e7aa624259ecf34e5ada254e75c84a5b6bb83cc2e5ea584225f04f2e0f"
+  },
+  {
+    "tic": 75878355,
+    "product": "tess2020160202036-s0026-0000000075878355-0188-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0000/7587/8355/tess2020160202036-s0026-0000000075878355-0188-s_lc.fits",
+    "sha256": "236769a44bb660325adfd22e02c7788cc4e9d0e4fc21d7a4acbe0a1587c97fd8"
+  },
+  {
+    "tic": 169504920,
+    "product": "tess2025127075000-s0092-0000000169504920-0289-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0092/0000/0001/6950/4920/tess2025127075000-s0092-0000000169504920-0289-s_lc.fits",
+    "sha256": "0d58059243ba384a04aa55309a31f746bda7e22fc5047521139173f9f6e1c04f"
+  },
+  {
+    "tic": 182943944,
+    "product": "tess2021014023720-s0034-0000000182943944-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0001/8294/3944/tess2021014023720-s0034-0000000182943944-0204-s_lc.fits",
+    "sha256": "3e70ad4d1797c8081649e1913c5b3074bb25e71ecd4b68ebd1085c8b774b09d5"
+  },
+  {
+    "tic": 376740324,
+    "product": "tess2025071122000-s0090-0000000376740324-0287-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0090/0000/0003/7674/0324/tess2025071122000-s0090-0000000376740324-0287-s_lc.fits",
+    "sha256": "6ab9aa206699969016078521f7d162ddb5a457039c1a432cc3bf5fc111ecea2f"
+  },
+  {
+    "tic": 374200604,
+    "product": "tess2021310001228-s0045-0000000374200604-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0003/7420/0604/tess2021310001228-s0045-0000000374200604-0216-s_lc.fits",
+    "sha256": "12e950f2909c4302adb7e83b9b46ff94d5fecdfe8037ec5607f15dc1e06e6566"
+  },
+  {
+    "tic": 20182165,
+    "product": "tess2020078014623-s0023-0000000020182165-0177-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0023/0000/0000/2018/2165/tess2020078014623-s0023-0000000020182165-0177-s_lc.fits",
+    "sha256": "f9498fd7bcc1c0b3ee23a94e0fcc7d87e312281a1c157b80e616761f55373286"
+  },
+  {
+    "tic": 160222069,
+    "product": "tess2023237165326-s0069-0000000160222069-0264-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0069/0000/0001/6022/2069/tess2023237165326-s0069-0000000160222069-0264-s_lc.fits",
+    "sha256": "bbee1cef194342b7180fb831989e2ddccb7bf56115e4d46e332d115709f8d18a"
+  },
+  {
+    "tic": 4426490,
+    "product": "tess2023289093419-s0071-0000000004426490-0266-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0000/0442/6490/tess2023289093419-s0071-0000000004426490-0266-s_lc.fits",
+    "sha256": "7836b889d7e8ff1dc7e9e4cfddc50adec6022a135ed901dd78f14be7dce77bff"
+  },
+  {
+    "tic": 450327768,
+    "product": "tess2022027120115-s0048-0000000450327768-0219-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0048/0000/0004/5032/7768/tess2022027120115-s0048-0000000450327768-0219-s_lc.fits",
+    "sha256": "98a3535d683c51775b02401cfdc4adb09f2073f77be58403c25a9b0271ee3e97"
+  },
+  {
+    "tic": 434234955,
+    "product": "tess2020324010417-s0032-0000000434234955-0200-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0032/0000/0004/3423/4955/tess2020324010417-s0032-0000000434234955-0200-s_lc.fits",
+    "sha256": "bd52e217deac94302ccb88c9e219cf6d28eae990f06a4480c1c619183c405c16"
+  },
+  {
+    "tic": 28643432,
+    "product": "tess2024003055635-s0074-0000000028643432-0269-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0000/2864/3432/tess2024003055635-s0074-0000000028643432-0269-s_lc.fits",
+    "sha256": "1b2a6a72ab5032676a21d8a6c8a5f5b5f8c206207aea082306afc4e1f17dcfd9"
+  },
+  {
+    "tic": 313506357,
+    "product": "tess2019279210107-s0017-0000000313506357-0161-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0017/0000/0003/1350/6357/tess2019279210107-s0017-0000000313506357-0161-s_lc.fits",
+    "sha256": "1767004b5e0f2b5c1ebb790d0c9da4f95b0d7b562adc37bc0dc605cf660c31bf"
+  },
+  {
+    "tic": 346418409,
+    "product": "tess2019253231442-s0016-0000000346418409-0152-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0016/0000/0003/4641/8409/tess2019253231442-s0016-0000000346418409-0152-s_lc.fits",
+    "sha256": "f7807101721500fa8ba700de86889cbb1970f1450e4e8929bd95d0680028a28e"
+  },
+  {
+    "tic": 382474101,
+    "product": "tess2018234235059-s0002-0000000382474101-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0003/8247/4101/tess2018234235059-s0002-0000000382474101-0121-s_lc.fits",
+    "sha256": "e7d3ad49c37894d779fe01ee7093b11da7fb973430cf5fb5c02fe0f25ef46683"
+  },
+  {
+    "tic": 399642071,
+    "product": "tess2021091135823-s0037-0000000399642071-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0003/9964/2071/tess2021091135823-s0037-0000000399642071-0208-s_lc.fits",
+    "sha256": "db07b079ad400134b99b249023cc96ca1860dbff12ff1e51188e203670f4f027"
+  },
+  {
+    "tic": 125894957,
+    "product": "tess2021014023720-s0034-0000000125894957-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0001/2589/4957/tess2021014023720-s0034-0000000125894957-0204-s_lc.fits",
+    "sha256": "9bc54f04387a4909b1a859e3e595dbde14800ebb8b95e11cdadb52118368e090"
+  },
+  {
+    "tic": 42755801,
+    "product": "tess2020351194500-s0033-0000000042755801-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0000/4275/5801/tess2020351194500-s0033-0000000042755801-0203-s_lc.fits",
+    "sha256": "5910b466027502f403d8fa5861d1d75731b65cf07527e80afff279404212d959"
+  },
+  {
+    "tic": 66497310,
+    "product": "tess2020238165205-s0029-0000000066497310-0193-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0029/0000/0000/6649/7310/tess2020238165205-s0029-0000000066497310-0193-s_lc.fits",
+    "sha256": "b85017609287b85b01d845b3e20df720712ad6c4d58bdb8d2f282c03a12e11c9"
+  },
+  {
+    "tic": 317507345,
+    "product": "tess2019306063752-s0018-0000000317507345-0162-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0003/1750/7345/tess2019306063752-s0018-0000000317507345-0162-s_lc.fits",
+    "sha256": "5f7e7156cac09e42d2426ca7cf804ef2a19e9349d71c4c54e20470c657183132"
+  },
+  {
+    "tic": 33153766,
+    "product": "tess2019058134432-s0009-0000000033153766-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0000/3315/3766/tess2019058134432-s0009-0000000033153766-0139-s_lc.fits",
+    "sha256": "be4cbe12d1d47bde38b0ef760cba7a293ae9a2ab777335c96c1cf6d1cf292220"
+  },
+  {
+    "tic": 198616607,
+    "product": "tess2022138205153-s0052-0000000198616607-0224-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0001/9861/6607/tess2022138205153-s0052-0000000198616607-0224-s_lc.fits",
+    "sha256": "40d09aba555c2fff9813a01c27022658fc87a4a9719e845f4e1be18704737b83"
+  },
+  {
+    "tic": 268727719,
+    "product": "tess2024274222008-s0084-0000000268727719-0281-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0084/0000/0002/6872/7719/tess2024274222008-s0084-0000000268727719-0281-s_lc.fits",
+    "sha256": "6c714fe246b93e10717a7f6091f0dab6d91c9a939e96ce94b1fb0f547ae6d367"
+  },
+  {
+    "tic": 407146536,
+    "product": "tess2021146024351-s0039-0000000407146536-0210-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0039/0000/0004/0714/6536/tess2021146024351-s0039-0000000407146536-0210-s_lc.fits",
+    "sha256": "b779ac9fd2cf349ff3a587e94b30f0479929f6023ec33c198b1b22ba1f3a5441"
+  },
+  {
+    "tic": 457743020,
+    "product": "tess2023069172124-s0063-0000000457743020-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0004/5774/3020/tess2023069172124-s0063-0000000457743020-0255-s_lc.fits",
+    "sha256": "3a1b3a1714b5ba2f9a76223827ee500bd8f2722b9a526be3288e95d43b26f53f"
+  },
+  {
+    "tic": 313408643,
+    "product": "tess2022217014003-s0055-0000000313408643-0242-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0003/1340/8643/tess2022217014003-s0055-0000000313408643-0242-s_lc.fits",
+    "sha256": "73e9c23666e6f7677a8f1c0d40184b17af0442279b4d25824b4fbeba293dd9b1"
+  },
+  {
+    "tic": 93963408,
+    "product": "tess2021014023720-s0034-0000000093963408-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/9396/3408/tess2021014023720-s0034-0000000093963408-0204-s_lc.fits",
+    "sha256": "a974cd676ba37e163cdf984ac209e5ba93a9a667ae8953105923b3e424e21f4c"
+  },
+  {
+    "tic": 274662200,
+    "product": "tess2019226182529-s0015-0000000274662200-0151-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0015/0000/0002/7466/2200/tess2019226182529-s0015-0000000274662200-0151-s_lc.fits",
+    "sha256": "f31b1604820b8b4790a21b3260db70124c318594633140ef97832db389181ed3"
+  },
+  {
+    "tic": 23650642,
+    "product": "tess2021364111932-s0047-0000000023650642-0218-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0000/2365/0642/tess2021364111932-s0047-0000000023650642-0218-s_lc.fits",
+    "sha256": "222e1e09a15109746619c16891e0e7268b34d2df371029f8cd04bcd6637e3d6e"
+  },
+  {
+    "tic": 431999925,
+    "product": "tess2019006130736-s0007-0000000431999925-0131-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0007/0000/0004/3199/9925/tess2019006130736-s0007-0000000431999925-0131-s_lc.fits",
+    "sha256": "6bc68bf74814aeee7a9a3fcc440e513ab9519d5552c92cdb019b05bb61436276"
+  },
+  {
+    "tic": 45684223,
+    "product": "tess2025042113628-s0089-0000000045684223-0286-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0089/0000/0000/4568/4223/tess2025042113628-s0089-0000000045684223-0286-s_lc.fits",
+    "sha256": "a05d07954f1111b695a742080d81596c38440c2316a2633cac4c9a3efec805a9"
+  },
+  {
+    "tic": 121966220,
+    "product": "tess2019331140908-s0019-0000000121966220-0164-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0001/2196/6220/tess2019331140908-s0019-0000000121966220-0164-s_lc.fits",
+    "sha256": "fd326e07bb1ae9f99f9efbaadf209f98f243b1afbb83cc4410d566c519dabefd"
+  },
+  {
+    "tic": 279999655,
+    "product": "tess2021014023720-s0034-0000000279999655-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0002/7999/9655/tess2021014023720-s0034-0000000279999655-0204-s_lc.fits",
+    "sha256": "8831e56e3409400a98cf7ebfc6a0e9ad03d6eb1b9b5f4cac4e5e4e5d4ed4dda2"
+  },
+  {
+    "tic": 341297143,
+    "product": "tess2024196212429-s0081-0000000341297143-0276-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0081/0000/0003/4129/7143/tess2024196212429-s0081-0000000341297143-0276-s_lc.fits",
+    "sha256": "9cd1a4ec56377b47f9dea1fc7583472dbf80724759975e5795175fd6f33142ea"
+  },
+  {
+    "tic": 301051430,
+    "product": "tess2020294194027-s0031-0000000301051430-0198-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0031/0000/0003/0105/1430/tess2020294194027-s0031-0000000301051430-0198-s_lc.fits",
+    "sha256": "4624c1ded339d512d0a45c7dfe74161e1e8eccc97c59abb15ea3d93d672063cc"
+  },
+  {
+    "tic": 84788795,
+    "product": "tess2023289093419-s0071-0000000084788795-0266-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0000/8478/8795/tess2023289093419-s0071-0000000084788795-0266-s_lc.fits",
+    "sha256": "801f59844e2f167e9c23f16fed657f0f8fb5c7a1d45ce3d465c989f2949749b3"
+  },
+  {
+    "tic": 279740441,
+    "product": "tess2018206045859-s0001-0000000279740441-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0002/7974/0441/tess2018206045859-s0001-0000000279740441-0120-s_lc.fits",
+    "sha256": "ce5ad93b9f27df0c0e6d1bf1797bdd05e2d8f6bcedaa6a9d9055628859ac3741"
+  },
+  {
+    "tic": 260271203,
+    "product": "tess2018206045859-s0001-0000000260271203-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0002/6027/1203/tess2018206045859-s0001-0000000260271203-0120-s_lc.fits",
+    "sha256": "5ce0dc760f3b16436cbf4838f7bcbb2f12f6bf42230864277f77ee9408fc8f6b"
+  },
+  {
+    "tic": 154867950,
+    "product": "tess2020020091053-s0021-0000000154867950-0167-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0021/0000/0001/5486/7950/tess2020020091053-s0021-0000000154867950-0167-s_lc.fits",
+    "sha256": "c6a2692699b20fa4941c548bfd21e7ed435d9bae9fd6ed3961bade285ed19dea"
+  },
+  {
+    "tic": 64531556,
+    "product": "tess2021204101404-s0041-0000000064531556-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0000/6453/1556/tess2021204101404-s0041-0000000064531556-0212-s_lc.fits",
+    "sha256": "09c567c6b5fd1334a5f95c3e6d86a16c2b9d3099dd848cf720b997989a8dc5e9"
+  },
+  {
+    "tic": 9033144,
+    "product": "tess2018234235059-s0002-0000000009033144-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0000/0903/3144/tess2018234235059-s0002-0000000009033144-0121-s_lc.fits",
+    "sha256": "66056446d49475cd0f3735cb88adf514277e49fff225682aeae4b0a31c7acac6"
+  },
+  {
+    "tic": 101929303,
+    "product": "tess2024003055635-s0074-0000000101929303-0269-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0001/0192/9303/tess2024003055635-s0074-0000000101929303-0269-s_lc.fits",
+    "sha256": "25810b75c3dcfa7a294f0bfc26211e8d90e90eff3ebf5a382afe7bf2b2c10bbd"
+  },
+  {
+    "tic": 329864959,
+    "product": "tess2019253231442-s0016-0000000329864959-0152-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0016/0000/0003/2986/4959/tess2019253231442-s0016-0000000329864959-0152-s_lc.fits",
+    "sha256": "41880ddcabaa6fd7088b99ee6f82b02bda4ab71e8fa9c0f6aa2223dbca35effa"
+  },
+  {
+    "tic": 345996087,
+    "product": "tess2024058030222-s0076-0000000345996087-0271-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0076/0000/0003/4599/6087/tess2024058030222-s0076-0000000345996087-0271-s_lc.fits",
+    "sha256": "df8f5d3f068e24796f6f8c4591ce783397a77c28c6e668b6e35120ee3980da9e"
+  },
+  {
+    "tic": 185226925,
+    "product": "tess2022244194134-s0056-0000000185226925-0243-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0056/0000/0001/8522/6925/tess2022244194134-s0056-0000000185226925-0243-s_lc.fits",
+    "sha256": "507fc2c2c2dc48015e80ba2bc2db1202b79995080598dc9c953051ccbb45d225"
+  },
+  {
+    "tic": 233497719,
+    "product": "tess2020106103520-s0024-0000000233497719-0180-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0024/0000/0002/3349/7719/tess2020106103520-s0024-0000000233497719-0180-s_lc.fits",
+    "sha256": "e039e2f369a0acf265e015ceed31f0e09049501a6d22e2867887c59acf9c0fce"
+  },
+  {
+    "tic": 100267480,
+    "product": "tess2023181235917-s0067-0000000100267480-0261-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0067/0000/0001/0026/7480/tess2023181235917-s0067-0000000100267480-0261-s_lc.fits",
+    "sha256": "51ba282d8591983c5261e6c622695e630586835615b859c1a53996c8ff8d1b52"
+  },
+  {
+    "tic": 120585579,
+    "product": "tess2018234235059-s0002-0000000120585579-0121-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0002/0000/0001/2058/5579/tess2018234235059-s0002-0000000120585579-0121-s_lc.fits",
+    "sha256": "894a9c50f596c0ac688afd2628fdc5ab2ed2ce4d521df6896fb182c4f2fe1117"
+  },
+  {
+    "tic": 262530873,
+    "product": "tess2020238165205-s0029-0000000262530873-0193-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0029/0000/0002/6253/0873/tess2020238165205-s0029-0000000262530873-0193-s_lc.fits",
+    "sha256": "a957fa0a6fe4039124d0fbb832a0ade948c502cb7aca3afa0b39c66bb7727d92"
+  },
+  {
+    "tic": 38603673,
+    "product": "tess2018292075959-s0004-0000000038603673-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0000/3860/3673/tess2018292075959-s0004-0000000038603673-0124-s_lc.fits",
+    "sha256": "01518ef2a95561253da05f51c0f49d722a7427c360c3ca958509d18001423443"
+  },
+  {
+    "tic": 219205407,
+    "product": "tess2020324010417-s0032-0000000219205407-0200-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0032/0000/0002/1920/5407/tess2020324010417-s0032-0000000219205407-0200-s_lc.fits",
+    "sha256": "b15ddae9715060e0cd2848af9ad6fbb3b00aaa8d36641a0f67c678de4fd4546d"
+  },
+  {
+    "tic": 142090065,
+    "product": "tess2019331140908-s0019-0000000142090065-0164-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0001/4209/0065/tess2019331140908-s0019-0000000142090065-0164-s_lc.fits",
+    "sha256": "58c54e66b345a84c50dd6db798532dd4e77a8724b7a13ab73b4083c9f13acc40"
+  },
+  {
+    "tic": 263203229,
+    "product": "tess2025154050500-s0093-0000000263203229-0290-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0093/0000/0002/6320/3229/tess2025154050500-s0093-0000000263203229-0290-s_lc.fits",
+    "sha256": "734c0f9001c701b9672dc4517e81d18d3382ad7c0804170abcdc9a928157dcaa"
+  },
+  {
+    "tic": 154927364,
+    "product": "tess2021175071901-s0040-0000000154927364-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0001/5492/7364/tess2021175071901-s0040-0000000154927364-0211-s_lc.fits",
+    "sha256": "99e258f895accdf19dec2ea6302494198c7e47c2d05384d9e0a16d71cef7efee"
+  },
+  {
+    "tic": 184869170,
+    "product": "tess2023289093419-s0071-0000000184869170-0266-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0001/8486/9170/tess2023289093419-s0071-0000000184869170-0266-s_lc.fits",
+    "sha256": "f39e0370c04d371c462cfc770b879006eda35e0a12d807d9e38830584c9cfec5"
+  },
+  {
+    "tic": 15682927,
+    "product": "tess2024030031500-s0075-0000000015682927-0270-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0075/0000/0000/1568/2927/tess2024030031500-s0075-0000000015682927-0270-s_lc.fits",
+    "sha256": "7b29b3c785c59b9851c1a74ab1c288c1a439dd4c3e9b467f5a34d74333674db0"
+  },
+  {
+    "tic": 117256577,
+    "product": "tess2021204101404-s0041-0000000117256577-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0001/1725/6577/tess2021204101404-s0041-0000000117256577-0212-s_lc.fits",
+    "sha256": "8b112882fd2bb9d8eca336229a03269a7fc75194d8d0b64e5fc1c01a7dfe8b93"
+  },
+  {
+    "tic": 309436531,
+    "product": "tess2025154050500-s0093-0000000309436531-0290-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0093/0000/0003/0943/6531/tess2025154050500-s0093-0000000309436531-0290-s_lc.fits",
+    "sha256": "f197920bef1799ec217d25c631d66456c784336b219255ad8ce76e181b2077b2"
+  },
+  {
+    "tic": 347098457,
+    "product": "tess2021014023720-s0034-0000000347098457-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0003/4709/8457/tess2021014023720-s0034-0000000347098457-0204-s_lc.fits",
+    "sha256": "48694637cfa9dbeaca0d4d943de0e0cf76f6540a5f516059fbea15233a2608fe"
+  },
+  {
+    "tic": 54085154,
+    "product": "tess2019058134432-s0009-0000000054085154-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0000/5408/5154/tess2019058134432-s0009-0000000054085154-0139-s_lc.fits",
+    "sha256": "0cefbdd5facdd8118d106fb8870427644540cb8fac5917f0a77b2fc4157cb92c"
+  },
+  {
+    "tic": 437156845,
+    "product": "tess2025014115807-s0088-0000000437156845-0285-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0088/0000/0004/3715/6845/tess2025014115807-s0088-0000000437156845-0285-s_lc.fits",
+    "sha256": "ef8d3f04ec5c5c581eac8859f72b7cdfa180b84406b6163da2f5c89a781828ec"
+  },
+  {
+    "tic": 309133240,
+    "product": "tess2019306063752-s0018-0000000309133240-0162-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0003/0913/3240/tess2019306063752-s0018-0000000309133240-0162-s_lc.fits",
+    "sha256": "c992dab30aba0d0b66285e0822a54ff6dfb88a68c5175bed9c691b4aee75667a"
+  },
+  {
+    "tic": 206466531,
+    "product": "tess2020294194027-s0031-0000000206466531-0198-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0031/0000/0002/0646/6531/tess2020294194027-s0031-0000000206466531-0198-s_lc.fits",
+    "sha256": "8d9af9a60d5c3705d6048d3871f22130c2d7558bbd4f7a659fb99f8396b4df13"
+  },
+  {
+    "tic": 302895996,
+    "product": "tess2018349182500-s0006-0000000302895996-0126-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0006/0000/0003/0289/5996/tess2018349182500-s0006-0000000302895996-0126-s_lc.fits",
+    "sha256": "4c74148618153458fa7c16f46e80dee5138f1bbbaa2b9e670850a11cd678e520"
+  },
+  {
+    "tic": 408549705,
+    "product": "tess2024003055635-s0074-0000000408549705-0269-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0004/0854/9705/tess2024003055635-s0074-0000000408549705-0269-s_lc.fits",
+    "sha256": "0d64bc5582c90eb9c84eb1669d97b347c411d895e3058105a4b7957bd566c250"
+  },
+  {
+    "tic": 417705690,
+    "product": "tess2019331140908-s0019-0000000417705690-0164-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0004/1770/5690/tess2019331140908-s0019-0000000417705690-0164-s_lc.fits",
+    "sha256": "a6f6a9aef038720d2acf60e9bf7bf36c70c7f941d8755fe118b4d60a5cdaf81c"
+  },
+  {
+    "tic": 398733009,
+    "product": "tess2018292075959-s0004-0000000398733009-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0003/9873/3009/tess2018292075959-s0004-0000000398733009-0124-s_lc.fits",
+    "sha256": "e4a97e85c9578e68021595e027108cd1f26367dabfcdab140538ae612e7128c1"
+  },
+  {
+    "tic": 407394748,
+    "product": "tess2022138205153-s0052-0000000407394748-0224-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0004/0739/4748/tess2022138205153-s0052-0000000407394748-0224-s_lc.fits",
+    "sha256": "b784cedd797260688beffe34b295c0d1c82313cb64714f8508d669639cf1386f"
+  },
+  {
+    "tic": 143350972,
+    "product": "tess2018319095959-s0005-0000000143350972-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0001/4335/0972/tess2018319095959-s0005-0000000143350972-0125-s_lc.fits",
+    "sha256": "4bb632af797aec5feaf5d9aea2a3fd5a08705ec92c8a5a5fb2f0ae1adcc5ecdd"
+  },
+  {
+    "tic": 269450900,
+    "product": "tess2019169103026-s0013-0000000269450900-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0002/6945/0900/tess2019169103026-s0013-0000000269450900-0146-s_lc.fits",
+    "sha256": "33a2efa04be622e06726e5f7821f5ba0cb54216541a6769587c0278ab26eba8c"
+  },
+  {
+    "tic": 284450803,
+    "product": "tess2021175071901-s0040-0000000284450803-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0002/8445/0803/tess2021175071901-s0040-0000000284450803-0211-s_lc.fits",
+    "sha256": "ffcfab968d93315da3a9315a3303c05f17243f8103a3a376c69e528651a0e103"
+  },
+  {
+    "tic": 304021498,
+    "product": "tess2021065132309-s0036-0000000304021498-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0003/0402/1498/tess2021065132309-s0036-0000000304021498-0207-s_lc.fits",
+    "sha256": "8caf3fba13c88397ced8caaaa584b2a7273984d2f65b5939bb504a14edc84d1d"
+  },
+  {
+    "tic": 303883880,
+    "product": "tess2023096110322-s0064-0000000303883880-0257-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0064/0000/0003/0388/3880/tess2023096110322-s0064-0000000303883880-0257-s_lc.fits",
+    "sha256": "0e7b2937a9f3127d60bc415657b8b49ac8fe93377830f72c887dc6d2ce7bc59d"
+  },
+  {
+    "tic": 7439481,
+    "product": "tess2021118034608-s0038-0000000007439481-0209-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0038/0000/0000/0743/9481/tess2021118034608-s0038-0000000007439481-0209-s_lc.fits",
+    "sha256": "8a3c2d7426ca17e3106e6cb8b690b14558f513e92d76b90dce3f41adce4cb84e"
+  },
+  {
+    "tic": 311183180,
+    "product": "tess2018319095959-s0005-0000000311183180-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0003/1118/3180/tess2018319095959-s0005-0000000311183180-0125-s_lc.fits",
+    "sha256": "69791790e328eb31dc4326b2d2eb30c5dff580a13a6e7b73bfd399478de6e68b"
+  },
+  {
+    "tic": 454038613,
+    "product": "tess2023069172124-s0063-0000000454038613-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0004/5403/8613/tess2023069172124-s0063-0000000454038613-0255-s_lc.fits",
+    "sha256": "4fa1f00d88d15426573da1c0d65c3588da9006db2f4e7439d4973e81fc07a6ec"
+  },
+  {
+    "tic": 416624606,
+    "product": "tess2022217014003-s0055-0000000416624606-0242-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0055/0000/0004/1662/4606/tess2022217014003-s0055-0000000416624606-0242-s_lc.fits",
+    "sha256": "3a27a18f1bdb40f36f48b98d4849a57eb345f678499874385ce0518f61d3de65"
+  },
+  {
+    "tic": 54390047,
+    "product": "tess2021014023720-s0034-0000000054390047-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/5439/0047/tess2021014023720-s0034-0000000054390047-0204-s_lc.fits",
+    "sha256": "1734ab0be88cc4dca8c54a251b1ced9a14a5f30fbc9880ae058b73dbfa5a28c3"
+  },
+  {
+    "tic": 281979481,
+    "product": "tess2018263035959-s0003-0000000281979481-0123-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0003/0000/0002/8197/9481/tess2018263035959-s0003-0000000281979481-0123-s_lc.fits",
+    "sha256": "a889f373d3366fd258e0cf3b9916729dacfcadc8327948195fe5ed3edb8882ca"
+  },
+  {
+    "tic": 97700520,
+    "product": "tess2020351194500-s0033-0000000097700520-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0000/9770/0520/tess2020351194500-s0033-0000000097700520-0203-s_lc.fits",
+    "sha256": "d3b4fdfb6e05206028a1191669f4dab9b7d9b0fa9a20eb40d2b513cb67d35d0b"
+  },
+  {
+    "tic": 424747720,
+    "product": "tess2019169103026-s0013-0000000424747720-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0004/2474/7720/tess2019169103026-s0013-0000000424747720-0146-s_lc.fits",
+    "sha256": "7213ee8aa77afd3da8fb14aca0d8a6182fbdda69a5f0a07a4015d8e60c7c3ff1"
+  },
+  {
+    "tic": 219821826,
+    "product": "tess2020106103520-s0024-0000000219821826-0180-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0024/0000/0002/1982/1826/tess2020106103520-s0024-0000000219821826-0180-s_lc.fits",
+    "sha256": "851d11757827862e595d5cb7df5337fefdb6d1636e8b186d4bef5e5b851f715d"
+  },
+  {
+    "tic": 172871230,
+    "product": "tess2024003055635-s0074-0000000172871230-0269-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0001/7287/1230/tess2024003055635-s0074-0000000172871230-0269-s_lc.fits",
+    "sha256": "6c21a8dc83624b048a3d8f809fe42480e815cb150e35db17444da4f79132de56"
+  },
+  {
+    "tic": 182470056,
+    "product": "tess2023018032328-s0061-0000000182470056-0250-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0001/8247/0056/tess2023018032328-s0061-0000000182470056-0250-s_lc.fits",
+    "sha256": "acb6130ab4d47cb14b8304cdc8631fb29b535f4e4fb897953cbaf94314aec5ff"
+  },
+  {
+    "tic": 400323948,
+    "product": "tess2021091135823-s0037-0000000400323948-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0004/0032/3948/tess2021091135823-s0037-0000000400323948-0208-s_lc.fits",
+    "sha256": "da755114a954ab2b202e17bc4931e1ac0772c8981357a260d89e81e2584eae79"
+  },
+  {
+    "tic": 66151343,
+    "product": "tess2024353092137-s0087-0000000066151343-0284-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0087/0000/0000/6615/1343/tess2024353092137-s0087-0000000066151343-0284-s_lc.fits",
+    "sha256": "92ed57c08eafbcfa659bc33248d80822c4343a4d9deec8658284fb3f71fc3abb"
+  },
+  {
+    "tic": 406190563,
+    "product": "tess2024223182411-s0082-0000000406190563-0278-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0082/0000/0004/0619/0563/tess2024223182411-s0082-0000000406190563-0278-s_lc.fits",
+    "sha256": "881bd70ed11d7405eb609541ec911f299208555906d5e002fb3114fe2ac89b3d"
+  },
+  {
+    "tic": 267527924,
+    "product": "tess2021014023720-s0034-0000000267527924-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0002/6752/7924/tess2021014023720-s0034-0000000267527924-0204-s_lc.fits",
+    "sha256": "656a93de7be98e652219c299aa40028521776f1b6c9cb2fc1a7f40e68d7c2afc"
+  },
+  {
+    "tic": 169904935,
+    "product": "tess2021014023720-s0034-0000000169904935-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0001/6990/4935/tess2021014023720-s0034-0000000169904935-0204-s_lc.fits",
+    "sha256": "77a804b7929c6c002951e3de1aa67bea1f8b932d7fa7833c5e4ea72610ab0926"
+  },
+  {
+    "tic": 161223358,
+    "product": "tess2020212050318-s0028-0000000161223358-0190-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0028/0000/0001/6122/3358/tess2020212050318-s0028-0000000161223358-0190-s_lc.fits",
+    "sha256": "51117ecc8df059af52b286dd3a4fa938ea175b89345dc1e570c00381dad33bc2"
+  },
+  {
+    "tic": 467281353,
+    "product": "tess2021091135823-s0037-0000000467281353-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0004/6728/1353/tess2021091135823-s0037-0000000467281353-0208-s_lc.fits",
+    "sha256": "e2998d62dd0421960b8fc9d69fd374134a8c39afe65e85a91b2d7e0957aeb729"
+  },
+  {
+    "tic": 468845640,
+    "product": "tess2024058030222-s0076-0000000468845640-0271-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0076/0000/0004/6884/5640/tess2024058030222-s0076-0000000468845640-0271-s_lc.fits",
+    "sha256": "6fbbe1071fa7e6308dc006b040b90fbebdf385aab2c01322c0597646bb5220dc"
+  },
+  {
+    "tic": 51024887,
+    "product": "tess2019306063752-s0018-0000000051024887-0162-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0000/5102/4887/tess2019306063752-s0018-0000000051024887-0162-s_lc.fits",
+    "sha256": "8af2584b354e9f94088d8224bff3275c0920b03a278bca9aa94ab4ebdf3a30af"
+  },
+  {
+    "tic": 49967354,
+    "product": "tess2021175071901-s0040-0000000049967354-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0000/4996/7354/tess2021175071901-s0040-0000000049967354-0211-s_lc.fits",
+    "sha256": "924dcd35a29701333f6b26d7d9ef0de162f66b60ce27a6b2c7ad977cb9d75c5a"
+  },
+  {
+    "tic": 367099243,
+    "product": "tess2022138205153-s0052-0000000367099243-0224-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0003/6709/9243/tess2022138205153-s0052-0000000367099243-0224-s_lc.fits",
+    "sha256": "ddb6ce1c0d4cb347a2badcc2df62e9054b4fe52c7290729a27b2ebf8c9eac155"
+  },
+  {
+    "tic": 81429971,
+    "product": "tess2021014023720-s0034-0000000081429971-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/8142/9971/tess2021014023720-s0034-0000000081429971-0204-s_lc.fits",
+    "sha256": "98864f6deba9ec41e41d3a2dbc2d22656205641ed4c5b774b82d0fb4f776d4f8"
+  },
+  {
+    "tic": 445586472,
+    "product": "tess2021014023720-s0034-0000000445586472-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0004/4558/6472/tess2021014023720-s0034-0000000445586472-0204-s_lc.fits",
+    "sha256": "9d2e86faca1ccce641f233df8c8cfac22ad3caec5bcc8e2b71ad3522f24e2d2e"
+  },
+  {
+    "tic": 357536526,
+    "product": "tess2021091135823-s0037-0000000357536526-0208-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0037/0000/0003/5753/6526/tess2021091135823-s0037-0000000357536526-0208-s_lc.fits",
+    "sha256": "cefcde2d1c131c68ac0d07e46bfa22b62ed071063042794673b7f9fe19bc0754"
+  },
+  {
+    "tic": 379931600,
+    "product": "tess2021175071901-s0040-0000000379931600-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0003/7993/1600/tess2021175071901-s0040-0000000379931600-0211-s_lc.fits",
+    "sha256": "c42b6c4932f6c9199947ec83848c4e671f4364ada19abdc6adbfcd0b5b5a01ca"
+  },
+  {
+    "tic": 200593988,
+    "product": "tess2023315124025-s0072-0000000200593988-0267-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0072/0000/0002/0059/3988/tess2023315124025-s0072-0000000200593988-0267-s_lc.fits",
+    "sha256": "9406b036c7c2e281c39c4e8d68776e8309e7811846f9751214252f1c996f7d1f"
+  },
+  {
+    "tic": 64836837,
+    "product": "tess2024085201119-s0077-0000000064836837-0272-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0077/0000/0000/6483/6837/tess2024085201119-s0077-0000000064836837-0272-s_lc.fits",
+    "sha256": "348fb72493e234c0288a8133fe075effef0f6cbc38adb288b59d2087951391c0"
+  },
+  {
+    "tic": 333821572,
+    "product": "tess2021014023720-s0034-0000000333821572-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0003/3382/1572/tess2021014023720-s0034-0000000333821572-0204-s_lc.fits",
+    "sha256": "a389eb114122d5172d777908e554bd2d664483903f49899fd335e0716d1d07e6"
+  },
+  {
+    "tic": 175079720,
+    "product": "tess2023018032328-s0061-0000000175079720-0250-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0001/7507/9720/tess2023018032328-s0061-0000000175079720-0250-s_lc.fits",
+    "sha256": "e9a9bf48bea998c0881b29deed343df9ca7b12aada40f6d0d6a3dae499c52340"
+  },
+  {
+    "tic": 9804616,
+    "product": "tess2018292075959-s0004-0000000009804616-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0000/0980/4616/tess2018292075959-s0004-0000000009804616-0124-s_lc.fits",
+    "sha256": "a7a5d3aa263abd33b9a9bcfcf9da03f8627df733cb1766f299541243970fcd9e"
+  },
+  {
+    "tic": 112395568,
+    "product": "tess2019169103026-s0013-0000000112395568-0146-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0001/1239/5568/tess2019169103026-s0013-0000000112395568-0146-s_lc.fits",
+    "sha256": "953580a4369d149fb5de58fed19da1c0a1ebe822c7b5993b0d48ec52e3025eca"
+  },
+  {
+    "tic": 105801221,
+    "product": "tess2019058134432-s0009-0000000105801221-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/0580/1221/tess2019058134432-s0009-0000000105801221-0139-s_lc.fits",
+    "sha256": "96992df529e1edb94ab5a9b7c72fac1e20ce154421f34792f4760a4dfc7ca952"
+  },
+  {
+    "tic": 330944099,
+    "product": "tess2024058030222-s0076-0000000330944099-0271-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0076/0000/0003/3094/4099/tess2024058030222-s0076-0000000330944099-0271-s_lc.fits",
+    "sha256": "93fff4a0b1c91e574cb18951a003b77160b3a5fc7455b5d731e05943d6065800"
+  },
+  {
+    "tic": 470974162,
+    "product": "tess2021364111932-s0047-0000000470974162-0218-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0004/7097/4162/tess2021364111932-s0047-0000000470974162-0218-s_lc.fits",
+    "sha256": "76cb06250d885dfae7f7df43f7788ff5e22f3f285fd89e0c67b4d04ac3ec36ef"
+  },
+  {
+    "tic": 389525208,
+    "product": "tess2020186164531-s0027-0000000389525208-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0003/8952/5208/tess2020186164531-s0027-0000000389525208-0189-s_lc.fits",
+    "sha256": "6d1f593c157fcd865c234be5acef1f8794d2d9cca795e4b3241fa6c01db6294a"
+  },
+  {
+    "tic": 143994283,
+    "product": "tess2021039152502-s0035-0000000143994283-0205-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0035/0000/0001/4399/4283/tess2021039152502-s0035-0000000143994283-0205-s_lc.fits",
+    "sha256": "457f7709c84bf1fa8fc2a8f053c0c710dac4701a6cb30620ebe6f0549fad5729"
+  },
+  {
+    "tic": 293075732,
+    "product": "tess2023153011303-s0066-0000000293075732-0260-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0066/0000/0002/9307/5732/tess2023153011303-s0066-0000000293075732-0260-s_lc.fits",
+    "sha256": "cfa0889bd2e65f57c1a7004a116a230932b8587d1e7efe77c4677620b616ef47"
+  },
+  {
+    "tic": 271439193,
+    "product": "tess2024114025118-s0078-0000000271439193-0273-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0078/0000/0002/7143/9193/tess2024114025118-s0078-0000000271439193-0273-s_lc.fits",
+    "sha256": "e4151603fb2d6dfc13d6ed08d9ff7063254f4a4a76bb849f114b28124508ae85"
+  },
+  {
+    "tic": 160268701,
+    "product": "tess2021175071901-s0040-0000000160268701-0211-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0001/6026/8701/tess2021175071901-s0040-0000000160268701-0211-s_lc.fits",
+    "sha256": "bfec27fe49d75b869ef214d6c184c4b91f280972294c537e8d3a6bf288b4ed01"
+  },
+  {
+    "tic": 48276576,
+    "product": "tess2023043185947-s0062-0000000048276576-0254-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0062/0000/0000/4827/6576/tess2023043185947-s0062-0000000048276576-0254-s_lc.fits",
+    "sha256": "193a616d7fb234d936dc021388fa745dd09d57ccdbe1eb977b686b68954eae5c"
+  },
+  {
+    "tic": 356453768,
+    "product": "tess2021039152502-s0035-0000000356453768-0205-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0035/0000/0003/5645/3768/tess2021039152502-s0035-0000000356453768-0205-s_lc.fits",
+    "sha256": "69c797acdbd85ecd9567ef6bac99ab27736dcc5a90edf67f2948e1b42005d290"
+  },
+  {
+    "tic": 233681149,
+    "product": "tess2019198215352-s0014-0000000233681149-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0002/3368/1149/tess2019198215352-s0014-0000000233681149-0150-s_lc.fits",
+    "sha256": "95fcebefd7bb57d3e5214a59139f7dd9f9e114900bba932cf3cb141bd05c843d"
+  },
+  {
+    "tic": 340700241,
+    "product": "tess2023018032328-s0061-0000000340700241-0250-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0061/0000/0003/4070/0241/tess2023018032328-s0061-0000000340700241-0250-s_lc.fits",
+    "sha256": "2f26b9e03d1095965ec7780ae509e1918ce00d8c6844f1fd1375ccfcec1dac31"
+  },
+  {
+    "tic": 231076038,
+    "product": "tess2025042113628-s0089-0000000231076038-0286-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0089/0000/0002/3107/6038/tess2025042113628-s0089-0000000231076038-0286-s_lc.fits",
+    "sha256": "bb0124fd0d8087b92fea8bc5d0704924237a1fbc5b344769421e26c3c21409d2"
+  },
+  {
+    "tic": 11111899,
+    "product": "tess2021204101404-s0041-0000000011111899-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0000/1111/1899/tess2021204101404-s0041-0000000011111899-0212-s_lc.fits",
+    "sha256": "7f0e64f5fca888c7f17da1d36fd0f13604ff726a0704aa318ff98000cf8a7f1e"
+  },
+  {
+    "tic": 350743714,
+    "product": "tess2018292075959-s0004-0000000350743714-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0003/5074/3714/tess2018292075959-s0004-0000000350743714-0124-s_lc.fits",
+    "sha256": "ed7f73404f96f9174aeb9bba40ac78231553f40c7325d3539706a7d6a08188c9"
+  },
+  {
+    "tic": 277871306,
+    "product": "tess2021039152502-s0035-0000000277871306-0205-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0035/0000/0002/7787/1306/tess2021039152502-s0035-0000000277871306-0205-s_lc.fits",
+    "sha256": "984a7fdaefac54695a4c400de9dca0ec83828508cb6810524bcf5eb972a56f85"
+  },
+  {
+    "tic": 177612321,
+    "product": "tess2024353092137-s0087-0000000177612321-0284-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0087/0000/0001/7761/2321/tess2024353092137-s0087-0000000177612321-0284-s_lc.fits",
+    "sha256": "6c960900e1de520a4f400955ef6a3b54552163373e8d6ba539702dafaa149e99"
+  },
+  {
+    "tic": 267484653,
+    "product": "tess2021364111932-s0047-0000000267484653-0218-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0002/6748/4653/tess2021364111932-s0047-0000000267484653-0218-s_lc.fits",
+    "sha256": "6202c748f1ecf2f16ef0dd61daea9cb90995797ab4494c50c6e09f28cc407fb5"
+  },
+  {
+    "tic": 27844066,
+    "product": "tess2022190063128-s0054-0000000027844066-0227-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0000/2784/4066/tess2022190063128-s0054-0000000027844066-0227-s_lc.fits",
+    "sha256": "bef27d52bbc78c3915ac760a594d460bab145b856b740e8092a98c5f245e25da"
+  },
+  {
+    "tic": 92013169,
+    "product": "tess2020351194500-s0033-0000000092013169-0203-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0033/0000/0000/9201/3169/tess2020351194500-s0033-0000000092013169-0203-s_lc.fits",
+    "sha256": "bcd2c3c4810660e7044108dd297416e759b9255a7a6c9886006471162e21b328"
+  },
+  {
+    "tic": 289988797,
+    "product": "tess2019085135100-s0010-0000000289988797-0140-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0002/8998/8797/tess2019085135100-s0010-0000000289988797-0140-s_lc.fits",
+    "sha256": "b74ba78219e881fdc7ebef121607bb560506c5339442e6340b5b5ba8a6cbec3e"
+  },
+  {
+    "tic": 101395259,
+    "product": "tess2019058134432-s0009-0000000101395259-0139-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/0139/5259/tess2019058134432-s0009-0000000101395259-0139-s_lc.fits",
+    "sha256": "b01ceefe295b5640946db74d8fda13beaf261e94c39f369af66a5c9ba1afc14e"
+  },
+  {
+    "tic": 103865797,
+    "product": "tess2024114025118-s0078-0000000103865797-0273-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0078/0000/0001/0386/5797/tess2024114025118-s0078-0000000103865797-0273-s_lc.fits",
+    "sha256": "cf5354f29b11b43d970c27966b8aac2fedf34dcd156d2fa5fbc5af27586c1868"
+  },
+  {
+    "tic": 261141602,
+    "product": "tess2024326142117-s0086-0000000261141602-0283-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0086/0000/0002/6114/1602/tess2024326142117-s0086-0000000261141602-0283-s_lc.fits",
+    "sha256": "1a13fe1659ddcbdf0fbbb39b4e726d99d1b947b9e0af0d38887548b0f50046e5"
+  },
+  {
+    "tic": 14956304,
+    "product": "tess2024196212429-s0081-0000000014956304-0276-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0081/0000/0000/1495/6304/tess2024196212429-s0081-0000000014956304-0276-s_lc.fits",
+    "sha256": "eb85c10a7fbab2d8646242e59232f68a2ac8c53e9b531a6889e00fa5afcbe9ae"
+  },
+  {
+    "tic": 124095888,
+    "product": "tess2023096110322-s0064-0000000124095888-0257-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0064/0000/0001/2409/5888/tess2023096110322-s0064-0000000124095888-0257-s_lc.fits",
+    "sha256": "e67ce12c1363fb9c959bd9ef8303cf0c3b5daf03ea8d5f5c77ba7a59868b73c7"
+  },
+  {
+    "tic": 469184909,
+    "product": "tess2023069172124-s0063-0000000469184909-0255-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0004/6918/4909/tess2023069172124-s0063-0000000469184909-0255-s_lc.fits",
+    "sha256": "925ec4b2d3611ed857b1de7cc56b5ca5160f1eaafdd03cc0e3b474f9c959e163"
+  },
+  {
+    "tic": 278866211,
+    "product": "tess2018206045859-s0001-0000000278866211-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0002/7886/6211/tess2018206045859-s0001-0000000278866211-0120-s_lc.fits",
+    "sha256": "32b311f59f4ebb4f68e88d86e88765ddc37e2b7733f05017b97d834179a53802"
+  },
+  {
+    "tic": 349790953,
+    "product": "tess2018206045859-s0001-0000000349790953-0120-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0003/4979/0953/tess2018206045859-s0001-0000000349790953-0120-s_lc.fits",
+    "sha256": "3edb6df1a652cd89b13f18cfeebdf23b3f1deb95fe60163aa445180fab0701db"
+  },
+  {
+    "tic": 91869778,
+    "product": "tess2023289093419-s0071-0000000091869778-0266-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0000/9186/9778/tess2023289093419-s0071-0000000091869778-0266-s_lc.fits",
+    "sha256": "954bde65ac546c75fe7544be0df00f9c6bcc1c90766541dd4819a9a3b3348569"
+  },
+  {
+    "tic": 61117473,
+    "product": "tess2023124020739-s0065-0000000061117473-0259-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0065/0000/0000/6111/7473/tess2023124020739-s0065-0000000061117473-0259-s_lc.fits",
+    "sha256": "424677513ac5630d367deb27494d378fa8567999bd489a47bf563643925d449b"
+  },
+  {
+    "tic": 284528889,
+    "product": "tess2022302161335-s0058-0000000284528889-0247-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0002/8452/8889/tess2022302161335-s0058-0000000284528889-0247-s_lc.fits",
+    "sha256": "23e9c2c9a3e4fd8f42c026f395acab87f678a9280782d6e946f3950251f506f6"
+  },
+  {
+    "tic": 141663464,
+    "product": "tess2021118034608-s0038-0000000141663464-0209-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0038/0000/0001/4166/3464/tess2021118034608-s0038-0000000141663464-0209-s_lc.fits",
+    "sha256": "c2d8aca11f6223009a092d38dc3d6ecee99e9593cf90bcc8673336e52b5874fd"
+  },
+  {
+    "tic": 446549905,
+    "product": "tess2020186164531-s0027-0000000446549905-0189-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0004/4654/9905/tess2020186164531-s0027-0000000446549905-0189-s_lc.fits",
+    "sha256": "dddd929f5599a17d55318cfce9d2679386769e1c25b09c1e7848d4992dc33bed"
+  },
+  {
+    "tic": 199688472,
+    "product": "tess2019198215352-s0014-0000000199688472-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0001/9968/8472/tess2019198215352-s0014-0000000199688472-0150-s_lc.fits",
+    "sha256": "da8e314faf30d9d294ab0abced84546aec93f52a24080d42760723b69f8b9c89"
+  },
+  {
+    "tic": 251878904,
+    "product": "tess2020238165205-s0029-0000000251878904-0193-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0029/0000/0002/5187/8904/tess2020238165205-s0029-0000000251878904-0193-s_lc.fits",
+    "sha256": "a194a37188b7bfab941a14b9117d1c349b0f0f2b60a90bbeff464b58800a7819"
+  },
+  {
+    "tic": 219388773,
+    "product": "tess2018292075959-s0004-0000000219388773-0124-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0004/0000/0002/1938/8773/tess2018292075959-s0004-0000000219388773-0124-s_lc.fits",
+    "sha256": "ecc1dec22da8819d6af88b8d93ed42b68da4b8af4712f4750d97bb7a9cff278e"
+  },
+  {
+    "tic": 367102581,
+    "product": "tess2022138205153-s0052-0000000367102581-0224-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0003/6710/2581/tess2022138205153-s0052-0000000367102581-0224-s_lc.fits",
+    "sha256": "53f175ffc48ae48bc8c968d86525c12028c5209dadb34b0707882af52e3e1346"
+  },
+  {
+    "tic": 237101326,
+    "product": "tess2021364111932-s0047-0000000237101326-0218-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0002/3710/1326/tess2021364111932-s0047-0000000237101326-0218-s_lc.fits",
+    "sha256": "fe24f296d67d1ab33a5ee613f7cbb6f94dfa470f739275cd0bb336e94254f721"
+  },
+  {
+    "tic": 146244533,
+    "product": "tess2021065132309-s0036-0000000146244533-0207-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0001/4624/4533/tess2021065132309-s0036-0000000146244533-0207-s_lc.fits",
+    "sha256": "922e6e25524e7d339591c2cab0ae6d813dc04c3300e46fed5df3bd974413a52f"
+  },
+  {
+    "tic": 353586703,
+    "product": "tess2023341045131-s0073-0000000353586703-0268-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0073/0000/0003/5358/6703/tess2023341045131-s0073-0000000353586703-0268-s_lc.fits",
+    "sha256": "62a430a491fed78881efc6bcb52eb7a7d97c117f88702e370d33ecf3ddd74fce"
+  },
+  {
+    "tic": 50365310,
+    "product": "tess2021014023720-s0034-0000000050365310-0204-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0034/0000/0000/5036/5310/tess2021014023720-s0034-0000000050365310-0204-s_lc.fits",
+    "sha256": "9a161823d762d16fc930eaf43bb1c93a98a6383f627327303547463b7bf92a76"
+  },
+  {
+    "tic": 247873937,
+    "product": "tess2023289093419-s0071-0000000247873937-0266-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0002/4787/3937/tess2023289093419-s0071-0000000247873937-0266-s_lc.fits",
+    "sha256": "920bc07336c766aab547a903993ca604a53c479dbd333063378b4610b98b5e63"
+  },
+  {
+    "tic": 393911494,
+    "product": "tess2020049080258-s0022-0000000393911494-0174-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0022/0000/0003/9391/1494/tess2020049080258-s0022-0000000393911494-0174-s_lc.fits",
+    "sha256": "69482fee596b4330662d765321dccc062622c6545dff0ae5e3fbd3b4339efe4c"
+  },
+  {
+    "tic": 46772529,
+    "product": "tess2025042113628-s0089-0000000046772529-0286-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0089/0000/0000/4677/2529/tess2025042113628-s0089-0000000046772529-0286-s_lc.fits",
+    "sha256": "f8b5e454af111eb4f09abf4f7959db9ee507882836cbb4ffe90ce90cea07efd4"
+  },
+  {
+    "tic": 269892793,
+    "product": "tess2019306063752-s0018-0000000269892793-0162-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0002/6989/2793/tess2019306063752-s0018-0000000269892793-0162-s_lc.fits",
+    "sha256": "78386f4696f09db60a1c1f3648c947d18bec45d10a934b95f34e5575bf372eea"
+  },
+  {
+    "tic": 461271719,
+    "product": "tess2023096110322-s0064-0000000461271719-0257-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0064/0000/0004/6127/1719/tess2023096110322-s0064-0000000461271719-0257-s_lc.fits",
+    "sha256": "2c4ab1df4f7d4a81ebefd86f5e98f3af06e22fcc24b27a3b9d5ee0ba2c9555dc"
+  },
+  {
+    "tic": 67926921,
+    "product": "tess2021364111932-s0047-0000000067926921-0218-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0000/6792/6921/tess2021364111932-s0047-0000000067926921-0218-s_lc.fits",
+    "sha256": "003eedb740f38737f156249c9c35d4bcc25ea0d8a38a59708a4c9705da69b612"
+  },
+  {
+    "tic": 298495970,
+    "product": "tess2022164095748-s0053-0000000298495970-0226-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0053/0000/0002/9849/5970/tess2022164095748-s0053-0000000298495970-0226-s_lc.fits",
+    "sha256": "f99e2bf89945ad88b0ceeeac591eaadc9b8fc159939ed2d9482bdbe76009e223"
+  },
+  {
+    "tic": 359496368,
+    "product": "tess2019198215352-s0014-0000000359496368-0150-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0003/5949/6368/tess2019198215352-s0014-0000000359496368-0150-s_lc.fits",
+    "sha256": "e8463b3574fa69aaa2eca821b45be4c342b0f23613a5bcc33d3f2ba8c5306104"
+  },
+  {
+    "tic": 219164808,
+    "product": "tess2018319095959-s0005-0000000219164808-0125-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0005/0000/0002/1916/4808/tess2018319095959-s0005-0000000219164808-0125-s_lc.fits",
+    "sha256": "c6acbf913eea1b72a125f623ec7086044a99ed8c96bd6e232fef62638deafb95"
+  },
+  {
+    "tic": 239136269,
+    "product": "tess2021310001228-s0045-0000000239136269-0216-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0002/3913/6269/tess2021310001228-s0045-0000000239136269-0216-s_lc.fits",
+    "sha256": "5da642f4c0bb354b69dc4a4ce594e9ada232a55d2a909a458c33d25aa8eec947"
+  },
+  {
+    "tic": 147895461,
+    "product": "tess2024003055635-s0074-0000000147895461-0269-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0001/4789/5461/tess2024003055635-s0074-0000000147895461-0269-s_lc.fits",
+    "sha256": "5d05705ea1a9607ec7623d9f0b2926fd07b8e86830e3a594a96219e39453b044"
+  },
+  {
+    "tic": 341544930,
+    "product": "tess2021204101404-s0041-0000000341544930-0212-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0003/4154/4930/tess2021204101404-s0041-0000000341544930-0212-s_lc.fits",
+    "sha256": "92adafd6ee779529e4c87f66374a247969ece6ebb66e44c983965e59a5cdc5ec"
+  },
+  {
+    "tic": 286561122,
+    "product": "tess2022330142927-s0059-0000000286561122-0248-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0059/0000/0002/8656/1122/tess2022330142927-s0059-0000000286561122-0248-s_lc.fits",
+    "sha256": "bff97098e2b555fb4e76318cef8a1a3fb440f35d5753e806783fd9d289849021"
+  },
+  {
+    "tic": 339250695,
+    "product": "tess2022330142927-s0059-0000000339250695-0248-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0059/0000/0003/3925/0695/tess2022330142927-s0059-0000000339250695-0248-s_lc.fits",
+    "sha256": "b80292f751b9a3f502099b329b88ee6ef997c591ce7700013025a72ceef252b9"
+  },
+  {
+    "tic": 319735319,
+    "product": "tess2024353092137-s0087-0000000319735319-0284-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0087/0000/0003/1973/5319/tess2024353092137-s0087-0000000319735319-0284-s_lc.fits",
+    "sha256": "8806db8562ce39153e0865efc5143b55fdeb744fd8f967844a558a8843190d6d"
+  },
+  {
+    "tic": 306204904,
+    "product": "tess2023263165758-s0070-0000000306204904-0265-s_lc.fits",
+    "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0070/0000/0003/0620/4904/tess2023263165758-s0070-0000000306204904-0265-s_lc.fits",
+    "sha256": "02a42d2fef575b7d7fda7417741054e0675d7461d4f590f1170674205e6b09ad"
+  }
+]

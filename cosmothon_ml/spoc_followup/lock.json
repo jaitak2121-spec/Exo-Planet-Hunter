@@ -1,0 +1,12 @@
+{
+  "source_files": {
+    "inventory.json": "dfa94ab24f86e83e7e9b9002c83bfcc62a7842a6ef6dcc26aa91124393250a15",
+    "matches.json": "50215d7105fda96652eb55844e2788d3f7cf2ed8d6dd646e52902ad309d79ef3",
+    "linkage-ledger.json": "642514c7c5620498e575e4a5ae5b3804454ebcb23c53cc0711e3ffc7b292b3cf",
+    "manifest.json": "439356ee06e987363d56ad961bfa165cc2eda5d56ba490ac982b89279cf03443",
+    "fits-receipts.json": "a1593bd037626f844f6c0cb791871ebae00ba86b97ef322eafb9643e369bf4f7",
+    "features.csv": "53bb7cfcd86cece7adb6ae00aab91167bf6ec8b2de0e06e2873ebaf9bdf7d1c3",
+    "excluded.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "pilot_models": "6fed8524df40132a92c5560aa7e16891ec31732531276ac297a85ad161b3457c"
+}
