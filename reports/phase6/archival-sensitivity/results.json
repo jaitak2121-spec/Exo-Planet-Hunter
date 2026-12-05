@@ -1,0 +1,255 @@
+{
+  "trials_sha256": "56df8d8950448853962d5a1c1500f072d9cea48448201aa93df66f6d292a3d71",
+  "results": [
+    {
+      "host": "TOI-1266",
+      "period": 1.73,
+      "depth_ppm": 300,
+      "matching_ranks": [],
+      "forecast_rank": null,
+      "advanced_match": false,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 806,
+          "removed": 0
+        },
+        {
+          "total": 745,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-1266",
+      "period": 1.73,
+      "depth_ppm": 700,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 812,
+          "removed": 0
+        },
+        {
+          "total": 751,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-1266",
+      "period": 1.73,
+      "depth_ppm": 1500,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 825,
+          "removed": 0
+        },
+        {
+          "total": 762,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-1266",
+      "period": 4.31,
+      "depth_ppm": 300,
+      "matching_ranks": [
+        2
+      ],
+      "forecast_rank": null,
+      "advanced_match": false,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 493,
+          "removed": 0
+        },
+        {
+          "total": 502,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-1266",
+      "period": 4.31,
+      "depth_ppm": 700,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 498,
+          "removed": 0
+        },
+        {
+          "total": 507,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-1266",
+      "period": 4.31,
+      "depth_ppm": 1500,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 502,
+          "removed": 0
+        },
+        {
+          "total": 515,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 1.73,
+      "depth_ppm": 300,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": null,
+      "advanced_match": false,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 616,
+          "removed": 63
+        },
+        {
+          "total": 847,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 1.73,
+      "depth_ppm": 700,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 624,
+          "removed": 63
+        },
+        {
+          "total": 857,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 1.73,
+      "depth_ppm": 1500,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 632,
+          "removed": 64
+        },
+        {
+          "total": 869,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 4.31,
+      "depth_ppm": 300,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": null,
+      "advanced_match": false,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 332,
+          "removed": 0
+        },
+        {
+          "total": 382,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 4.31,
+      "depth_ppm": 700,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 334,
+          "removed": 0
+        },
+        {
+          "total": 386,
+          "removed": 0
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "period": 4.31,
+      "depth_ppm": 1500,
+      "matching_ranks": [
+        1
+      ],
+      "forecast_rank": 1,
+      "advanced_match": true,
+      "wrong_forecast": false,
+      "mask": [
+        {
+          "total": 339,
+          "removed": 0
+        },
+        {
+          "total": 392,
+          "removed": 0
+        }
+      ]
+    }
+  ]
+}
