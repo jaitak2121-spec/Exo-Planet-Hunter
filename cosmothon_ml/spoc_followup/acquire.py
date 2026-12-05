@@ -268,6 +268,31 @@ def photometry(row):
         return dict(record, error=str(exc))
 
 
+def restore_xml(row):
+    path = get(row["dv_url"], CACHE / "xml" / row["dv"], b"dvTargetResults")
+    if digest(path) != row["dv_sha256"]:
+        raise ValueError(f"Archived XML differs from frozen input: {row['dv']}")
+
+
+def restore():
+    # Keep the original trigger/photometry ledgers authoritative on a cold replay.
+    (CACHE / "xml").mkdir(parents=True, exist_ok=True)
+    (CACHE / "fits").mkdir(parents=True, exist_ok=True)
+    receipts = {r["tic"]: r for r in json.loads((HERE / "fits-receipts.json").read_text())}
+    rows = json.loads((HERE / "manifest.json").read_text())
+
+    def restore_row(row):
+        expected = receipts[row["tic"]]
+        if "sha256" not in expected:
+            return
+        restore_xml(row)
+        if photometry(row) != expected:
+            raise ValueError(f"Archived FITS differs from frozen input for TIC {row['tic']}")
+
+    with ThreadPoolExecutor(12) as pool:
+        list(pool.map(restore_row, rows))
+
+
 def download():
     (CACHE / "fits").mkdir(parents=True, exist_ok=True)
     rows = json.loads((HERE / "manifest.json").read_text())
@@ -279,6 +304,6 @@ def download():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("shortlist", "freeze", "download"))
+    parser.add_argument("stage", choices=("shortlist", "freeze", "download", "restore"))
     args = parser.parse_args()
-    {"shortlist": shortlist, "freeze": freeze, "download": download}[args.stage]()
+    {"shortlist": shortlist, "freeze": freeze, "download": download, "restore": restore}[args.stage]()
