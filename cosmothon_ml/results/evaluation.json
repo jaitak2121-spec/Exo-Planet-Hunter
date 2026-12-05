@@ -1,0 +1,754 @@
+{
+  "split_counts": {
+    "test": {
+      "FA": 10,
+      "FP": 10,
+      "confirmed": 10
+    },
+    "train": {
+      "FP": 28,
+      "confirmed": 27,
+      "FA": 28
+    },
+    "validation": {
+      "confirmed": 10,
+      "FA": 9,
+      "FP": 10
+    }
+  },
+  "selected": "logistic",
+  "results": {
+    "majority": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.5,
+      "pr_auc_average_precision": 0.3333333333333333,
+      "false_positive_rate": 0.0,
+      "confusion": [
+        [
+          20,
+          0
+        ],
+        [
+          10,
+          0
+        ]
+      ],
+      "f1_95": [
+        0.0,
+        0.0
+      ],
+      "balanced_accuracy_95": [
+        0.5,
+        0.5
+      ],
+      "pr_auc_average_precision_95": [
+        0.16666666666666666,
+        0.5
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 10,
+          "predicted_positive": 0
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 10,
+          "predicted_positive": 0
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 0
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 0,
+          "predicted_positive": 0
+        }
+      },
+      "brier": 0.3333333333333333,
+      "calibration": {
+        "fraction": [
+          0.3333333333333333
+        ],
+        "mean": [
+          0.0
+        ]
+      }
+    },
+    "snr": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.75,
+      "roc_auc": 0.85,
+      "pr_auc_average_precision": 0.6756596099978452,
+      "false_positive_rate": 0.5,
+      "confusion": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.44420289855072465,
+        0.8461538461538461
+      ],
+      "balanced_accuracy_95": [
+        0.6428571428571428,
+        0.8611742424242421
+      ],
+      "pr_auc_average_precision_95": [
+        0.41713756613756614,
+        0.9651546717171716
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 4,
+          "predicted_positive": 6
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 8
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      }
+    },
+    "rules": {
+      "precision": 0.45454545454545453,
+      "recall": 1.0,
+      "f1": 0.625,
+      "balanced_accuracy": 0.7,
+      "roc_auc": 0.8400000000000001,
+      "pr_auc_average_precision": 0.7450965649417661,
+      "false_positive_rate": 0.6,
+      "confusion": [
+        [
+          8,
+          12
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.4,
+        0.8095238095238095
+      ],
+      "balanced_accuracy_95": [
+        0.6,
+        0.8125
+      ],
+      "pr_auc_average_precision_95": [
+        0.4659825327858416,
+        0.9571565934065933
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 3,
+          "predicted_positive": 7
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 5,
+          "predicted_positive": 5
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 11,
+          "predicted_positive": 10
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      }
+    },
+    "logistic": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.75,
+      "roc_auc": 0.735,
+      "pr_auc_average_precision": 0.49321123321123317,
+      "false_positive_rate": 0.5,
+      "confusion": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.4444444444444444,
+        0.8387096774193549
+      ],
+      "balanced_accuracy_95": [
+        0.6388888888888888,
+        0.8611111111111112
+      ],
+      "pr_auc_average_precision_95": [
+        0.28996929112554115,
+        0.8310710724213397
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 4,
+          "predicted_positive": 6
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 8
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.2017159865954164,
+      "calibration": {
+        "fraction": [
+          0.0,
+          0.0,
+          0.5,
+          0.6,
+          0.0
+        ],
+        "mean": [
+          0.04972398221146586,
+          0.20170549533096882,
+          0.5257773977337835,
+          0.6757785103841484,
+          0.8886843043851926
+        ]
+      }
+    },
+    "forest": {
+      "precision": 0.6,
+      "recall": 0.9,
+      "f1": 0.72,
+      "balanced_accuracy": 0.8,
+      "roc_auc": 0.85,
+      "pr_auc_average_precision": 0.6921477052359405,
+      "false_positive_rate": 0.3,
+      "confusion": [
+        [
+          14,
+          6
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "f1_95": [
+        0.47058823529411764,
+        0.8966379310344823
+      ],
+      "balanced_accuracy_95": [
+        0.6517609126984127,
+        0.9285714285714286
+      ],
+      "pr_auc_average_precision_95": [
+        0.42834956709956706,
+        0.9562502917833798
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 9,
+          "predicted_positive": 9
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 8,
+          "predicted_positive": 2
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 15,
+          "predicted_positive": 4
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.14691122090431144,
+      "calibration": {
+        "fraction": [
+          0.0,
+          0.25,
+          0.5714285714285714,
+          0.5714285714285714,
+          1.0
+        ],
+        "mean": [
+          0.09583162544526179,
+          0.35101510121822627,
+          0.510373585739657,
+          0.7129136478600765,
+          0.8162727272727277
+        ]
+      }
+    },
+    "boosted": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "balanced_accuracy": 0.75,
+      "roc_auc": 0.8049999999999999,
+      "pr_auc_average_precision": 0.5650702075702075,
+      "false_positive_rate": 0.5,
+      "confusion": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.4444444444444444,
+        0.8387096774193549
+      ],
+      "balanced_accuracy_95": [
+        0.6388888888888888,
+        0.8611111111111112
+      ],
+      "pr_auc_average_precision_95": [
+        0.3344104853479854,
+        0.9225722402597402
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 4,
+          "predicted_positive": 6
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 8
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.18391957693436362,
+      "calibration": {
+        "fraction": [
+          0.07142857142857142,
+          0.5,
+          0.5,
+          0.0,
+          0.6666666666666666
+        ],
+        "mean": [
+          0.05429673433948665,
+          0.2828896940644091,
+          0.4695087275686044,
+          0.6813595290965219,
+          0.8983761532271575
+        ]
+      }
+    },
+    "logistic_without_shape": {
+      "precision": 0.47619047619047616,
+      "recall": 1.0,
+      "f1": 0.6451612903225806,
+      "balanced_accuracy": 0.725,
+      "roc_auc": 0.7650000000000001,
+      "pr_auc_average_precision": 0.5306077694235589,
+      "false_positive_rate": 0.55,
+      "confusion": [
+        [
+          9,
+          11
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.4166666666666667,
+        0.8205128205128205
+      ],
+      "balanced_accuracy_95": [
+        0.6153846153846154,
+        0.8409090909090908
+      ],
+      "pr_auc_average_precision_95": [
+        0.31455069966583127,
+        0.8675497004357293
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 3,
+          "predicted_positive": 7
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 8
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.195899144445335,
+      "calibration": {
+        "fraction": [
+          0.0,
+          0.0,
+          0.4,
+          0.75,
+          0.0
+        ],
+        "mean": [
+          0.058779930146368176,
+          0.29010367433740275,
+          0.49496798411150245,
+          0.6361949799049591,
+          0.8486496039219251
+        ]
+      }
+    },
+    "logistic_without_consistency": {
+      "precision": 0.5,
+      "recall": 0.7,
+      "f1": 0.5833333333333334,
+      "balanced_accuracy": 0.675,
+      "roc_auc": 0.75,
+      "pr_auc_average_precision": 0.5556318681318682,
+      "false_positive_rate": 0.35,
+      "confusion": [
+        [
+          13,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "f1_95": [
+        0.3,
+        0.7857142857142857
+      ],
+      "balanced_accuracy_95": [
+        0.48412698412698413,
+        0.85
+      ],
+      "pr_auc_average_precision_95": [
+        0.3166033966033966,
+        0.8689504084666624
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 7,
+          "predicted_positive": 7
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 7,
+          "predicted_positive": 3
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 4
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.22634565579034568,
+      "calibration": {
+        "fraction": [
+          0.13333333333333333,
+          0.5714285714285714,
+          0.0
+        ],
+        "mean": [
+          0.34871830814324933,
+          0.46341678235528466,
+          0.9462245539948339
+        ]
+      }
+    },
+    "logistic_without_noise": {
+      "precision": 0.5263157894736842,
+      "recall": 1.0,
+      "f1": 0.6896551724137931,
+      "balanced_accuracy": 0.775,
+      "roc_auc": 0.78,
+      "pr_auc_average_precision": 0.5347474747474747,
+      "false_positive_rate": 0.45,
+      "confusion": [
+        [
+          11,
+          9
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "f1_95": [
+        0.45454545454545453,
+        0.8648648648648649
+      ],
+      "balanced_accuracy_95": [
+        0.6666666666666666,
+        0.8846153846153846
+      ],
+      "pr_auc_average_precision_95": [
+        0.3166629204129205,
+        0.8603915534016635
+      ],
+      "slices": {
+        "confirmed": {
+          "n": 10,
+          "positives": 10,
+          "correct": 10,
+          "predicted_positive": 10
+        },
+        "FP": {
+          "n": 10,
+          "positives": 0,
+          "correct": 5,
+          "predicted_positive": 5
+        },
+        "FA": {
+          "n": 10,
+          "positives": 0,
+          "correct": 6,
+          "predicted_positive": 4
+        },
+        "weak": {
+          "n": 17,
+          "positives": 4,
+          "correct": 13,
+          "predicted_positive": 8
+        },
+        "near_gap": {
+          "n": 0,
+          "positives": 0,
+          "correct": 0,
+          "predicted_positive": 0
+        },
+        "multi_confirmed": {
+          "n": 2,
+          "positives": 2,
+          "correct": 2,
+          "predicted_positive": 2
+        }
+      },
+      "brier": 0.195629644511619,
+      "calibration": {
+        "fraction": [
+          0.0,
+          0.0,
+          0.3333333333333333,
+          0.5625,
+          0.0
+        ],
+        "mean": [
+          0.07325376329752349,
+          0.2932159464558335,
+          0.5147386504662043,
+          0.6910929078844799,
+          0.8999817503151563
+        ]
+      }
+    }
+  },
+  "test_hosts": 30,
+  "bootstrap_draws": 2000,
+  "resolved": 30,
+  "resolved_correct": 20
+}
