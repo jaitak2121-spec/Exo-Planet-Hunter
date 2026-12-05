@@ -1,0 +1,21 @@
+{
+  "early_sha256": "366e3db86fcaf24264946df2fbd0430d72de438c39279b9cfa2c79e43b10d627",
+  "hosts": [
+    {
+      "host": "TOI-1266",
+      "status": "no eligible early signal",
+      "reserved": [
+        21,
+        22
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "status": "no eligible early signal",
+      "reserved": [
+        27,
+        38
+      ]
+    }
+  ]
+}
