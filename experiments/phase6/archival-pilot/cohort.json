@@ -1,0 +1,438 @@
+{
+  "catalogue_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+hostname%2Cpl_name%2Ctic_id%2Cdefault_flag%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_tranmid%2Cpl_tranmiderr1%2Cpl_tranmiderr2%2Cpl_trandur%2Cpl_tsystemref%2Cpl_refname+FROM+ps+WHERE+tran_flag%3D1+AND+hostname+IN+%28%27TOI-700%27%2C%27TOI-1266%27%2C%27TOI-712%27%2C%27TOI-1246%27%2C%27TOI-1468%27%2C%27TOI-904%27%2C%27TOI-4010%27%2C%27TOI-2084%27%2C%27TOI-1224%27%2C%27TOI-2525%27%2C%27TOI-2202%27%2C%27TOI-2136%27%29&format=csv",
+  "query": "SELECT hostname,pl_name,tic_id,default_flag,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_trandur,pl_tsystemref,pl_refname FROM ps WHERE tran_flag=1 AND hostname IN ('TOI-700','TOI-1266','TOI-712','TOI-1246','TOI-1468','TOI-904','TOI-4010','TOI-2084','TOI-1224','TOI-2525','TOI-2202','TOI-2136')",
+  "selected": [
+    "TOI-1266",
+    "TOI-904"
+  ],
+  "hosts": [
+    {
+      "host": "TOI-700",
+      "tic": 150428135,
+      "companions": [
+        {
+          "name": "TOI-700 b",
+          "period": 9.977219,
+          "epoch": 1880.0992999998853,
+          "hours": 2.17,
+          "period_error": 4.1e-05,
+          "epoch_error": 0.0016,
+          "reference": "<a refstr=GILBERT_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...944L..35G/abstract target=ref>Gilbert et al. 2023</a>"
+        },
+        {
+          "name": "TOI-700 c",
+          "period": 16.051137,
+          "epoch": 1821.6218099999242,
+          "hours": 1.42,
+          "period_error": 2e-05,
+          "epoch_error": 0.00042,
+          "reference": "<a refstr=GILBERT_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...944L..35G/abstract target=ref>Gilbert et al. 2023</a>"
+        },
+        {
+          "name": "TOI-700 d",
+          "period": 37.42475,
+          "epoch": 1742.1475999997929,
+          "hours": 3.3216,
+          "period_error": 0.0004,
+          "epoch_error": 0.0016,
+          "reference": "<a refstr=RODRIGUEZ_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020AJ....160..117R/abstract target=ref>Rodriguez et al. 2020</a>"
+        },
+        {
+          "name": "TOI-700 e",
+          "period": 27.80978,
+          "epoch": 1964.81119999988,
+          "hours": 2.777,
+          "period_error": 0.00046,
+          "epoch_error": 0.0058,
+          "reference": "<a refstr=GILBERT_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...944L..35G/abstract target=ref>Gilbert et al. 2023</a>"
+        }
+      ],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-1266",
+      "tic": 467179528,
+      "companions": [
+        {
+          "name": "TOI-1266 b",
+          "period": 10.894843,
+          "epoch": 1821.7443900001235,
+          "hours": 2.1288,
+          "period_error": 6.7e-05,
+          "epoch_error": 0.00055,
+          "reference": "<a refstr=DEMORY_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020A&A...642A..49D/abstract target=ref>Demory et al. 2020</a>"
+        },
+        {
+          "name": "TOI-1266 c",
+          "period": 18.80152,
+          "epoch": 1689.9588999999687,
+          "hours": 2.05,
+          "period_error": 0.00067,
+          "epoch_error": 0.006,
+          "reference": "<a refstr=STEF_AACUTE_NSSON_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020AJ....160..259S/abstract target=ref>Stef&aacute;nsson et al. 2020</a>"
+        }
+      ],
+      "status": "selected",
+      "products": [
+        {
+          "tic": 467179528,
+          "sector": 14,
+          "cadence_seconds": 120,
+          "product": "tess2019198215352-s0014-0000000467179528-0150-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 15,
+          "cadence_seconds": 120,
+          "product": "tess2019226182529-s0015-0000000467179528-0151-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 21,
+          "cadence_seconds": 120,
+          "product": "tess2020020091053-s0021-0000000467179528-0167-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 22,
+          "cadence_seconds": 120,
+          "product": "tess2020049080258-s0022-0000000467179528-0174-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 41,
+          "cadence_seconds": 120,
+          "product": "tess2021204101404-s0041-0000000467179528-0212-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 48,
+          "cadence_seconds": 120,
+          "product": "tess2022027120115-s0048-0000000467179528-0219-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 49,
+          "cadence_seconds": 120,
+          "product": "tess2022057073128-s0049-0000000467179528-0221-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 75,
+          "cadence_seconds": 120,
+          "product": "tess2024030031500-s0075-0000000467179528-0270-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 76,
+          "cadence_seconds": 120,
+          "product": "tess2024058030222-s0076-0000000467179528-0271-s_lc.fits"
+        }
+      ],
+      "isolation": [
+        {
+          "sector": 14,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C197.998167681085%2C65.8338065266292%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.99204826,
+          "target": "1678074272650459008",
+          "offset_arcsec": 2.990517058802883,
+          "bright_neighbors": [],
+          "sha256": "7448efec7c2dfaf4ce4bbd6cae065d48439704e84c0e9b99a923f4a362c682c0",
+          "passes": true
+        },
+        {
+          "sector": 15,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C197.998167681085%2C65.8338065266292%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.99515224,
+          "target": "1678074272650459008",
+          "offset_arcsec": 3.0020302336987736,
+          "bright_neighbors": [],
+          "sha256": "fe0312cfb4d26471908aa9bbb5d5b8892587c43e7d965cfdab545c8825818fcf",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "host": "TOI-712",
+      "tic": 150151262,
+      "companions": [],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-1246",
+      "tic": 230127302,
+      "companions": [],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-1468",
+      "tic": 243185500,
+      "companions": [
+        {
+          "name": "TOI-1468 b",
+          "period": 1.8805201,
+          "epoch": 1765.6775500001386,
+          "hours": 1.09,
+          "period_error": 3e-06,
+          "epoch_error": 0.00097,
+          "reference": "<a refstr=MEIER_VALDES_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...698A..68M/abstract target=ref>Meier Vald&eacute;s et al. 2025</a>"
+        },
+        {
+          "name": "TOI-1468 c",
+          "period": 15.532477,
+          "epoch": 1766.9267000001855,
+          "hours": 1.86,
+          "period_error": 2.6e-05,
+          "epoch_error": 0.0012,
+          "reference": "<a refstr=MEIER_VALDES_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...698A..68M/abstract target=ref>Meier Vald&eacute;s et al. 2025</a>"
+        }
+      ],
+      "status": "isolation screen failed",
+      "products": [
+        {
+          "tic": 243185500,
+          "sector": 17,
+          "cadence_seconds": 120,
+          "product": "tess2019279210107-s0017-0000000243185500-0161-s_lc.fits"
+        },
+        {
+          "tic": 243185500,
+          "sector": 42,
+          "cadence_seconds": 120,
+          "product": "tess2021232031932-s0042-0000000243185500-0213-s_lc.fits"
+        },
+        {
+          "tic": 243185500,
+          "sector": 43,
+          "cadence_seconds": 120,
+          "product": "tess2021258175143-s0043-0000000243185500-0214-s_lc.fits"
+        },
+        {
+          "tic": 243185500,
+          "sector": 57,
+          "cadence_seconds": 120,
+          "product": "tess2022273165103-s0057-0000000243185500-0245-s_lc.fits"
+        },
+        {
+          "tic": 243185500,
+          "sector": 84,
+          "cadence_seconds": 120,
+          "product": "tess2024274222008-s0084-0000000243185500-0281-s_lc.fits"
+        }
+      ],
+      "isolation": [
+        {
+          "sector": 17,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C16.6540615005115%2C19.2258783057026%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.91267705,
+          "target": "2785466581298775680",
+          "offset_arcsec": 4.4865692162592525,
+          "bright_neighbors": [
+            "2785466581298775552"
+          ],
+          "sha256": "002d07f24a2fa4151f046fa467575f0b90015edba5d7d4ab758c371faae87ae0",
+          "passes": false
+        },
+        {
+          "sector": 42,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C16.6540615005115%2C19.2258783057026%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.91293865,
+          "target": "2785466581298775680",
+          "offset_arcsec": 4.909951716529483,
+          "bright_neighbors": [
+            "2785466581298775552"
+          ],
+          "sha256": "fd3d2ae14dc11c6031bbb5e51f84bd9fd7521aa8fa049984618ab2cc79615455",
+          "passes": false
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "tic": 261257684,
+      "companions": [
+        {
+          "name": "TOI-904 b",
+          "period": 10.8772,
+          "epoch": 2366.62099999981,
+          "hours": 3.65,
+          "period_error": 0.0003,
+          "epoch_error": 0.002,
+          "reference": "<a refstr=HARRIS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...959L...1H/abstract target=ref>Harris et al. 2023</a>"
+        },
+        {
+          "name": "TOI-904 c",
+          "period": 83.9997,
+          "epoch": 2386.348999999929,
+          "hours": 5.04,
+          "period_error": 0.0007,
+          "epoch_error": 0.004,
+          "reference": "<a refstr=HARRIS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...959L...1H/abstract target=ref>Harris et al. 2023</a>"
+        }
+      ],
+      "status": "selected",
+      "products": [
+        {
+          "tic": 261257684,
+          "sector": 12,
+          "cadence_seconds": 120,
+          "product": "tess2019140104343-s0012-0000000261257684-0144-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 13,
+          "cadence_seconds": 120,
+          "product": "tess2019169103026-s0013-0000000261257684-0146-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 27,
+          "cadence_seconds": 120,
+          "product": "tess2020186164531-s0027-0000000261257684-0189-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 38,
+          "cadence_seconds": 120,
+          "product": "tess2021118034608-s0038-0000000261257684-0209-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 39,
+          "cadence_seconds": 120,
+          "product": "tess2021146024351-s0039-0000000261257684-0210-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 61,
+          "cadence_seconds": 120,
+          "product": "tess2023018032328-s0061-0000000261257684-0250-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 65,
+          "cadence_seconds": 120,
+          "product": "tess2023124020739-s0065-0000000261257684-0259-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 66,
+          "cadence_seconds": 120,
+          "product": "tess2023153011303-s0066-0000000261257684-0260-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 67,
+          "cadence_seconds": 120,
+          "product": "tess2023181235917-s0067-0000000261257684-0261-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 88,
+          "cadence_seconds": 120,
+          "product": "tess2025014115807-s0088-0000000261257684-0285-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 93,
+          "cadence_seconds": 120,
+          "product": "tess2025154050500-s0093-0000000261257684-0290-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 94,
+          "cadence_seconds": 120,
+          "product": "tess2025180145000-s0094-0000000261257684-0291-s_lc.fits"
+        }
+      ],
+      "isolation": [
+        {
+          "sector": 12,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C89.3723150597768%2C-83.1302037480176%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.99687833,
+          "target": "4620844400530949376",
+          "offset_arcsec": 2.2253411262514002,
+          "bright_neighbors": [],
+          "sha256": "34098a08a6f8182ef5b19189399111aa8637f52cbd28f400d25f230c6d11aa80",
+          "passes": true
+        },
+        {
+          "sector": 13,
+          "gaia_url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C89.3723150597768%2C-83.1302037480176%2C0.066666666667%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag",
+          "crowdsap": 0.99561089,
+          "target": "4620844400530949376",
+          "offset_arcsec": 2.234524535995679,
+          "bright_neighbors": [],
+          "sha256": "20562f676b1315400058e08294af178475ba2c37368dff50c38c800d66bf211c",
+          "passes": true
+        }
+      ]
+    },
+    {
+      "host": "TOI-4010",
+      "tic": 352682207,
+      "companions": [],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-2084",
+      "tic": 441738827,
+      "companions": [
+        {
+          "name": "TOI-2084 b",
+          "period": 6.0784247,
+          "epoch": 1741.0732300002128,
+          "hours": 2.03,
+          "period_error": 9.6e-06,
+          "epoch_error": 0.00065,
+          "reference": "<a refstr=BARKAOUI_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...677A..38B/abstract target=ref>Barkaoui et al. 2023</a>"
+        }
+      ],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-1224",
+      "tic": 299798795,
+      "companions": [],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-2525",
+      "tic": 149601126,
+      "companions": [],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-2202",
+      "tic": 358107516,
+      "companions": [
+        {
+          "name": "TOI-2202 b",
+          "period": 11.9126075,
+          "epoch": 2577.973636200186,
+          "hours": 3.768,
+          "period_error": 0.00011,
+          "epoch_error": 0.0038,
+          "reference": "<a refstr=RICE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023AJ....166..266R/abstract target=ref>Rice et al. 2023</a>"
+        }
+      ],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    },
+    {
+      "host": "TOI-2136",
+      "tic": 336128819,
+      "companions": [
+        {
+          "name": "TOI-2136 b",
+          "period": 7.85191,
+          "epoch": 2017.7039000000805,
+          "hours": 1.66,
+          "period_error": 4e-05,
+          "epoch_error": 0.0006,
+          "reference": "<a refstr=BEARD_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022AJ....163..286B/abstract target=ref>Beard et al. 2022</a>"
+        }
+      ],
+      "status": "prior use, ambiguous identity, or incomplete multi-planet clocks"
+    }
+  ]
+}
