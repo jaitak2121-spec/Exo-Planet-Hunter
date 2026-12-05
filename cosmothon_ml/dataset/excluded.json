@@ -1,0 +1,8 @@
+[
+  {
+    "tic": 388811663,
+    "label": "confirmed",
+    "split": "train",
+    "reason": "Fewer than two measurable transit windows"
+  }
+]

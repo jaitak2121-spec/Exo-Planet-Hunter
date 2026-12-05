@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>ExoHunter ML · Held-out transit cases</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui;background:#0d1425;color:#f1f7ff} body{margin:auto;max-width:1120px;padding:28px 40px}h1{font-size:38px;margin:8px 0}p{color:#b8c7db;line-height:1.45}
+select,section{background:#17233a;border:1px solid #334763;border-radius:12px;padding:12px}
+.grid{display:grid;grid-template-columns:1.6fr 1fr;gap:16px} h2{font-size:18px} .score{font-size:33px;color:#72e4ed}.tag{color:#72e4ed}svg{width:100%;height:230px}li{padding:5px}.note{margin:14px 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<main><h1>ExoHunter ML</h1><p>Candidate vetting on unseen TESS hosts</p>
+<label>Held-out case <select id="case"></select></label><p id="source"></p>
+<div class="grid"><section><h2>Phase-folded TESS observations</h2><svg id="fold" viewBox="0 0 610 230" role="img" aria-label="Median folded flux in parts per million against time from transit"></svg></section>
+<section><h2>Frozen model prediction</h2><div id="prediction" class="score"></div><p id="decision"></p><p id="reference"></p><p id="baseline"></p></section>
+<section><h2>Feature effects on the model score</h2><ul id="attribution"></ul><p>Each effect replaces one measured value with its training median. Positive effects support a planet-like score.</p></section>
+<section><h2>Follow-up</h2><p id="missing"></p><p id="followup"></p><p id="caveat"></p></section></div></main>
+<script>
+const cases=/*RESULTS*/, pick=document.querySelector("#case");
+const set=(id,t)=>document.getElementById(id).textContent=t;
+for(const [i,c] of cases.entries()){let o=new Option(`TOI ${c.toi} · sector ${c.sector}`,i);pick.add(o)}
+function render(){
+ const c=cases[Number(pick.value)];
+ set("source",`TIC ${c.tic} · sector ${c.sector} · ${c.source}`);
+ set("prediction",c.score.toFixed(3));
+ set("decision",`${c.model} · ${c.decision} · cutoff ${c.threshold.toFixed(3)}`);
+ set("reference",`Catalogue reference: ${c.reference}`);
+ set("baseline",`Rule baseline: ${c.rule_score>=c.rule_threshold?"planet-like":"non-planet-like"}`);
+ set("missing",`Unavailable features: ${c.missing.join(", ")||"none"}`);
+ set("followup",c.follow_up);set("caveat",c.caveat);
+ const ul=document.querySelector("#attribution");ul.replaceChildren();
+ for(const [k,v] of Object.entries(c.attribution).slice(0,5)){const li=document.createElement("li");li.textContent=`${k.replaceAll("_"," ")} · ${v>=0?"+":""}${v.toFixed(3)}`;ul.append(li)}
+ const X=c.fold.map(r=>r[0]), Y=c.fold.map(r=>r[1]);
+ const minX=Math.min(...X),maxX=Math.max(...X),minY=Math.min(...Y,0),maxY=Math.max(...Y,0);
+ const fx=x=>74+505*(x-minX)/(maxX-minX||1), fy=y=>176-153*(y-minY)/(maxY-minY||1);
+ document.querySelector("#fold").innerHTML=`<path d="M74 20V176H579" fill="none" stroke="#67839e"/><path d="M74 ${fy(0)}H579" stroke="#596e8d" stroke-dasharray="4 5"/><path d="M${fx(0)} 20V176" stroke="#f8ba86" stroke-dasharray="4 5"/>` +
+ c.fold.map(([x,y])=>`<circle cx="${fx(x)}" cy="${fy(y)}" r="2.6" fill="#72e4ed"/>`).join("")+
+ `<g fill="#d6e4ff" font-size="12"><text x="74" y="194">${minX.toFixed(1)}</text><text x="545" y="194">${maxX.toFixed(1)}</text><text x="229" y="218">Hours from predicted transit</text><text x="8" y="22">Flux ppm</text><text x="8" y="46">${Math.round(maxY)}</text><text x="8" y="176">${Math.round(minY)}</text></g>`;
+}
+pick.onchange=render;render();
+</script></html>
