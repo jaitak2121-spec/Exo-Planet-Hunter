@@ -1,0 +1,280 @@
+{
+  "sources": {
+    "experiments/phase6/archival-weak-repeat/PROTOCOL.md": "e134fed8ec3729d90903d7fbf206e4c35d767bdc74973699706849033c19f2e9",
+    "experiments/phase6/archival-pilot/cohort.json": "799ca995a6902ea2286d5b5a2a58bb298f7421e80f38ad89998528e7b4ea6e50",
+    "reports/phase6/archival-pilot/early-search.json": "366e3db86fcaf24264946df2fbd0430d72de438c39279b9cfa2c79e43b10d627",
+    "reports/phase6/archival-pilot/later-results.json": "b05de28adc0f053de325513a589957259621ecb65bc2c708848c2bdf7d664996"
+  },
+  "targets": [
+    {
+      "host": "TOI-1266",
+      "peak_rank": 1,
+      "peak": {
+        "period_days": 1.042178372833329,
+        "epoch_btjd": 1684.2058004110231,
+        "duration_hours": 5.000000000000001,
+        "depth_fraction": 0.00015259805554895727,
+        "depth_formal_error_fraction": 2.6090040162953352e-05,
+        "observed_events": 44,
+        "bls_power": 21.22683757849933,
+        "score": 5.848900752772295,
+        "early": [
+          {
+            "period_days": 1.042178372833329,
+            "epoch_btjd": 1684.2058004110231,
+            "cycles": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "depths_ppm": [
+              -249.21533971578037,
+              18.972944027417782,
+              183.12998446257112,
+              -190.23765793835247,
+              34.784184561265086,
+              371.5694014396753,
+              894.9792502932486,
+              508.25994299885656,
+              230.6058642145281,
+              228.6721734855446,
+              -31.86855896353258,
+              40.15571897952874,
+              187.48601144757959,
+              -46.47003464763877,
+              178.46676685684403,
+              106.35701185113255,
+              36.8099023279056,
+              457.29517086212644,
+              326.830202092232,
+              248.3232699816984,
+              -154.11263829190335,
+              -47.54434705755983
+            ],
+            "count": 22,
+            "median_ppm": 142.4118893539883,
+            "contrast": 2.0501015255840525,
+            "passes": false
+          },
+          {
+            "period_days": 1.042178372833329,
+            "epoch_btjd": 1684.2058004110231,
+            "cycles": [
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              35,
+              36,
+              40,
+              41,
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49
+            ],
+            "depths_ppm": [
+              501.1374271857161,
+              151.07187341611984,
+              486.7992698818213,
+              162.4549977938816,
+              305.23866085818696,
+              55.70218173922559,
+              115.53883962045487,
+              615.1366573161621,
+              -128.45290974339287,
+              -228.05481902821168,
+              -519.7328756962883,
+              -158.24897795146953,
+              378.7966152256628,
+              50.79546603203866,
+              282.1144519706831,
+              -104.56982145168325,
+              248.16297561591762,
+              346.4781222026758,
+              -50.98440969408813,
+              -23.67869279062962
+            ],
+            "count": 20,
+            "median_ppm": 133.30535651828734,
+            "contrast": 1.692104256273593,
+            "passes": false
+          }
+        ],
+        "known_matches": [],
+        "reasons": [
+          "score below 7",
+          "early sector contrast or coverage below screen"
+        ]
+      },
+      "companions": [
+        {
+          "name": "TOI-1266 b",
+          "period": 10.894843,
+          "epoch": 1821.7443900001235,
+          "hours": 2.1288,
+          "period_error": 6.7e-05,
+          "epoch_error": 0.00055,
+          "reference": "<a refstr=DEMORY_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020A&A...642A..49D/abstract target=ref>Demory et al. 2020</a>"
+        },
+        {
+          "name": "TOI-1266 c",
+          "period": 18.80152,
+          "epoch": 1689.9588999999687,
+          "hours": 2.05,
+          "period_error": 0.00067,
+          "epoch_error": 0.006,
+          "reference": "<a refstr=STEF_AACUTE_NSSON_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020AJ....160..259S/abstract target=ref>Stef&aacute;nsson et al. 2020</a>"
+        }
+      ],
+      "products": [
+        {
+          "tic": 467179528,
+          "sector": 21,
+          "cadence_seconds": 120,
+          "product": "tess2020020091053-s0021-0000000467179528-0167-s_lc.fits"
+        },
+        {
+          "tic": 467179528,
+          "sector": 22,
+          "cadence_seconds": 120,
+          "product": "tess2020049080258-s0022-0000000467179528-0174-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-904",
+      "peak_rank": 1,
+      "peak": {
+        "period_days": 2.543012784787149,
+        "epoch_btjd": 1631.4800840277576,
+        "duration_hours": 0.75,
+        "depth_fraction": 0.0005603937119358144,
+        "depth_formal_error_fraction": 9.312685244099361e-05,
+        "observed_events": 15,
+        "bls_power": 18.33031298298603,
+        "score": 5.635630127708497,
+        "early": [
+          {
+            "period_days": 2.543012784787149,
+            "epoch_btjd": 1631.4800840277576,
+            "cycles": [
+              0,
+              1,
+              2,
+              6,
+              7,
+              8
+            ],
+            "depths_ppm": [
+              653.3784632813955,
+              -86.47744791723255,
+              744.4488911954039,
+              -331.9443564808733,
+              56.885890712843334,
+              410.0066134031799
+            ],
+            "count": 6,
+            "median_ppm": 233.44625205801162,
+            "contrast": 1.0627923595955509,
+            "passes": false
+          },
+          {
+            "period_days": 2.543012784787149,
+            "epoch_btjd": 1631.4800840277576,
+            "cycles": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "depths_ppm": [
+              1045.0351419004633,
+              -139.2770659324194,
+              540.2067157300738,
+              287.89976612642045,
+              1624.1159679745153,
+              956.5691164346024,
+              680.5035888833854,
+              795.3493457094618
+            ],
+            "count": 8,
+            "median_ppm": 737.9264672964237,
+            "contrast": 3.160485373721361,
+            "passes": true
+          }
+        ],
+        "known_matches": [],
+        "reasons": [
+          "score below 7",
+          "early sector contrast or coverage below screen"
+        ]
+      },
+      "companions": [
+        {
+          "name": "TOI-904 b",
+          "period": 10.8772,
+          "epoch": 2366.62099999981,
+          "hours": 3.65,
+          "period_error": 0.0003,
+          "epoch_error": 0.002,
+          "reference": "<a refstr=HARRIS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...959L...1H/abstract target=ref>Harris et al. 2023</a>"
+        },
+        {
+          "name": "TOI-904 c",
+          "period": 83.9997,
+          "epoch": 2386.348999999929,
+          "hours": 5.04,
+          "period_error": 0.0007,
+          "epoch_error": 0.004,
+          "reference": "<a refstr=HARRIS_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJ...959L...1H/abstract target=ref>Harris et al. 2023</a>"
+        }
+      ],
+      "products": [
+        {
+          "tic": 261257684,
+          "sector": 27,
+          "cadence_seconds": 120,
+          "product": "tess2020186164531-s0027-0000000261257684-0189-s_lc.fits"
+        },
+        {
+          "tic": 261257684,
+          "sector": 38,
+          "cadence_seconds": 120,
+          "product": "tess2021118034608-s0038-0000000261257684-0209-s_lc.fits"
+        }
+      ]
+    }
+  ]
+}
