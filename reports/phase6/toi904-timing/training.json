@@ -1,0 +1,177 @@
+{
+  "sources": {
+    "experiments/phase6/toi904-timing/PROTOCOL.md": "65383edabd1f72589be8b79179c9d80db26a28271ecfde88a25a1fd41e22bc7e",
+    "experiments/phase6/archival-pilot/cohort.json": "799ca995a6902ea2286d5b5a2a58bb298f7421e80f38ad89998528e7b4ea6e50",
+    "reports/phase6/archival-pilot/early-search.json": "366e3db86fcaf24264946df2fbd0430d72de438c39279b9cfa2c79e43b10d627",
+    "experiments/phase6/archival-weak-repeat/forecasts.json": "d995f46edffe09bce4d62958e8c6fa5d0278900d4a18d7f9c92894df82a5ad5f"
+  },
+  "grid_sha256": "57b83115eb0030514bc07ab75554a7238d902ff086e91ed3ed54c6120c372c9b",
+  "anchors": {
+    "cycle12": 3,
+    "cycle27": 163
+  },
+  "training": [
+    {
+      "sector": 12,
+      "product": "tess2019140104343-s0012-0000000261257684-0144-s_lc.fits",
+      "sha256": "34098a08a6f8182ef5b19189399111aa8637f52cbd28f400d25f230c6d11aa80",
+      "retained": 10945,
+      "total": 11776,
+      "flags": [],
+      "original": {
+        "period_days": 2.543012784787149,
+        "epoch_btjd": 1631.4800840277576,
+        "cycles": [
+          0,
+          1,
+          2,
+          6,
+          7,
+          8
+        ],
+        "depths_ppm": [
+          653.3784632813955,
+          -86.47744791723255,
+          744.4488911954039,
+          -331.9443564808733,
+          56.885890712843334,
+          410.0066134031799
+        ],
+        "count": 6,
+        "median_ppm": 233.44625205801162,
+        "contrast": 1.0627923595955509,
+        "passes": false
+      },
+      "phase_noise_ppm": 220.15908174981092
+    },
+    {
+      "sector": 13,
+      "product": "tess2019169103026-s0013-0000000261257684-0146-s_lc.fits",
+      "sha256": "20562f676b1315400058e08294af178475ba2c37368dff50c38c800d66bf211c",
+      "retained": 16382,
+      "total": 17223,
+      "flags": [],
+      "original": {
+        "period_days": 2.543012784787149,
+        "epoch_btjd": 1631.4800840277576,
+        "cycles": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "depths_ppm": [
+          1045.0351419004633,
+          -139.2770659324194,
+          540.2067157300738,
+          287.89976612642045,
+          1624.1159679745153,
+          956.5691164346024,
+          680.5035888833854,
+          795.3493457094618
+        ],
+        "count": 8,
+        "median_ppm": 737.9264672964237,
+        "contrast": 3.160485373721361,
+        "passes": true
+      },
+      "phase_noise_ppm": 193.79865822907678
+    },
+    {
+      "sector": 27,
+      "product": "tess2020186164531-s0027-0000000261257684-0189-s_lc.fits",
+      "sha256": "0415acb4b7c36c75878886c20c3b120acab41cba4af8d5ee9f6146371503d523",
+      "retained": 14104,
+      "total": 14927,
+      "flags": [],
+      "original": {
+        "period_days": 2.543012784787149,
+        "epoch_btjd": 1631.4800840277576,
+        "cycles": [
+          160,
+          161,
+          162,
+          163,
+          166,
+          167,
+          168
+        ],
+        "depths_ppm": [
+          -4.570606271236954,
+          582.0823061870594,
+          -18.014532530030714,
+          -171.29999041387566,
+          440.94784860870817,
+          590.299924345783,
+          478.23160250892727
+        ],
+        "count": 7,
+        "median_ppm": 440.94784860870817,
+        "contrast": 2.8826455096286785,
+        "passes": false
+      },
+      "phase_noise_ppm": 231.83839106239162
+    }
+  ],
+  "original": {
+    "period_days": 2.543012784787149,
+    "epoch_btjd": 1631.4800840277576,
+    "duration_hours": 0.75
+  },
+  "selected": {
+    "offset12_minutes": 0,
+    "offset27_minutes": -6,
+    "period_days": 2.5429867431204825,
+    "epoch_btjd": 1631.4801621527577,
+    "duration_hours": 0.75,
+    "depth_12": 251.82196337147911,
+    "depth_13": 755.7497484051435,
+    "depth_27": 431.03809155420333,
+    "standardized_mean_depth": 2.3009002066144038
+  },
+  "leave_one_sector_out": {
+    "12": {
+      "offset12_minutes": 0,
+      "offset27_minutes": 15,
+      "period_days": 2.5430778889538157,
+      "epoch_btjd": 1631.4798887152576,
+      "duration_hours": 0.75,
+      "depth_12": 227.1133277558235,
+      "depth_13": 786.1177916356766,
+      "depth_27": 397.0221391784712,
+      "standardized_mean_depth": 2.8844293349212697
+    },
+    "13": {
+      "offset12_minutes": -15,
+      "offset27_minutes": 3,
+      "period_days": 2.543090909787149,
+      "epoch_btjd": 1631.4694329860909,
+      "duration_hours": 0.75,
+      "depth_12": 325.1988244744597,
+      "depth_13": 443.98421762770204,
+      "depth_27": 484.48519538113464,
+      "standardized_mean_depth": 1.7834311688381521
+    },
+    "27": {
+      "offset12_minutes": -3,
+      "offset27_minutes": 45,
+      "period_days": 2.5432211181204822,
+      "epoch_btjd": 1631.4773756944244,
+      "duration_hours": 0.75,
+      "depth_12": 294.60580521656345,
+      "depth_13": 817.6609941918377,
+      "depth_27": 145.32966948854752,
+      "standardized_mean_depth": 2.778637935113207
+    }
+  },
+  "test_product": {
+    "tic": 261257684,
+    "sector": 38,
+    "cadence_seconds": 120,
+    "product": "tess2021118034608-s0038-0000000261257684-0209-s_lc.fits"
+  }
+}
