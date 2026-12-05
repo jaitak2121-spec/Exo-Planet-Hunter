@@ -60,7 +60,7 @@ def evaluate(data, phases, rng):
     return summary, randomized
 
 
-def main():
+def load_sectors(*, fit_images=compress):
     pixels = prf.pixels
     source = pixels.audit.source
     prior = source.read(pixels.BASE/"sources.json")
@@ -80,7 +80,13 @@ def main():
         receipt = next(r for r in receipts if r["sector"]==n)
         old = old_images.get(str(n))
         each.append(prf.fit_sector(spec,receipt,[r for r in calibrations if r["sector"]==n],frozen,refs,
-                                  old["diagnostics"] if old else None,fit_images=compress))
+                                  old["diagnostics"] if old else None,fit_images=fit_images))
+    return sectors, each
+
+
+def main():
+    sectors, each = load_sectors()
+    source = prf.pixels.audit.source
     phases = np.random.default_rng(2096).integers(32,size=(9999,len(sectors)))
     rng = np.random.default_rng(2096)
     summary, random = {}, {}

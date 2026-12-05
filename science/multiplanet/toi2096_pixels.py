@@ -17,7 +17,7 @@ from science.multiplanet.toi2096_pixel_sources import BASE, CACHE, OUT
 from science.storage import digest, write_json
 
 
-def event_images(t, flux, model, width, offset):
+def event_windows(t, model, width, offset):
     co = model["coefficients"]
     period = co[1]
     amplitude = np.hypot(*co[2:])
@@ -25,15 +25,20 @@ def event_images(t, flux, model, width, offset):
                        np.ceil((t[-1]-co[0]+amplitude)/period)+3)
     centers = design(cycles,model["frequency"]) @ co + offset*period
     limit = min(period/2,2*width)
-    images = []
     for center in centers:
         i,j = np.searchsorted(t,[center-limit,center+limit])
         dt = t[i:j]-center
         selections = (abs(dt)<width/2,(dt < -.65*width) & (dt > -limit),
                       (dt > .65*width) & (dt < limit))
-        if min(m.sum() for m in selections) < 5:
+        yield tuple(np.flatnonzero(m)+i for m in selections)
+
+
+def event_images(t, flux, model, width, offset):
+    images = []
+    for selections in event_windows(t,model,width,offset):
+        if min(map(len,selections)) < 5:
             continue
-        inside,left,right = [np.nanmedian(flux[i:j][m],axis=0) for m in selections]
+        inside,left,right = [np.nanmedian(flux[m],axis=0) for m in selections]
         images.append((left+right)/2-inside)
     return np.asarray(images)
 
