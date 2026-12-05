@@ -3,6 +3,7 @@ import argparse
 import csv
 from io import BytesIO
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 from astropy.io import fits
@@ -125,12 +126,20 @@ def cube(spec, observation, common):
     return times, flux, aper, target_xy, sources, nearest["source_id"]
 
 
+def pixel_rank(values):
+    result = phase_rank(values)
+    result["statistic_e_per_s"] = result.pop("statistic_ppm")
+    return result
+
+
 def difference(t, flux, clock, aperture, region, sources, minimum):
     model = dict(coefficients=[clock["epoch_btjd"], clock["period_days"], 0., 0.], frequency=0.)
     width = clock["duration_hours"] / 24
     rows = []
     for index, shift in enumerate(OFFSETS):
         events = event_images(t, flux, model, width, shift)
+        if len(events):
+            events = events[np.isfinite(events[:, aperture]).all(axis=1)]
         if len(events) >= minimum:
             image = np.nanmedian(events, axis=0)
             if not np.isfinite(image[aperture]).all() or not np.isfinite(image[region]).any():
@@ -142,8 +151,8 @@ def difference(t, flux, clock, aperture, region, sources, minimum):
         rows.append(dict(phase=shift, events=len(events), aperture=aper, maximum=maximum))
         if index == 0:
             on, on_events = image, events
-    result = dict(controls=rows, aperture_rank=phase_rank([r["aperture"] for r in rows]),
-                  peak_rank=phase_rank([r["maximum"] for r in rows]))
+    result = dict(controls=rows, aperture_rank=pixel_rank([r["aperture"] for r in rows]),
+                  peak_rank=pixel_rank([r["maximum"] for r in rows]))
     if on is None:
         return dict(result, image=None, peak_xy=None, source_proximity=[])
     best = peak(on, region)
@@ -169,18 +178,32 @@ def pixels(target, spec, observation, common):
     region = maximum_filter(aperture, size=3, mode="constant")
     keep, _, _ = companion_windows(t, target)
     stats = difference(t[keep], flux[keep], target["peak"], aperture, region, sources, 3)
+    # Compare the two aperture estimators before trend removal. Summing pixels
+    # before taking a cadence median need not equal summing their medians.
+    summed = flux[:, aperture].sum(axis=1)
+    positions = np.searchsorted(common, t - 1e-6)
+    if np.any(positions >= len(common)) or not np.allclose(common[positions], t, atol=1e-6, rtol=0):
+        raise ValueError("Cannot match the raw pixel sum to SAP timestamps")
+    sap = observation.photometry["SAP_FLUX"][np.isin(observation.time, common)][positions]
+    relative = (summed - sap) / np.median(sap) * 1e6
+    raw = SimpleNamespace(time=t[keep], flux=summed[keep] / np.median(summed[keep]))
+    raw_controls = [score(raw, target["peak"], shift) for shift in OFFSETS]
+    raw_aperture = dict(pixels_minus_sap_rms_ppm=float(np.sqrt(np.mean(relative**2))),
+                        median_flux_e_per_s=float(np.median(summed[keep])), on=raw_controls[0],
+                        rank=phase_rank([valid_depth(row) for row in raw_controls]))
     b, c = target["companions"]
     c_only, _, _ = companion_windows(t, dict(target, companions=[c]))
     known = difference(t[c_only], flux[c_only], dict(epoch_btjd=b["epoch"], period_days=b["period"],
                                                    duration_hours=b["hours"]), aperture, region, sources, 2)
     near = [r for r in stats["source_proximity"] if r["distance_pixels"] is not None and r["distance_pixels"] <= 1]
     high = all(r["valid_offsets"] >= 40 and r["tail_fraction"] is not None and r["tail_fraction"] <= .05
-               and r["statistic_ppm"] > 0 for r in (stats["aperture_rank"], stats["peak_rank"]))
+               and r["statistic_e_per_s"] > 0 for r in (stats["aperture_rank"], stats["peak_rank"]))
     assigned = near[0]["source_id"] if high and len(near) == 1 and near[0]["bootstrap_within_one"] >= .8 else None
     write_json(OUT / "pixels.json", dict(receipt_sha256=digest(RECEIPT), photometry_sha256=digest(OUT / "photometry.json"),
                matched_cadences=len(t), removed_by_mask=int((~keep).sum()), target_xy=target_xy,
                target_gaia=target_id, sources=sources, aperture=aperture.tolist(), region=region.tolist(),
-               frozen_clock=stats, known_b=known, spatially_consistent_source=assigned))
+               frozen_clock=stats, known_b=known, raw_aperture_diagnostic=raw_aperture,
+               spatially_consistent_source=assigned))
 
 
 if __name__ == "__main__":
