@@ -35,15 +35,20 @@ def compress_with_checks(t, flux, model, width, region, templates, frozen):
     return gram, baseline
 
 
-def evaluate(gram, projection, null_joint, null_drop):
+def classify(gram, projection, null_joint, null_drop):
     result = joint.fit(gram,projection)
     winner = np.sign(result["difference"])
     p_joint = (1 + len(null_joint) - np.searchsorted(null_joint,result["joint"],side="left")) / 10000
     contribution = np.where(winner>0,result["target_drop"],result["neighbor_drop"])
     p_source = (1 + len(null_drop) - np.searchsorted(null_drop,contribution,side="left")) / 10000
     supported = (winner!=0) & (p_joint<=.05) & (p_source<=.05)
+    return winner, p_joint<=.05, supported
+
+
+def evaluate(gram, projection, null_joint, null_drop):
+    winner, joint_pass, supported = classify(gram,projection,null_joint,null_drop)
     return dict(trials=len(winner),target_picks=int(sum(winner>0)),neighbor_picks=int(sum(winner<0)),
-                ties=int(sum(winner==0)),joint_passes=int(sum(p_joint<=.05)),
+                ties=int(sum(winner==0)),joint_passes=int(sum(joint_pass)),
                 target_supported=int(sum(supported & (winner>0))),
                 neighbor_supported=int(sum(supported & (winner<0))))
 

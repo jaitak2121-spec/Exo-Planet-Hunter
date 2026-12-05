@@ -14,7 +14,7 @@ OUT = Path("reports/phase6/toi2096-prf")
 SOURCES = {"target":"1126422935076082176", "neighbor":"1126422935075485184"}
 
 
-def templates(receipt, calibrations, shape, sources):
+def templates(receipt, calibrations, shape, sources, perturbations=None):
     with fits.open(pixels.CACHE/receipt["product"]) as hdus:
         h = hdus[1].header
         x = h["1CRV5P"] + (shape[1]-1)/2
@@ -32,12 +32,23 @@ def templates(receipt, calibrations, shape, sources):
         wy = 1-abs(y-c["row"])/(rows[1]-rows[0])
         combined += wx*wy*fits.getdata(path,0)
     yy, xx = np.indices(shape)
-    result = {}
-    for name, source_id in SOURCES.items():
-        sx,sy = next(s["xy"] for s in sources if s["source_id"]==source_id)
-        prf = map_coordinates(combined,[58+9*(yy-sy),58+9*(xx-sx)],order=1,
+    positions = {name:np.array(next(s["xy"] for s in sources if s["source_id"]==source_id))
+                 for name,source_id in SOURCES.items()}
+
+    def sample(position, scale):
+        sx,sy = position
+        prf = map_coordinates(combined,[58+9*(yy-sy)/scale,58+9*(xx-sx)/scale],order=1,
                               mode="constant",cval=0)
-        result[name] = prf/prf.sum()
+        return prf/prf.sum()
+
+    result = {name:sample(position,1.) for name,position in positions.items()}
+    if perturbations:
+        direction = positions["neighbor"] - positions["target"]
+        direction /= np.linalg.norm(direction)
+        perpendicular = direction[::-1] * [-1,1]
+        for label, along, across, scale in perturbations:
+            offset = along*direction + across*perpendicular
+            result[label] = {name:sample(position+offset,scale) for name,position in positions.items()}
     return result
 
 
@@ -75,9 +86,9 @@ def fit_group(t,flux,model,width,region,template,frozen=None):
                 phases=scores.tolist())
 
 
-def fit_sector(spec, receipt, calibrations, fit, refs, originals=None, *, fit_images=fit_group):
+def fit_sector(spec, receipt, calibrations, fit, refs, originals=None, *, fit_images=fit_group, perturbations=None):
     t, flux, aperture, region, _, sources = pixels.pixel_data(spec,receipt)
-    template = templates(receipt,calibrations,aperture.shape,sources)
+    template = templates(receipt,calibrations,aperture.shape,sources,perturbations)
     b,c = refs
     known = ~pixels.transit_window(t,b)
     clean = known & ~pixels.transit_window(t,c)

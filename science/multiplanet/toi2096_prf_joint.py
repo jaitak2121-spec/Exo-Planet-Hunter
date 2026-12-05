@@ -12,7 +12,7 @@ OUT = Path("reports/phase6/toi2096-prf-joint")
 CLOCKS = ("linear", "modulated", "known_c")
 
 
-def compress(t, flux, model, width, region, templates, frozen):
+def compress(t, flux, model, width, region, templates, frozen, *, with_mask=False):
     samples = [prf.pixels.event_images(t, flux, model, width, i/32) for i in range(32)]
     stacks = np.array([np.nanmedian(a, axis=0) for a in samples])
     if frozen is not None and not np.array_equal(stacks[0], np.array(frozen,dtype=float), equal_nan=True):
@@ -22,7 +22,8 @@ def compress(t, flux, model, width, region, templates, frozen):
     weight = np.maximum(sigma, np.median(sigma)/2)**-2
     axes = np.array([templates[k][keep] for k in prf.SOURCES])
     axes -= np.average(axes, weights=weight, axis=1)[:,None]
-    return (axes*weight)@axes.T, stacks[:,keep]@(axes*weight).T, samples[0][:,keep], (axes*weight).T
+    result = (axes*weight)@axes.T, stacks[:,keep]@(axes*weight).T, samples[0][:,keep], (axes*weight).T
+    return (*result,keep) if with_mask else result
 
 
 def fit(gram, projection):
@@ -60,7 +61,7 @@ def evaluate(data, phases, rng):
     return summary, randomized
 
 
-def load_sectors(*, fit_images=compress):
+def load_sectors(*, fit_images=compress, perturbations=None):
     pixels = prf.pixels
     source = pixels.audit.source
     prior = source.read(pixels.BASE/"sources.json")
@@ -80,7 +81,7 @@ def load_sectors(*, fit_images=compress):
         receipt = next(r for r in receipts if r["sector"]==n)
         old = old_images.get(str(n))
         each.append(prf.fit_sector(spec,receipt,[r for r in calibrations if r["sector"]==n],frozen,refs,
-                                  old["diagnostics"] if old else None,fit_images=fit_images))
+                                  old["diagnostics"] if old else None,fit_images=fit_images,perturbations=perturbations))
     return sectors, each
 
 
