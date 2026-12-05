@@ -52,9 +52,11 @@ def main():
         bounds = np.array([models[n][key + "_95"] for n in NAMES]).T
         ax.bar(x + shift, values, .34, color=color, label=label)
         ax.vlines(x + shift, *bounds, color="#1a2632", linewidth=1, label=None)
-    ax.set(xticks=x, xticklabels=LABELS, ylim=(0, 1.05), ylabel="Held-out score",
-           title=f"Model comparison on {len(test)} unseen hosts · vertical bars are 95% bootstrap intervals")
-    ax.legend(frameon=False, loc="upper left")
+    ax.set(xticks=x, xticklabels=(*LABELS[:4], "Forest", "Boosted"), ylim=(0, 1.1),
+           ylabel="Held-out score")
+    ax.set_title(f"Model comparison on {len(test)} unseen hosts", pad=30)
+    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(.5, 1.0), ncols=2)
+    fig.text(.5, -.015, "Vertical bars show 95% host-bootstrap intervals", ha="center", fontsize=9)
     save(fig, "model-comparison")
 
     fig, ax = plt.subplots(figsize=(4.6, 3.7))
