@@ -47,7 +47,7 @@ def score(name,frame,entry):
         return frame.snr.to_numpy()
     if name=="rules":
         # A ranking statistic with fixed penalties for two common binary signatures.
-        return frame.snr.to_numpy()-frame.odd_even.fillna(0).to_numpy()-np.maximum(0,frame.secondary_snr.fillna(0))
+        return frame.snr.to_numpy()-frame.odd_even.fillna(0).to_numpy()-np.maximum(0,frame.secondary_snr.fillna(0).to_numpy())
     pipe=joblib.load(MODELS/entry["checkpoint"])
     return pipe.predict_proba(frame[entry["features"]])[:,1]
 
@@ -136,7 +136,7 @@ def evaluate(data):
     selected=protocol["selected"]
     confidence=(test[selected+"_score"]-protocol["models"][selected]["threshold"]).abs()>.1
     test["resolved"]=confidence
-    test.to_csv(OUT/"predictions.csv",index=False)
+    test.to_csv(OUT/"predictions.csv",index=False,lineterminator="\n")
     write(OUT/"evaluation.json",dict(split_counts=counts,selected=selected,results=reports,
           test_hosts=len(test),bootstrap_draws=len(draws),resolved=int(confidence.sum()),
           resolved_correct=int((truth(test[confidence])==test.loc[confidence,selected+"_pred"]).sum())))
