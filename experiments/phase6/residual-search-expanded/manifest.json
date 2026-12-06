@@ -1,0 +1,2945 @@
+{
+  "protocol_sha256": "57dad9fa9f0db62a2e039abaf0a8188d614cb18f732ed47129c2269902d41ef6",
+  "catalogue_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+hostname%2Cpl_name%2Ctic_id%2Cdefault_flag%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_tranmid%2Cpl_tranmiderr1%2Cpl_tranmiderr2%2Cpl_trandur%2Cpl_tsystemref%2Cpl_refname+FROM+ps+WHERE+tran_flag%3D1+AND+hostname+IN+%28%27HD+136352%27%2C%27HR+858%27%2C%27HD+50554%27%2C%27HIP+56998%27%2C%27TOI-6054%27%2C%27HD+110067%27%2C%27HD+22946%27%2C%27TOI-1203%27%2C%27TOI-214%27%2C%27Kepler-444%27%2C%27HD+3167%27%2C%27HD+152843%27%2C%27HIP+41378%27%2C%27HD+106315%27%2C%27HIP+9618%27%2C%27TOI-201%27%2C%27HD+73583%27%2C%27HD+93963+A%27%2C%27HD+109833%27%2C%27HD+23472%27%2C%27TOI-469%27%2C%27TOI-1408%27%2C%27HD+15906%27%2C%27HD+28109%27%2C%27HIP+113103%27%2C%27TOI-4495%27%2C%27TOI-261%27%2C%27TOI-6729%27%2C%27Kepler-37%27%2C%27HD+224018%27%2C%27HD+148797%27%2C%27TOI-286%27%2C%27TOI-880%27%2C%27TOI-1836%27%2C%27TOI-815%27%2C%27HIP+8152%27%2C%27TOI-1670%27%2C%27V1298+Tau%27%2C%27Kepler-68%27%2C%27TOI-5126%27%2C%27TOI-5398%27%2C%27TOI-5788%27%2C%27Kepler-1869%27%2C%27K2-233%27%2C%27TOI-786%27%2C%27TOI-238%27%2C%27Kepler-50%27%2C%27K2-141%27%2C%27TOI-5624%27%2C%27WASP-84%27%2C%27TOI-2322%27%2C%27Kepler-126%27%2C%27TOI-1533%27%2C%27K2-136%27%2C%27TOI-1422%27%2C%27TOI-1453%27%2C%27TOI-1839%27%2C%27Kepler-381%27%2C%27K2-229%27%2C%27Kepler-25%27%2C%27TOI-1438%27%2C%27LHS+1903%27%2C%27TOI-6109%27%2C%27K2-24%27%2C%27K2-243%27%2C%27TOI-2345%27%2C%27K2-290%27%2C%27LHS+1678%27%2C%27K2-198%27%2C%27Kepler-10%27%2C%27K2-190%27%2C%27K2-3%27%2C%27TOI-1472%27%2C%27LTT+3780%27%2C%27Kepler-65%27%2C%27K2-266%27%2C%27K2-38%27%2C%27K2-352%27%2C%27TOI-713%27%2C%27Kepler-100%27%29&format=csv",
+  "catalogue_sha256": "e391f4e4ba917324659a4c8b5c58c7f8c8f037105d585167b1a5857ae50cd6f9",
+  "prior_cache_tics": [
+    1133072,
+    4070275,
+    4426490,
+    5882269,
+    6663331,
+    6893917,
+    7059054,
+    7439481,
+    7548817,
+    8677530,
+    9033144,
+    9348006,
+    9804616,
+    10974783,
+    11111899,
+    12036590,
+    13499636,
+    14344979,
+    14770122,
+    14956304,
+    15682927,
+    16920150,
+    17746821,
+    17865622,
+    17993892,
+    20182165,
+    21535395,
+    21744120,
+    22529346,
+    23650642,
+    26826078,
+    27318774,
+    27491137,
+    27649847,
+    27844066,
+    28643432,
+    28900646,
+    29374525,
+    30329585,
+    32499655,
+    33153766,
+    35516889,
+    36734222,
+    37718056,
+    38087018,
+    38603673,
+    39926974,
+    41173048,
+    42755801,
+    43064903,
+    45684223,
+    46772529,
+    47384844,
+    48188920,
+    48276576,
+    48506505,
+    49043968,
+    49967354,
+    50365310,
+    51024887,
+    52368076,
+    52689469,
+    53189332,
+    53735810,
+    53933768,
+    54085154,
+    54390047,
+    55399276,
+    55650590,
+    56658270,
+    61117473,
+    62483237,
+    63211674,
+    63452790,
+    64531556,
+    64836837,
+    64837857,
+    66151343,
+    66497310,
+    67926921,
+    68577662,
+    70899085,
+    71134735,
+    71841620,
+    73228647,
+    73448352,
+    73649615,
+    75656058,
+    75878355,
+    76197937,
+    77031414,
+    77044471,
+    80029842,
+    81247740,
+    81429971,
+    83275782,
+    84788795,
+    85593751,
+    87597187,
+    88992642,
+    89510024,
+    91869778,
+    92013169,
+    93125144,
+    93963408,
+    94986319,
+    95129101,
+    96097215,
+    96165095,
+    97409519,
+    97568467,
+    97700520,
+    97766057,
+    98796344,
+    99330090,
+    100100827,
+    100267480,
+    100504381,
+    101101390,
+    101395259,
+    101721385,
+    101929303,
+    101955023,
+    102068384,
+    102192004,
+    102283403,
+    103751498,
+    103865797,
+    104024556,
+    104866616,
+    105387356,
+    105801221,
+    106402532,
+    112395568,
+    113295476,
+    114749636,
+    116242971,
+    116483514,
+    117256577,
+    117275513,
+    119292328,
+    119638424,
+    120585579,
+    120896927,
+    121966220,
+    122785299,
+    123958679,
+    124095888,
+    124379043,
+    125894957,
+    127530399,
+    129319156,
+    129991079,
+    130181866,
+    134315574,
+    134537478,
+    137151335,
+    137402055,
+    141663464,
+    141985686,
+    142090065,
+    142211778,
+    142276270,
+    142748283,
+    142938659,
+    143350972,
+    143994283,
+    144193715,
+    145368316,
+    145982812,
+    146244533,
+    147895461,
+    147977348,
+    149539158,
+    149601126,
+    149603524,
+    150096001,
+    150151262,
+    150428135,
+    151759246,
+    153896150,
+    153951307,
+    154867950,
+    154872375,
+    154927364,
+    156648452,
+    158170594,
+    158241252,
+    158561566,
+    159098316,
+    159244568,
+    160148385,
+    160222069,
+    160268701,
+    161223358,
+    161687211,
+    162802770,
+    165297570,
+    166527623,
+    166833457,
+    167098530,
+    168699373,
+    169504920,
+    169904935,
+    170102285,
+    172598832,
+    172871230,
+    175079720,
+    175772482,
+    176778112,
+    176957796,
+    177612321,
+    178709444,
+    179159972,
+    179317684,
+    182470056,
+    182943944,
+    183985250,
+    184869170,
+    185226925,
+    189013224,
+    189625051,
+    192372961,
+    197788558,
+    198008005,
+    198153540,
+    198384408,
+    198588220,
+    198616607,
+    199688472,
+    200593988,
+    202468443,
+    203189770,
+    206284139,
+    206466531,
+    207077681,
+    219164808,
+    219189765,
+    219205407,
+    219338557,
+    219380235,
+    219388773,
+    219401954,
+    219751469,
+    219821826,
+    219850915,
+    220435095,
+    224225541,
+    224245334,
+    224297258,
+    224601047,
+    229047362,
+    229781583,
+    229976631,
+    230001847,
+    230127302,
+    231076038,
+    233059608,
+    233497719,
+    233602827,
+    233681149,
+    233948455,
+    234282389,
+    237101326,
+    237104103,
+    237184773,
+    237222864,
+    239136269,
+    239154970,
+    239638934,
+    240681314,
+    243185500,
+    243921117,
+    245392284,
+    245509452,
+    245947683,
+    246965431,
+    247873937,
+    251848941,
+    251878904,
+    252479260,
+    254113311,
+    254300544,
+    257060897,
+    257605131,
+    258801269,
+    259099556,
+    259377017,
+    259962054,
+    260271203,
+    260609205,
+    260647166,
+    261136679,
+    261141602,
+    261257684,
+    262530873,
+    263179590,
+    263203229,
+    266593143,
+    266783926,
+    267484653,
+    267527924,
+    267561446,
+    268727719,
+    269269740,
+    269450900,
+    269701147,
+    269892793,
+    270435047,
+    271439193,
+    272213425,
+    274662200,
+    277871306,
+    278348461,
+    278866211,
+    278892590,
+    279740441,
+    279741379,
+    279999655,
+    281885301,
+    281979481,
+    283419843,
+    283621618,
+    283722336,
+    284326455,
+    284450803,
+    284528889,
+    285542903,
+    286561122,
+    288185138,
+    288631580,
+    289988797,
+    290348383,
+    291013124,
+    293075732,
+    294301883,
+    298297931,
+    298495970,
+    299798795,
+    300658296,
+    301051430,
+    301289516,
+    302895996,
+    303883880,
+    304021498,
+    304130406,
+    305048087,
+    305243225,
+    305424003,
+    305506996,
+    306204904,
+    306547699,
+    306996324,
+    307210830,
+    307733361,
+    307809773,
+    308073360,
+    308098254,
+    309133240,
+    309436531,
+    310981412,
+    311035838,
+    311133118,
+    311183180,
+    312122956,
+    313408643,
+    313506357,
+    317507345,
+    317548889,
+    319735319,
+    320417762,
+    320536216,
+    320798691,
+    327369524,
+    327663613,
+    328934980,
+    329864959,
+    330468175,
+    330944099,
+    331034236,
+    333657795,
+    333821572,
+    336128819,
+    339250695,
+    340700241,
+    341297143,
+    341544930,
+    341815767,
+    342642208,
+    343648136,
+    345996087,
+    346338552,
+    346418409,
+    347098457,
+    348835438,
+    349790953,
+    349827430,
+    349986198,
+    350020859,
+    350743714,
+    352682207,
+    353475866,
+    353586703,
+    354619337,
+    355636844,
+    355867695,
+    356235833,
+    356453768,
+    356473034,
+    357536526,
+    358070912,
+    358107516,
+    359271092,
+    359496368,
+    366576758,
+    366804698,
+    367099243,
+    367102581,
+    367607434,
+    367913453,
+    368805700,
+    370133522,
+    371188886,
+    374200604,
+    376168473,
+    376740324,
+    376939759,
+    376981340,
+    377064495,
+    377144784,
+    377191482,
+    379931600,
+    381856447,
+    382302241,
+    382474101,
+    382602147,
+    386259537,
+    387527558,
+    388811663,
+    389352124,
+    389525208,
+    390048041,
+    391903064,
+    391949880,
+    393911494,
+    394561119,
+    394918211,
+    398572544,
+    398733009,
+    398895470,
+    399642071,
+    400323948,
+    402026209,
+    402740809,
+    406190563,
+    406855039,
+    407146536,
+    407394748,
+    407966340,
+    408310006,
+    408416746,
+    408549705,
+    409794137,
+    410153553,
+    411608801,
+    416539317,
+    416624606,
+    417646390,
+    417705690,
+    419523962,
+    420108587,
+    424747720,
+    427761355,
+    428699140,
+    429358906,
+    431156009,
+    431999925,
+    434234955,
+    436478932,
+    436875934,
+    437156845,
+    437856897,
+    439610306,
+    441420236,
+    441738827,
+    441795983,
+    441798995,
+    442530946,
+    444013020,
+    445586472,
+    445751830,
+    446549905,
+    448589187,
+    450327768,
+    452866790,
+    453211454,
+    454038613,
+    454069765,
+    457743020,
+    457939414,
+    458857720,
+    459903429,
+    459942762,
+    460984940,
+    461271719,
+    466840711,
+    467179528,
+    467281353,
+    468845640,
+    468987719,
+    469184909,
+    470974162
+  ],
+  "excluded_names": [
+    "AU Mic",
+    "GJ 9827",
+    "HD 108236",
+    "HD 15337",
+    "HD 191939",
+    "HD 21749",
+    "HD 260655",
+    "HD 63433",
+    "HD 63935",
+    "L 98-59",
+    "LTT 1445 A",
+    "TOI-1064",
+    "TOI-1130",
+    "TOI-1136",
+    "TOI-1201",
+    "TOI-1224",
+    "TOI-1233",
+    "TOI-1235",
+    "TOI-1238",
+    "TOI-1246",
+    "TOI-125",
+    "TOI-1260",
+    "TOI-1266",
+    "TOI-1468",
+    "TOI-174",
+    "TOI-1749",
+    "TOI-178",
+    "TOI-2076",
+    "TOI-2084",
+    "TOI-2095",
+    "TOI-2096",
+    "TOI-2136",
+    "TOI-2202",
+    "TOI-237",
+    "TOI-2525",
+    "TOI-270",
+    "TOI-2709",
+    "TOI-4010",
+    "TOI-421",
+    "TOI-431",
+    "TOI-451",
+    "TOI-500",
+    "TOI-561",
+    "TOI-700",
+    "TOI-712",
+    "TOI-763",
+    "TOI-776",
+    "TOI-836",
+    "TOI-904"
+  ],
+  "hosts": [
+    {
+      "host": "HD 136352",
+      "tic": 136916387,
+      "tmag": 5.0494,
+      "companions": [
+        {
+          "name": "HD 136352 b",
+          "period": 11.57797,
+          "epoch": 1944.372599999886,
+          "hours": 3.935,
+          "period_error": 0.00013,
+          "epoch_error": 0.0017,
+          "reference": "<a refstr=DELREZ_ET_AL_2021 href=https://ui.adsabs.harvard.edu/abs/2021NatAs...5..775D/abstract target=ref>Delrez et al. 2021</a>"
+        },
+        {
+          "name": "HD 136352 c",
+          "period": 27.59221,
+          "epoch": 1954.4098999998532,
+          "hours": 3.251,
+          "period_error": 0.00011,
+          "epoch_error": 0.00054,
+          "reference": "<a refstr=DELREZ_ET_AL_2021 href=https://ui.adsabs.harvard.edu/abs/2021NatAs...5..775D/abstract target=ref>Delrez et al. 2021</a>"
+        },
+        {
+          "name": "HD 136352 d",
+          "period": 107.245,
+          "epoch": 2009.775899999775,
+          "hours": 8.87,
+          "period_error": 0.05,
+          "epoch_error": 0.0101,
+          "reference": "<a refstr=DELREZ_ET_AL_2021 href=https://ui.adsabs.harvard.edu/abs/2021NatAs...5..775D/abstract target=ref>Delrez et al. 2021</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 136916387,
+          "sector": 12,
+          "cadence_seconds": 120,
+          "product": "tess2019140104343-s0012-0000000136916387-0144-s_lc.fits"
+        },
+        {
+          "tic": 136916387,
+          "sector": 38,
+          "cadence_seconds": 120,
+          "product": "tess2021118034608-s0038-0000000136916387-0209-s_lc.fits"
+        },
+        {
+          "tic": 136916387,
+          "sector": 65,
+          "cadence_seconds": 120,
+          "product": "tess2023124020739-s0065-0000000136916387-0259-s_lc.fits"
+        },
+        {
+          "tic": 136916387,
+          "sector": 102,
+          "cadence_seconds": 120,
+          "product": "tess2026086090000-s0102-0000000136916387-0304-s_lc.fits"
+        },
+        {
+          "tic": 136916387,
+          "sector": 103,
+          "cadence_seconds": 120,
+          "product": "tess2026111101500-s0103-0000000136916387-0305-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HR 858",
+      "tic": 178155732,
+      "tmag": 5.9053,
+      "companions": [
+        {
+          "name": "HR 858 b",
+          "period": 3.58599,
+          "epoch": 1409.189689999912,
+          "hours": 2.7096,
+          "period_error": 0.00015,
+          "epoch_error": 0.00084,
+          "reference": "<a refstr=VANDERBURG_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019ApJ...881L..19V/abstract target=ref>Vanderburg et al. 2019</a>"
+        },
+        {
+          "name": "HR 858 c",
+          "period": 5.97293,
+          "epoch": 1415.6343999998644,
+          "hours": 2.9016,
+          "period_error": 0.0006,
+          "epoch_error": 0.0022,
+          "reference": "<a refstr=VANDERBURG_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019ApJ...881L..19V/abstract target=ref>Vanderburg et al. 2019</a>"
+        },
+        {
+          "name": "HR 858 d",
+          "period": 11.23,
+          "epoch": 1409.7327999998815,
+          "hours": 3.4344,
+          "period_error": 0.0011,
+          "epoch_error": 0.002,
+          "reference": "<a refstr=VANDERBURG_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019ApJ...881L..19V/abstract target=ref>Vanderburg et al. 2019</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 178155732,
+          "sector": 4,
+          "cadence_seconds": 120,
+          "product": "tess2018292075959-s0004-0000000178155732-0124-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 30,
+          "cadence_seconds": 120,
+          "product": "tess2020266004630-s0030-0000000178155732-0195-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 31,
+          "cadence_seconds": 120,
+          "product": "tess2020294194027-s0031-0000000178155732-0198-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 97,
+          "cadence_seconds": 120,
+          "product": "tess2025258001959-s0097-0000000178155732-0294-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 105,
+          "cadence_seconds": 120,
+          "product": "tess2026164183000-s0105-0000000178155732-0307-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 106,
+          "cadence_seconds": 120,
+          "product": "tess2026192185000-s0106-0000000178155732-0308-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 107,
+          "cadence_seconds": 120,
+          "product": "tess2026221103959-s0107-0000000178155732-0309-s_lc.fits"
+        },
+        {
+          "tic": 178155732,
+          "sector": 108,
+          "cadence_seconds": 120,
+          "product": "tess2026250081459-s0108-0000000178155732-0310-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HD 50554",
+      "tic": 80224448,
+      "tmag": 6.3103,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HIP 56998",
+      "tic": 397362481,
+      "tmag": 6.7213,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-6054",
+      "tic": 392681545,
+      "tmag": 7.4961,
+      "companions": [
+        {
+          "name": "TOI-6054.01",
+          "period": 7.501428,
+          "epoch": 1817.908999999985,
+          "hours": 5.65,
+          "period_error": 6.3e-05,
+          "epoch_error": 0.059,
+          "reference": "<a refstr=KROFT_ET_AL__2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..150K/abstract target=ref>Kroft et al. 2025</a>"
+        },
+        {
+          "name": "TOI-6054.02",
+          "period": 12.563636,
+          "epoch": 1826.8928999998607,
+          "hours": 6.62,
+          "period_error": 9.1e-05,
+          "epoch_error": 0.0085,
+          "reference": "<a refstr=KROFT_ET_AL__2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..150K/abstract target=ref>Kroft et al. 2025</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 392681545,
+          "sector": 59,
+          "cadence_seconds": 120,
+          "product": "tess2022330142927-s0059-0000000392681545-0248-s_lc.fits"
+        },
+        {
+          "tic": 392681545,
+          "sector": 86,
+          "cadence_seconds": 120,
+          "product": "tess2024326142117-s0086-0000000392681545-0283-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HD 110067",
+      "tic": 347332255,
+      "tmag": 7.6621,
+      "companions": [
+        {
+          "name": "HD 110067 b",
+          "period": 9.113678,
+          "epoch": 2640.1579700000584,
+          "hours": 3.0948,
+          "period_error": 1e-05,
+          "epoch_error": 0.00036,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        },
+        {
+          "name": "HD 110067 c",
+          "period": 13.673694,
+          "epoch": 2657.4570399997756,
+          "hours": 3.7044,
+          "period_error": 2.4e-05,
+          "epoch_error": 0.0007,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        },
+        {
+          "name": "HD 110067 d",
+          "period": 20.519617,
+          "epoch": 2708.202819999773,
+          "hours": 3.8177,
+          "period_error": 4e-05,
+          "epoch_error": 0.0008,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        },
+        {
+          "name": "HD 110067 e",
+          "period": 30.793091,
+          "epoch": 2646.091899999883,
+          "hours": 4.8636,
+          "period_error": 1.2e-05,
+          "epoch_error": 0.0011,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        },
+        {
+          "name": "HD 110067 f",
+          "period": 41.05854,
+          "epoch": 2641.5762999998406,
+          "hours": 5.165,
+          "period_error": 0.0001,
+          "epoch_error": 0.001,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        },
+        {
+          "name": "HD 110067 g",
+          "period": 54.76992,
+          "epoch": 2656.092100000009,
+          "hours": 5.666,
+          "period_error": 0.0002,
+          "epoch_error": 0.002,
+          "reference": "<a refstr=LUQUE_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023Natur.623..932L/abstract target=ref>Luque et al. 2023</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 347332255,
+          "sector": 23,
+          "cadence_seconds": 120,
+          "product": "tess2020078014623-s0023-0000000347332255-0177-s_lc.fits"
+        },
+        {
+          "tic": 347332255,
+          "sector": 49,
+          "cadence_seconds": 120,
+          "product": "tess2022057073128-s0049-0000000347332255-0221-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HD 22946",
+      "tic": 100990000,
+      "tmag": 7.757,
+      "companions": [
+        {
+          "name": "HD 22946 d",
+          "period": 47.42489,
+          "epoch": 2136.537200000137,
+          "hours": 6.482,
+          "period_error": 0.00011,
+          "epoch_error": 0.00087,
+          "reference": "<a refstr=GARAI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...674A..44G/abstract target=ref>Garai et al. 2023</a>"
+        },
+        {
+          "name": "TOI-411 b",
+          "period": 4.040295,
+          "epoch": 1385.7321000001393,
+          "hours": 3.074,
+          "period_error": 1.5e-05,
+          "epoch_error": 0.0031,
+          "reference": "<a refstr=GARAI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...674A..44G/abstract target=ref>Garai et al. 2023</a>"
+        },
+        {
+          "name": "TOI-411 c",
+          "period": 9.573083,
+          "epoch": 2161.6086099999957,
+          "hours": 3.684,
+          "period_error": 1.4e-05,
+          "epoch_error": 0.00072,
+          "reference": "<a refstr=GARAI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023A&A...674A..44G/abstract target=ref>Garai et al. 2023</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 100990000,
+          "sector": 3,
+          "cadence_seconds": 120,
+          "product": "tess2018263035959-s0003-0000000100990000-0123-s_lc.fits"
+        },
+        {
+          "tic": 100990000,
+          "sector": 4,
+          "cadence_seconds": 120,
+          "product": "tess2018292075959-s0004-0000000100990000-0124-s_lc.fits"
+        },
+        {
+          "tic": 100990000,
+          "sector": 30,
+          "cadence_seconds": 120,
+          "product": "tess2020266004630-s0030-0000000100990000-0195-s_lc.fits"
+        },
+        {
+          "tic": 100990000,
+          "sector": 31,
+          "cadence_seconds": 120,
+          "product": "tess2020294194027-s0031-0000000100990000-0198-s_lc.fits"
+        },
+        {
+          "tic": 100990000,
+          "sector": 97,
+          "cadence_seconds": 120,
+          "product": "tess2025258001959-s0097-0000000100990000-0294-s_lc.fits"
+        },
+        {
+          "tic": 100990000,
+          "sector": 106,
+          "cadence_seconds": 120,
+          "product": "tess2026192185000-s0106-0000000100990000-0308-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-1203",
+      "tic": 23434737,
+      "tmag": 7.9995,
+      "companions": [
+        {
+          "name": "TOI-1203 b",
+          "period": 4.1572888,
+          "epoch": 1545.8916000002064,
+          "hours": 1.911,
+          "period_error": 5e-06,
+          "epoch_error": 0.0013,
+          "reference": "<a refstr=GANDOLFI_ET_AL__2025 href=https://ui.adsabs.harvard.edu/abs/2025arXiv250910136G/abstract target=ref>Gandolfi et al. 2025</a>"
+        },
+        {
+          "name": "TOI-1203.01",
+          "period": 25.502672,
+          "epoch": 1553.0710999998264,
+          "hours": 6.153,
+          "period_error": 3.1e-05,
+          "epoch_error": 0.0012,
+          "reference": "<a refstr=GANDOLFI_ET_AL__2025 href=https://ui.adsabs.harvard.edu/abs/2025arXiv250910136G/abstract target=ref>Gandolfi et al. 2025</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 23434737,
+          "sector": 9,
+          "cadence_seconds": 120,
+          "product": "tess2019058134432-s0009-0000000023434737-0139-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 10,
+          "cadence_seconds": 120,
+          "product": "tess2019085135100-s0010-0000000023434737-0140-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 36,
+          "cadence_seconds": 120,
+          "product": "tess2021065132309-s0036-0000000023434737-0207-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 63,
+          "cadence_seconds": 120,
+          "product": "tess2023069172124-s0063-0000000023434737-0255-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 90,
+          "cadence_seconds": 120,
+          "product": "tess2025071122000-s0090-0000000023434737-0287-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 99,
+          "cadence_seconds": 120,
+          "product": "tess2026005125623-s0099-0000000023434737-0300-s_lc.fits"
+        },
+        {
+          "tic": 23434737,
+          "sector": 100,
+          "cadence_seconds": 120,
+          "product": "tess2026033082000-s0100-0000000023434737-0302-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-214",
+      "tic": 167415965,
+      "tmag": 8.0089,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-444",
+      "tic": 394172596,
+      "tmag": 8.1115,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 3167",
+      "tic": 318707987,
+      "tmag": 8.2491,
+      "companions": [
+        {
+          "name": "HD 3167 b",
+          "period": 0.95965451,
+          "epoch": 1925.982369999867,
+          "hours": 1.636,
+          "period_error": 2.2e-07,
+          "epoch_error": 0.00026,
+          "reference": "<a refstr=COY_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026ApJ..1005L..77C/abstract target=ref>Coy et al. 2026</a>"
+        },
+        {
+          "name": "HD 3167 c",
+          "period": 29.846511,
+          "epoch": 1499.298080000095,
+          "hours": 4.878,
+          "period_error": 1.5e-05,
+          "epoch_error": 0.00013,
+          "reference": "<a refstr=COY_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026ApJ..1005L..77C/abstract target=ref>Coy et al. 2026</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 318707987,
+          "sector": 70,
+          "cadence_seconds": 120,
+          "product": "tess2023263165758-s0070-0000000318707987-0265-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HD 152843",
+      "tic": 349488688,
+      "tmag": 8.40302,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HIP 41378",
+      "tic": 366443426,
+      "tmag": 8.4642,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 106315",
+      "tic": 56815340,
+      "tmag": 8.56338,
+      "companions": [
+        {
+          "name": "HD 106315 b",
+          "period": 9.55237,
+          "epoch": 586.5487000001594,
+          "hours": 3.775,
+          "period_error": 0.00089,
+          "epoch_error": 0.0029,
+          "reference": "<a refstr=BARROS_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017A&A...608A..25B/abstract target=ref>Barros et al. 2017</a>"
+        },
+        {
+          "name": "HD 106315 c",
+          "period": 21.05704,
+          "epoch": 569.0172999999486,
+          "hours": 4.638,
+          "period_error": 0.00046,
+          "epoch_error": 0.0014,
+          "reference": "<a refstr=BARROS_ET_AL__2017 href=https://ui.adsabs.harvard.edu/abs/2017A&A...608A..25B/abstract target=ref>Barros et al. 2017</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 56815340,
+          "sector": 46,
+          "cadence_seconds": 120,
+          "product": "tess2021336043614-s0046-0000000056815340-0217-s_lc.fits"
+        },
+        {
+          "tic": 56815340,
+          "sector": 91,
+          "cadence_seconds": 120,
+          "product": "tess2025099153000-s0091-0000000056815340-0288-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HIP 9618",
+      "tic": 306263608,
+      "tmag": 8.5725,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-201",
+      "tic": 350618622,
+      "tmag": 8.5822,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 73583",
+      "tic": 101011575,
+      "tmag": 8.5925,
+      "companions": [
+        {
+          "name": "HD 73583 b",
+          "period": 6.398042,
+          "epoch": 1517.6901300000027,
+          "hours": 2.143,
+          "period_error": 6.7e-06,
+          "epoch_error": 0.00059,
+          "reference": "<a refstr=BARRAGAN_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022MNRAS.514.1606B/abstract target=ref>Barrag&aacute;n et al. 2022</a>"
+        },
+        {
+          "name": "HD 73583 c",
+          "period": 18.87974,
+          "epoch": 2232.1682000001892,
+          "hours": 3.67,
+          "period_error": 0.00086,
+          "epoch_error": 0.0024,
+          "reference": "<a refstr=BARRAGAN_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022MNRAS.514.1606B/abstract target=ref>Barrag&aacute;n et al. 2022</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 101011575,
+          "sector": 8,
+          "cadence_seconds": 120,
+          "product": "tess2019032160000-s0008-0000000101011575-0136-s_lc.fits"
+        },
+        {
+          "tic": 101011575,
+          "sector": 34,
+          "cadence_seconds": 120,
+          "product": "tess2021014023720-s0034-0000000101011575-0204-s_lc.fits"
+        },
+        {
+          "tic": 101011575,
+          "sector": 61,
+          "cadence_seconds": 120,
+          "product": "tess2023018032328-s0061-0000000101011575-0250-s_lc.fits"
+        },
+        {
+          "tic": 101011575,
+          "sector": 88,
+          "cadence_seconds": 120,
+          "product": "tess2025014115807-s0088-0000000101011575-0285-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "HD 93963 A",
+      "tic": 368435330,
+      "tmag": 8.6259,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 109833",
+      "tic": 360630575,
+      "tmag": 8.7215,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 23472",
+      "tic": 425997655,
+      "tmag": 8.7513,
+      "companions": [
+        {
+          "name": "HD 23472 b",
+          "period": 17.667087,
+          "epoch": 1360.6641000001691,
+          "hours": 2.67,
+          "period_error": 4.2e-05,
+          "epoch_error": 0.0012,
+          "reference": "<a refstr=BARROS_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...665A.154B/abstract target=ref>Barros et al. 2022</a>"
+        },
+        {
+          "name": "HD 23472 c",
+          "period": 29.79749,
+          "epoch": 1370.1036999998614,
+          "hours": 2.94,
+          "period_error": 0.00014,
+          "epoch_error": 0.0019,
+          "reference": "<a refstr=BARROS_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...665A.154B/abstract target=ref>Barros et al. 2022</a>"
+        },
+        {
+          "name": "HD 23472 d",
+          "period": 3.97664,
+          "epoch": 1357.8398000001907,
+          "hours": 1.99,
+          "period_error": 4.4e-05,
+          "epoch_error": 0.0062,
+          "reference": "<a refstr=BARROS_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...665A.154B/abstract target=ref>Barros et al. 2022</a>"
+        },
+        {
+          "name": "HD 23472 e",
+          "period": 7.90754,
+          "epoch": 1354.5658999998122,
+          "hours": 2.48,
+          "period_error": 0.00011,
+          "epoch_error": 0.0066,
+          "reference": "<a refstr=BARROS_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...665A.154B/abstract target=ref>Barros et al. 2022</a>"
+        },
+        {
+          "name": "HD 23472 f",
+          "period": 12.1621839,
+          "epoch": 1360.0753999999724,
+          "hours": 2.82,
+          "period_error": 0.00012,
+          "epoch_error": 0.0078,
+          "reference": "<a refstr=BARROS_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022A&A...665A.154B/abstract target=ref>Barros et al. 2022</a>"
+        }
+      ],
+      "status": "selected",
+      "available": [
+        {
+          "tic": 425997655,
+          "sector": 1,
+          "cadence_seconds": 120,
+          "product": "tess2018206045859-s0001-0000000425997655-0120-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 2,
+          "cadence_seconds": 120,
+          "product": "tess2018234235059-s0002-0000000425997655-0121-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 3,
+          "cadence_seconds": 120,
+          "product": "tess2018263035959-s0003-0000000425997655-0123-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 4,
+          "cadence_seconds": 120,
+          "product": "tess2018292075959-s0004-0000000425997655-0124-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 11,
+          "cadence_seconds": 120,
+          "product": "tess2019112060037-s0011-0000000425997655-0143-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 29,
+          "cadence_seconds": 120,
+          "product": "tess2020238165205-s0029-0000000425997655-0193-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 30,
+          "cadence_seconds": 120,
+          "product": "tess2020266004630-s0030-0000000425997655-0195-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 31,
+          "cadence_seconds": 120,
+          "product": "tess2020294194027-s0031-0000000425997655-0198-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 34,
+          "cadence_seconds": 120,
+          "product": "tess2021014023720-s0034-0000000425997655-0204-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 64,
+          "cadence_seconds": 120,
+          "product": "tess2023096110322-s0064-0000000425997655-0257-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 68,
+          "cadence_seconds": 120,
+          "product": "tess2023209231226-s0068-0000000425997655-0262-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 69,
+          "cadence_seconds": 120,
+          "product": "tess2023237165326-s0069-0000000425997655-0264-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 95,
+          "cadence_seconds": 120,
+          "product": "tess2025206162959-s0095-0000000425997655-0292-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 96,
+          "cadence_seconds": 120,
+          "product": "tess2025232030459-s0096-0000000425997655-0293-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 97,
+          "cadence_seconds": 120,
+          "product": "tess2025258001959-s0097-0000000425997655-0294-s_lc.fits"
+        }
+      ],
+      "training_specs": [
+        {
+          "tic": 425997655,
+          "sector": 1,
+          "cadence_seconds": 120,
+          "product": "tess2018206045859-s0001-0000000425997655-0120-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 2,
+          "cadence_seconds": 120,
+          "product": "tess2018234235059-s0002-0000000425997655-0121-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 3,
+          "cadence_seconds": 120,
+          "product": "tess2018263035959-s0003-0000000425997655-0123-s_lc.fits"
+        }
+      ],
+      "reserved_specs": [
+        {
+          "tic": 425997655,
+          "sector": 4,
+          "cadence_seconds": 120,
+          "product": "tess2018292075959-s0004-0000000425997655-0124-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 11,
+          "cadence_seconds": 120,
+          "product": "tess2019112060037-s0011-0000000425997655-0143-s_lc.fits"
+        },
+        {
+          "tic": 425997655,
+          "sector": 29,
+          "cadence_seconds": 120,
+          "product": "tess2020238165205-s0029-0000000425997655-0193-s_lc.fits"
+        }
+      ],
+      "training_headers": [
+        {
+          "crowdsap": 0.99397677,
+          "sha256": "82d8da24bfab8036dea1f87e8a91a16a0645ec0951fb5920a2839e0717d6fd0f"
+        },
+        {
+          "crowdsap": 0.99311107,
+          "sha256": "4a747fa5b139eb5e500c6c5d43fd8a9502bf0d60b196980a34171c3c947a7d82"
+        },
+        {
+          "crowdsap": 0.99296439,
+          "sha256": "6d9bcdeace6733f45341b64c7f3eead6adf68b2c291edfaabb57a938d940f975"
+        }
+      ]
+    },
+    {
+      "host": "TOI-469",
+      "tic": 33692729,
+      "tmag": 8.7615,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1408",
+      "tic": 364186197,
+      "tmag": 8.82374,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 15906",
+      "tic": 4646810,
+      "tmag": 8.8723,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 28109",
+      "tic": 29781292,
+      "tmag": 8.9387,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HIP 113103",
+      "tic": 121490076,
+      "tmag": 8.9988,
+      "companions": [
+        {
+          "name": "HIP 113103 b",
+          "period": 7.610303,
+          "epoch": 1325.5965999998152,
+          "hours": 2.1384,
+          "period_error": 1.8e-05,
+          "epoch_error": 0.0033,
+          "reference": "<a refstr=LOWSON_ET_AL_2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.1146L/abstract target=ref>Lowson et al. 2024</a>"
+        },
+        {
+          "name": "HIP 113103 c",
+          "period": 14.245648,
+          "epoch": 1337.0559000000358,
+          "hours": 4.2336,
+          "period_error": 1.9e-05,
+          "epoch_error": 0.0019,
+          "reference": "<a refstr=LOWSON_ET_AL_2024 href=https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.1146L/abstract target=ref>Lowson et al. 2024</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 121490076,
+          "sector": 28,
+          "cadence_seconds": 120,
+          "product": "tess2020212050318-s0028-0000000121490076-0190-s_lc.fits"
+        },
+        {
+          "tic": 121490076,
+          "sector": 95,
+          "cadence_seconds": 120,
+          "product": "tess2025206162959-s0095-0000000121490076-0292-s_lc.fits"
+        },
+        {
+          "tic": 121490076,
+          "sector": 96,
+          "cadence_seconds": 120,
+          "product": "tess2025232030459-s0096-0000000121490076-0293-s_lc.fits"
+        },
+        {
+          "tic": 121490076,
+          "sector": 106,
+          "cadence_seconds": 120,
+          "product": "tess2026192185000-s0106-0000000121490076-0308-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-4495",
+      "tic": 120826158,
+      "tmag": 9.00568,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-261",
+      "tic": 63898957,
+      "tmag": 9.03971,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-6729",
+      "tic": 426032475,
+      "tmag": 9.0529,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-37",
+      "tic": 164652245,
+      "tmag": 9.0638,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 224018",
+      "tic": 248608315,
+      "tmag": 9.08781,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HD 148797",
+      "tic": 221567884,
+      "tmag": 9.0886,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-286",
+      "tic": 150030205,
+      "tmag": 9.1059,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-880",
+      "tic": 34077285,
+      "tmag": 9.2563,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1836",
+      "tic": 207468071,
+      "tmag": 9.29416,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-815",
+      "tic": 102840239,
+      "tmag": 9.36,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "HIP 8152",
+      "tic": 164767175,
+      "tmag": 9.45661,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1670",
+      "tic": 441739020,
+      "tmag": 9.4682,
+      "companions": [
+        {
+          "name": "TOI-1670 b",
+          "period": 10.98462,
+          "epoch": 1721.942300000228,
+          "hours": 2.8,
+          "period_error": 0.00051,
+          "epoch_error": 0.0071,
+          "reference": "<a refstr=TRAN_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022AJ....163..225T/abstract target=ref>Tran et al. 2022</a>"
+        },
+        {
+          "name": "TOI-1670 c",
+          "period": 40.74976,
+          "epoch": 1750.8828599997796,
+          "hours": 5.4,
+          "period_error": 0.00021,
+          "epoch_error": 0.00085,
+          "reference": "<a refstr=TRAN_ET_AL_2022 href=https://ui.adsabs.harvard.edu/abs/2022AJ....163..225T/abstract target=ref>Tran et al. 2022</a>"
+        }
+      ],
+      "status": "selected",
+      "available": [
+        {
+          "tic": 441739020,
+          "sector": 15,
+          "cadence_seconds": 120,
+          "product": "tess2019226182529-s0015-0000000441739020-0151-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 16,
+          "cadence_seconds": 120,
+          "product": "tess2019253231442-s0016-0000000441739020-0152-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 18,
+          "cadence_seconds": 120,
+          "product": "tess2019306063752-s0018-0000000441739020-0162-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 19,
+          "cadence_seconds": 120,
+          "product": "tess2019331140908-s0019-0000000441739020-0164-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 20,
+          "cadence_seconds": 120,
+          "product": "tess2019357164649-s0020-0000000441739020-0165-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 21,
+          "cadence_seconds": 120,
+          "product": "tess2020020091053-s0021-0000000441739020-0167-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 22,
+          "cadence_seconds": 120,
+          "product": "tess2020049080258-s0022-0000000441739020-0174-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 23,
+          "cadence_seconds": 120,
+          "product": "tess2020078014623-s0023-0000000441739020-0177-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 24,
+          "cadence_seconds": 120,
+          "product": "tess2020106103520-s0024-0000000441739020-0180-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 25,
+          "cadence_seconds": 120,
+          "product": "tess2020133194932-s0025-0000000441739020-0182-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 26,
+          "cadence_seconds": 120,
+          "product": "tess2020160202036-s0026-0000000441739020-0188-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 40,
+          "cadence_seconds": 120,
+          "product": "tess2021175071901-s0040-0000000441739020-0211-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 41,
+          "cadence_seconds": 120,
+          "product": "tess2021204101404-s0041-0000000441739020-0212-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 47,
+          "cadence_seconds": 120,
+          "product": "tess2021364111932-s0047-0000000441739020-0218-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 48,
+          "cadence_seconds": 120,
+          "product": "tess2022027120115-s0048-0000000441739020-0219-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 49,
+          "cadence_seconds": 120,
+          "product": "tess2022057073128-s0049-0000000441739020-0221-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 50,
+          "cadence_seconds": 120,
+          "product": "tess2022085151738-s0050-0000000441739020-0222-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 51,
+          "cadence_seconds": 120,
+          "product": "tess2022112184951-s0051-0000000441739020-0223-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 52,
+          "cadence_seconds": 120,
+          "product": "tess2022138205153-s0052-0000000441739020-0224-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 53,
+          "cadence_seconds": 120,
+          "product": "tess2022164095748-s0053-0000000441739020-0226-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 55,
+          "cadence_seconds": 120,
+          "product": "tess2022217014003-s0055-0000000441739020-0242-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 56,
+          "cadence_seconds": 120,
+          "product": "tess2022244194134-s0056-0000000441739020-0243-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 57,
+          "cadence_seconds": 120,
+          "product": "tess2022273165103-s0057-0000000441739020-0245-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 58,
+          "cadence_seconds": 120,
+          "product": "tess2022302161335-s0058-0000000441739020-0247-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 59,
+          "cadence_seconds": 120,
+          "product": "tess2022330142927-s0059-0000000441739020-0248-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 60,
+          "cadence_seconds": 120,
+          "product": "tess2022357055054-s0060-0000000441739020-0249-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 73,
+          "cadence_seconds": 120,
+          "product": "tess2023341045131-s0073-0000000441739020-0268-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 74,
+          "cadence_seconds": 120,
+          "product": "tess2024003055635-s0074-0000000441739020-0269-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 75,
+          "cadence_seconds": 120,
+          "product": "tess2024030031500-s0075-0000000441739020-0270-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 76,
+          "cadence_seconds": 120,
+          "product": "tess2024058030222-s0076-0000000441739020-0271-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 77,
+          "cadence_seconds": 120,
+          "product": "tess2024085201119-s0077-0000000441739020-0272-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 78,
+          "cadence_seconds": 120,
+          "product": "tess2024114025118-s0078-0000000441739020-0273-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 79,
+          "cadence_seconds": 120,
+          "product": "tess2024142205832-s0079-0000000441739020-0274-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 80,
+          "cadence_seconds": 120,
+          "product": "tess2024170053053-s0080-0000000441739020-0275-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 81,
+          "cadence_seconds": 120,
+          "product": "tess2024196212429-s0081-0000000441739020-0276-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 82,
+          "cadence_seconds": 120,
+          "product": "tess2024223182411-s0082-0000000441739020-0278-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 83,
+          "cadence_seconds": 120,
+          "product": "tess2024249191853-s0083-0000000441739020-0280-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 84,
+          "cadence_seconds": 120,
+          "product": "tess2024274222008-s0084-0000000441739020-0281-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 85,
+          "cadence_seconds": 120,
+          "product": "tess2024300212641-s0085-0000000441739020-0282-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 86,
+          "cadence_seconds": 120,
+          "product": "tess2024326142117-s0086-0000000441739020-0283-s_lc.fits"
+        }
+      ],
+      "training_specs": [
+        {
+          "tic": 441739020,
+          "sector": 15,
+          "cadence_seconds": 120,
+          "product": "tess2019226182529-s0015-0000000441739020-0151-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 16,
+          "cadence_seconds": 120,
+          "product": "tess2019253231442-s0016-0000000441739020-0152-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 18,
+          "cadence_seconds": 120,
+          "product": "tess2019306063752-s0018-0000000441739020-0162-s_lc.fits"
+        }
+      ],
+      "reserved_specs": [
+        {
+          "tic": 441739020,
+          "sector": 19,
+          "cadence_seconds": 120,
+          "product": "tess2019331140908-s0019-0000000441739020-0164-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 20,
+          "cadence_seconds": 120,
+          "product": "tess2019357164649-s0020-0000000441739020-0165-s_lc.fits"
+        },
+        {
+          "tic": 441739020,
+          "sector": 21,
+          "cadence_seconds": 120,
+          "product": "tess2020020091053-s0021-0000000441739020-0167-s_lc.fits"
+        }
+      ],
+      "training_headers": [
+        {
+          "crowdsap": 0.9697777,
+          "sha256": "4b151470717b9899626975b743f5f7e5fa8f039994669b11571df0d5c6c21dd4"
+        },
+        {
+          "crowdsap": 0.96627969,
+          "sha256": "226533b88c2635613cfbeaf2b0f144578d4268362db21f3ef1d76551eb8e26ec"
+        },
+        {
+          "crowdsap": 0.9701212,
+          "sha256": "d62f8f82f31b0fc7ae1815043886b3e6b4e3fcf7f32bf93c249b79d0aa38869f"
+        }
+      ]
+    },
+    {
+      "host": "V1298 Tau",
+      "tic": 15756231,
+      "tmag": 9.4901,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-68",
+      "tic": 417676622,
+      "tmag": 9.50898,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-5126",
+      "tic": 27064468,
+      "tmag": 9.56225,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-5398",
+      "tic": 8260536,
+      "tmag": 9.58055,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-5788",
+      "tic": 42883782,
+      "tmag": 9.6069,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-1869",
+      "tic": 63368895,
+      "tmag": 9.6523,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-233",
+      "tic": 428820090,
+      "tmag": 9.8125,
+      "companions": [
+        {
+          "name": "K2-233 b",
+          "period": 2.467583,
+          "epoch": 991.6896999999881,
+          "hours": 1.882,
+          "period_error": 6.7e-05,
+          "epoch_error": 0.0013,
+          "reference": "<a refstr=BARRAG_AMP_AACUTE_N_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3458B/abstract target=ref>Barrag&aacute;n et al. 2023</a>"
+        },
+        {
+          "name": "K2-233 c",
+          "period": 7.06024,
+          "epoch": 586.8620000001974,
+          "hours": 2.687,
+          "period_error": 0.00044,
+          "epoch_error": 0.028,
+          "reference": "<a refstr=BARRAG_AMP_AACUTE_N_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3458B/abstract target=ref>Barrag&aacute;n et al. 2023</a>"
+        },
+        {
+          "name": "K2-233 d",
+          "period": 24.3681,
+          "epoch": 1005.5802000002004,
+          "hours": 3.791,
+          "period_error": 0.0014,
+          "epoch_error": 0.0016,
+          "reference": "<a refstr=BARRAG_AMP_AACUTE_N_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023MNRAS.522.3458B/abstract target=ref>Barrag&aacute;n et al. 2023</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 428820090,
+          "sector": 91,
+          "cadence_seconds": 120,
+          "product": "tess2025099153000-s0091-0000000428820090-0288-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-786",
+      "tic": 375059587,
+      "tmag": 9.8192,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-238",
+      "tic": 9006668,
+      "tmag": 9.926601,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-50",
+      "tic": 298896336,
+      "tmag": 9.9997,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-141",
+      "tic": 301235044,
+      "tmag": 10.0298,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-5624",
+      "tic": 53498154,
+      "tmag": 10.0326,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "WASP-84",
+      "tic": 350293646,
+      "tmag": 10.0471,
+      "companions": [
+        {
+          "name": "WASP-84 b",
+          "period": 8.52349648,
+          "epoch": 956.7119399998337,
+          "hours": 2.76,
+          "period_error": 6e-07,
+          "epoch_error": 0.00011,
+          "reference": "<a refstr=MACIEJEWSKI_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023MNRAS.525L..43M/abstract target=ref>Maciejewski et al. 2023</a>"
+        },
+        {
+          "name": "WASP-84 c",
+          "period": 1.4468849,
+          "epoch": 952.4542999998666,
+          "hours": 1.111,
+          "period_error": 2.2e-06,
+          "epoch_error": 0.0031,
+          "reference": "<a refstr=MACIEJEWSKI_ET_AL_2023 href=https://ui.adsabs.harvard.edu/abs/2023MNRAS.525L..43M/abstract target=ref>Maciejewski et al. 2023</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 350293646,
+          "sector": 34,
+          "cadence_seconds": 120,
+          "product": "tess2021014023720-s0034-0000000350293646-0204-s_lc.fits"
+        },
+        {
+          "tic": 350293646,
+          "sector": 61,
+          "cadence_seconds": 120,
+          "product": "tess2023018032328-s0061-0000000350293646-0250-s_lc.fits"
+        },
+        {
+          "tic": 350293646,
+          "sector": 88,
+          "cadence_seconds": 120,
+          "product": "tess2025014115807-s0088-0000000350293646-0285-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-2322",
+      "tic": 300812741,
+      "tmag": 10.0534,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-126",
+      "tic": 159046962,
+      "tmag": 10.1076,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1533",
+      "tic": 345143460,
+      "tmag": 10.1128,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-136",
+      "tic": 18310799,
+      "tmag": 10.1192,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1422",
+      "tic": 333473672,
+      "tmag": 10.1308,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1453",
+      "tic": 198390247,
+      "tmag": 10.1426,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1839",
+      "tic": 381714186,
+      "tmag": 10.2173,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-381",
+      "tic": 164884235,
+      "tmag": 10.2174,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-229",
+      "tic": 98720809,
+      "tmag": 10.2496,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-25",
+      "tic": 120960812,
+      "tmag": 10.2768,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-1438",
+      "tic": 229650439,
+      "tmag": 10.3237,
+      "companions": [
+        {
+          "name": "TOI-1438 b",
+          "period": 5.13967,
+          "epoch": 1683.625599999912,
+          "hours": 1.04,
+          "period_error": 3e-06,
+          "epoch_error": 0.0007,
+          "reference": "<a refstr=PERSSON_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...702A..69P/abstract target=ref>Persson et al. 2025</a>"
+        },
+        {
+          "name": "TOI-1438 c",
+          "period": 9.428089,
+          "epoch": 1689.9136000000872,
+          "hours": 1.67,
+          "period_error": 1e-06,
+          "epoch_error": 0.0014,
+          "reference": "<a refstr=PERSSON_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025A&A...702A..69P/abstract target=ref>Persson et al. 2025</a>"
+        }
+      ],
+      "status": "selected",
+      "available": [
+        {
+          "tic": 229650439,
+          "sector": 14,
+          "cadence_seconds": 120,
+          "product": "tess2019198215352-s0014-0000000229650439-0150-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 15,
+          "cadence_seconds": 120,
+          "product": "tess2019226182529-s0015-0000000229650439-0151-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 16,
+          "cadence_seconds": 120,
+          "product": "tess2019253231442-s0016-0000000229650439-0152-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 17,
+          "cadence_seconds": 120,
+          "product": "tess2019279210107-s0017-0000000229650439-0161-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 18,
+          "cadence_seconds": 120,
+          "product": "tess2019306063752-s0018-0000000229650439-0162-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 19,
+          "cadence_seconds": 120,
+          "product": "tess2019331140908-s0019-0000000229650439-0164-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 20,
+          "cadence_seconds": 120,
+          "product": "tess2019357164649-s0020-0000000229650439-0165-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 21,
+          "cadence_seconds": 120,
+          "product": "tess2020020091053-s0021-0000000229650439-0167-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 23,
+          "cadence_seconds": 120,
+          "product": "tess2020078014623-s0023-0000000229650439-0177-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 24,
+          "cadence_seconds": 120,
+          "product": "tess2020106103520-s0024-0000000229650439-0180-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 25,
+          "cadence_seconds": 120,
+          "product": "tess2020133194932-s0025-0000000229650439-0182-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 26,
+          "cadence_seconds": 120,
+          "product": "tess2020160202036-s0026-0000000229650439-0188-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 40,
+          "cadence_seconds": 120,
+          "product": "tess2021175071901-s0040-0000000229650439-0211-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 41,
+          "cadence_seconds": 120,
+          "product": "tess2021204101404-s0041-0000000229650439-0212-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 47,
+          "cadence_seconds": 120,
+          "product": "tess2021364111932-s0047-0000000229650439-0218-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 48,
+          "cadence_seconds": 120,
+          "product": "tess2022027120115-s0048-0000000229650439-0219-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 49,
+          "cadence_seconds": 120,
+          "product": "tess2022057073128-s0049-0000000229650439-0221-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 50,
+          "cadence_seconds": 120,
+          "product": "tess2022085151738-s0050-0000000229650439-0222-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 51,
+          "cadence_seconds": 120,
+          "product": "tess2022112184951-s0051-0000000229650439-0223-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 53,
+          "cadence_seconds": 120,
+          "product": "tess2022164095748-s0053-0000000229650439-0226-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 54,
+          "cadence_seconds": 120,
+          "product": "tess2022190063128-s0054-0000000229650439-0227-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 55,
+          "cadence_seconds": 120,
+          "product": "tess2022217014003-s0055-0000000229650439-0242-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 56,
+          "cadence_seconds": 120,
+          "product": "tess2022244194134-s0056-0000000229650439-0243-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 57,
+          "cadence_seconds": 120,
+          "product": "tess2022273165103-s0057-0000000229650439-0245-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 58,
+          "cadence_seconds": 120,
+          "product": "tess2022302161335-s0058-0000000229650439-0247-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 60,
+          "cadence_seconds": 120,
+          "product": "tess2022357055054-s0060-0000000229650439-0249-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 73,
+          "cadence_seconds": 120,
+          "product": "tess2023341045131-s0073-0000000229650439-0268-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 74,
+          "cadence_seconds": 120,
+          "product": "tess2024003055635-s0074-0000000229650439-0269-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 75,
+          "cadence_seconds": 120,
+          "product": "tess2024030031500-s0075-0000000229650439-0270-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 76,
+          "cadence_seconds": 120,
+          "product": "tess2024058030222-s0076-0000000229650439-0271-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 78,
+          "cadence_seconds": 120,
+          "product": "tess2024114025118-s0078-0000000229650439-0273-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 79,
+          "cadence_seconds": 120,
+          "product": "tess2024142205832-s0079-0000000229650439-0274-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 80,
+          "cadence_seconds": 120,
+          "product": "tess2024170053053-s0080-0000000229650439-0275-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 81,
+          "cadence_seconds": 120,
+          "product": "tess2024196212429-s0081-0000000229650439-0276-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 83,
+          "cadence_seconds": 120,
+          "product": "tess2024249191853-s0083-0000000229650439-0280-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 84,
+          "cadence_seconds": 120,
+          "product": "tess2024274222008-s0084-0000000229650439-0281-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 85,
+          "cadence_seconds": 120,
+          "product": "tess2024300212641-s0085-0000000229650439-0282-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 86,
+          "cadence_seconds": 120,
+          "product": "tess2024326142117-s0086-0000000229650439-0283-s_lc.fits"
+        }
+      ],
+      "training_specs": [
+        {
+          "tic": 229650439,
+          "sector": 14,
+          "cadence_seconds": 120,
+          "product": "tess2019198215352-s0014-0000000229650439-0150-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 15,
+          "cadence_seconds": 120,
+          "product": "tess2019226182529-s0015-0000000229650439-0151-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 16,
+          "cadence_seconds": 120,
+          "product": "tess2019253231442-s0016-0000000229650439-0152-s_lc.fits"
+        }
+      ],
+      "reserved_specs": [
+        {
+          "tic": 229650439,
+          "sector": 17,
+          "cadence_seconds": 120,
+          "product": "tess2019279210107-s0017-0000000229650439-0161-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 18,
+          "cadence_seconds": 120,
+          "product": "tess2019306063752-s0018-0000000229650439-0162-s_lc.fits"
+        },
+        {
+          "tic": 229650439,
+          "sector": 19,
+          "cadence_seconds": 120,
+          "product": "tess2019331140908-s0019-0000000229650439-0164-s_lc.fits"
+        }
+      ],
+      "training_headers": [
+        {
+          "crowdsap": 0.95295644,
+          "sha256": "befcba242979bf08da4f57e90db8e419af8879d0fd43959e6c5523f891a45b52"
+        },
+        {
+          "crowdsap": 0.93114287,
+          "sha256": "53bf3eca2f157f6a99dc28647a4177c88e974fef15fdbf5269562b9d062b0c43"
+        },
+        {
+          "crowdsap": 0.94451952,
+          "sha256": "88fdce7ee2f9a54563e875c42f6767566719b2e33a9e98c937705a36ea9bb0ac"
+        }
+      ]
+    },
+    {
+      "host": "LHS 1903",
+      "tic": 318022259,
+      "tmag": 10.3595,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-6109",
+      "tic": 384984325,
+      "tmag": 10.3622,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-24",
+      "tic": 68048686,
+      "tmag": 10.371,
+      "companions": [
+        {
+          "name": "K2-24 b",
+          "period": 20.8851,
+          "epoch": -94.20520000020042,
+          "hours": 5.48,
+          "period_error": 0.0003,
+          "epoch_error": 0.0007,
+          "reference": "<a refstr=PETIGURA_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJ...818...36P/abstract target=ref>Petigura et al. 2016</a>"
+        },
+        {
+          "name": "K2-24 c",
+          "period": 42.3633,
+          "epoch": -84.37490000016987,
+          "hours": 6.47,
+          "period_error": 0.0006,
+          "epoch_error": 0.0004,
+          "reference": "<a refstr=PETIGURA_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJ...818...36P/abstract target=ref>Petigura et al. 2016</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 68048686,
+          "sector": 91,
+          "cadence_seconds": 120,
+          "product": "tess2025099153000-s0091-0000000068048686-0288-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "K2-243",
+      "tic": 96199085,
+      "tmag": 10.3748,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-2345",
+      "tic": 91555165,
+      "tmag": 10.3759,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-290",
+      "tic": 70803960,
+      "tmag": 10.3985,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "LHS 1678",
+      "tic": 77156829,
+      "tmag": 10.4276,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-198",
+      "tic": 135043332,
+      "tmag": 10.4556,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-10",
+      "tic": 377780790,
+      "tmag": 10.4767,
+      "companions": [
+        {
+          "name": "Kepler-10 b",
+          "period": 0.8374907,
+          "epoch": -1965.913129999768,
+          "hours": 1.811,
+          "period_error": 2e-07,
+          "epoch_error": 0.00018,
+          "reference": "<a refstr=DUMUSQUE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...789..154D/abstract target=ref> Dumusque et al. 2014</a>"
+        },
+        {
+          "name": "Kepler-10 c",
+          "period": 45.294301,
+          "epoch": -1937.733519999776,
+          "hours": 6.898,
+          "period_error": 4.8e-05,
+          "epoch_error": 0.00081,
+          "reference": "<a refstr=DUMUSQUE_ET_AL__2014 href=https://ui.adsabs.harvard.edu/abs/2014ApJ...789..154D/abstract target=ref> Dumusque et al. 2014</a>"
+        }
+      ],
+      "status": "selected",
+      "available": [
+        {
+          "tic": 377780790,
+          "sector": 14,
+          "cadence_seconds": 120,
+          "product": "tess2019198215352-s0014-0000000377780790-0150-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 40,
+          "cadence_seconds": 120,
+          "product": "tess2021175071901-s0040-0000000377780790-0211-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 41,
+          "cadence_seconds": 120,
+          "product": "tess2021204101404-s0041-0000000377780790-0212-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 53,
+          "cadence_seconds": 120,
+          "product": "tess2022164095748-s0053-0000000377780790-0226-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 54,
+          "cadence_seconds": 120,
+          "product": "tess2022190063128-s0054-0000000377780790-0227-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 55,
+          "cadence_seconds": 120,
+          "product": "tess2022217014003-s0055-0000000377780790-0242-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 74,
+          "cadence_seconds": 120,
+          "product": "tess2024003055635-s0074-0000000377780790-0269-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 75,
+          "cadence_seconds": 120,
+          "product": "tess2024030031500-s0075-0000000377780790-0270-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 80,
+          "cadence_seconds": 120,
+          "product": "tess2024170053053-s0080-0000000377780790-0275-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 81,
+          "cadence_seconds": 120,
+          "product": "tess2024196212429-s0081-0000000377780790-0276-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 82,
+          "cadence_seconds": 120,
+          "product": "tess2024223182411-s0082-0000000377780790-0278-s_lc.fits"
+        }
+      ],
+      "training_specs": [
+        {
+          "tic": 377780790,
+          "sector": 40,
+          "cadence_seconds": 120,
+          "product": "tess2021175071901-s0040-0000000377780790-0211-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 41,
+          "cadence_seconds": 120,
+          "product": "tess2021204101404-s0041-0000000377780790-0212-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 53,
+          "cadence_seconds": 120,
+          "product": "tess2022164095748-s0053-0000000377780790-0226-s_lc.fits"
+        }
+      ],
+      "reserved_specs": [
+        {
+          "tic": 377780790,
+          "sector": 54,
+          "cadence_seconds": 120,
+          "product": "tess2022190063128-s0054-0000000377780790-0227-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 55,
+          "cadence_seconds": 120,
+          "product": "tess2022217014003-s0055-0000000377780790-0242-s_lc.fits"
+        },
+        {
+          "tic": 377780790,
+          "sector": 74,
+          "cadence_seconds": 120,
+          "product": "tess2024003055635-s0074-0000000377780790-0269-s_lc.fits"
+        }
+      ],
+      "training_headers": [
+        {
+          "crowdsap": 0.9780488,
+          "sha256": "78755565f3bc71ba211e2d9672f4216546778ba29d573b854b45984df555ad23"
+        },
+        {
+          "crowdsap": 0.98126954,
+          "sha256": "13aea032e09bc6b11f3817c28fe4fd4e6b0fba31d42e980733092b1af2b8f1e4"
+        },
+        {
+          "crowdsap": 0.9859761,
+          "sha256": "c46ab390f4015adf3f8adc3f17b41496ea458df243151fe9ec41584291735099"
+        }
+      ]
+    },
+    {
+      "host": "K2-190",
+      "tic": 392469577,
+      "tmag": 10.4878,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-3",
+      "tic": 173103335,
+      "tmag": 10.5459,
+      "companions": [
+        {
+          "name": "K2-3 b",
+          "period": 10.05443,
+          "epoch": -186.58220000006258,
+          "hours": 2.52,
+          "period_error": 0.00026,
+          "epoch_error": 0.0012,
+          "reference": "<a refstr=CROSSFIELD_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract target=ref>Crossfield et al. 2016</a>"
+        },
+        {
+          "name": "K2-3 c",
+          "period": 24.64354,
+          "epoch": -187.71879999991506,
+          "hours": 3.633,
+          "period_error": 0.00117,
+          "epoch_error": 0.0022,
+          "reference": "<a refstr=SINUKOFF_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJ...827...78S/abstract target=ref>Sinukoff et al. 2016</a>"
+        },
+        {
+          "name": "K2-3 d",
+          "period": 44.55612,
+          "epoch": 450.01370000001043,
+          "hours": 4.17,
+          "period_error": 0.00021,
+          "epoch_error": 0.0043,
+          "reference": "<a refstr=FUKUI_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016AJ....152..171F/abstract target=ref>Fukui et al. 2016</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 173103335,
+          "sector": 45,
+          "cadence_seconds": 120,
+          "product": "tess2021310001228-s0045-0000000173103335-0216-s_lc.fits"
+        },
+        {
+          "tic": 173103335,
+          "sector": 46,
+          "cadence_seconds": 120,
+          "product": "tess2021336043614-s0046-0000000173103335-0217-s_lc.fits"
+        },
+        {
+          "tic": 173103335,
+          "sector": 72,
+          "cadence_seconds": 120,
+          "product": "tess2023315124025-s0072-0000000173103335-0267-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "TOI-1472",
+      "tic": 306955329,
+      "tmag": 10.5508,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "LTT 3780",
+      "tic": 36724087,
+      "tmag": 10.5848,
+      "companions": [
+        {
+          "name": "LTT 3780 b",
+          "period": 0.768377,
+          "epoch": 1543.9128100001253,
+          "hours": 0.818,
+          "period_error": 1.4e-06,
+          "epoch_error": 0.00052,
+          "reference": "<a refstr=NOWAK_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020A&A...642A.173N/abstract target=ref>Nowak et al. 2020</a>"
+        },
+        {
+          "name": "LTT 3780 c",
+          "period": 12.252131,
+          "epoch": 1546.8492000000551,
+          "hours": 1.79,
+          "period_error": 7.2e-05,
+          "epoch_error": 0.0017,
+          "reference": "<a refstr=NOWAK_ET_AL__2020 href=https://ui.adsabs.harvard.edu/abs/2020A&A...642A.173N/abstract target=ref>Nowak et al. 2020</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 36724087,
+          "sector": 9,
+          "cadence_seconds": 120,
+          "product": "tess2019058134432-s0009-0000000036724087-0139-s_lc.fits"
+        },
+        {
+          "tic": 36724087,
+          "sector": 35,
+          "cadence_seconds": 120,
+          "product": "tess2021039152502-s0035-0000000036724087-0205-s_lc.fits"
+        },
+        {
+          "tic": 36724087,
+          "sector": 62,
+          "cadence_seconds": 120,
+          "product": "tess2023043185947-s0062-0000000036724087-0254-s_lc.fits"
+        },
+        {
+          "tic": 36724087,
+          "sector": 89,
+          "cadence_seconds": 120,
+          "product": "tess2025042113628-s0089-0000000036724087-0286-s_lc.fits"
+        },
+        {
+          "tic": 36724087,
+          "sector": 100,
+          "cadence_seconds": 120,
+          "product": "tess2026033082000-s0100-0000000036724087-0302-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "Kepler-65",
+      "tic": 121731834,
+      "tmag": 10.593,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "K2-266",
+      "tic": 374180079,
+      "tmag": 10.6269,
+      "companions": [
+        {
+          "name": "K2-266 b",
+          "period": 0.658524,
+          "epoch": 949.6746999998577,
+          "hours": 0.33336,
+          "period_error": 1.7e-05,
+          "epoch_error": 0.0032,
+          "reference": "<a refstr=RODRIGUEZ_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018AJ....156..245R/abstract target=ref>Rodriguez et al. 2018</a>"
+        },
+        {
+          "name": "K2-266 c",
+          "period": 7.814,
+          "epoch": 946.6510000000708,
+          "hours": 2.256,
+          "period_error": 0.0019,
+          "epoch_error": 0.0064,
+          "reference": "<a refstr=RODRIGUEZ_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018AJ....156..245R/abstract target=ref>Rodriguez et al. 2018</a>"
+        },
+        {
+          "name": "K2-266 d",
+          "period": 14.697,
+          "epoch": 944.8393000001088,
+          "hours": 3.408,
+          "period_error": 0.00035,
+          "epoch_error": 0.0012,
+          "reference": "<a refstr=RODRIGUEZ_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018AJ....156..245R/abstract target=ref>Rodriguez et al. 2018</a>"
+        },
+        {
+          "name": "K2-266 e",
+          "period": 19.482,
+          "epoch": 938.5410000002012,
+          "hours": 3.6648,
+          "period_error": 0.0012,
+          "epoch_error": 0.0013,
+          "reference": "<a refstr=RODRIGUEZ_ET_AL__2018 href=https://ui.adsabs.harvard.edu/abs/2018AJ....156..245R/abstract target=ref>Rodriguez et al. 2018</a>"
+        }
+      ],
+      "status": "cohort cap reached",
+      "available": [
+        {
+          "tic": 374180079,
+          "sector": 35,
+          "cadence_seconds": 120,
+          "product": "tess2021039152502-s0035-0000000374180079-0205-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 45,
+          "cadence_seconds": 120,
+          "product": "tess2021310001228-s0045-0000000374180079-0216-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 46,
+          "cadence_seconds": 120,
+          "product": "tess2021336043614-s0046-0000000374180079-0217-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 62,
+          "cadence_seconds": 120,
+          "product": "tess2023043185947-s0062-0000000374180079-0254-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 72,
+          "cadence_seconds": 120,
+          "product": "tess2023315124025-s0072-0000000374180079-0267-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 89,
+          "cadence_seconds": 120,
+          "product": "tess2025042113628-s0089-0000000374180079-0286-s_lc.fits"
+        }
+      ],
+      "training_specs": [
+        {
+          "tic": 374180079,
+          "sector": 35,
+          "cadence_seconds": 120,
+          "product": "tess2021039152502-s0035-0000000374180079-0205-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 45,
+          "cadence_seconds": 120,
+          "product": "tess2021310001228-s0045-0000000374180079-0216-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 46,
+          "cadence_seconds": 120,
+          "product": "tess2021336043614-s0046-0000000374180079-0217-s_lc.fits"
+        }
+      ],
+      "reserved_specs": [
+        {
+          "tic": 374180079,
+          "sector": 62,
+          "cadence_seconds": 120,
+          "product": "tess2023043185947-s0062-0000000374180079-0254-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 72,
+          "cadence_seconds": 120,
+          "product": "tess2023315124025-s0072-0000000374180079-0267-s_lc.fits"
+        },
+        {
+          "tic": 374180079,
+          "sector": 89,
+          "cadence_seconds": 120,
+          "product": "tess2025042113628-s0089-0000000374180079-0286-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "K2-38",
+      "tic": 12666215,
+      "tmag": 10.6554,
+      "companions": [
+        {
+          "name": "K2-38 b",
+          "period": 4.01628,
+          "epoch": -103.12470000004396,
+          "hours": 2.74,
+          "period_error": 0.00044,
+          "epoch_error": 0.0049,
+          "reference": "<a refstr=CROSSFIELD_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract target=ref>Crossfield et al. 2016</a>"
+        },
+        {
+          "name": "K2-38 c",
+          "period": 10.56098,
+          "epoch": -99.5254000001587,
+          "hours": 2.38,
+          "period_error": 0.00081,
+          "epoch_error": 0.0028,
+          "reference": "<a refstr=CROSSFIELD_ET_AL__2016 href=https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract target=ref>Crossfield et al. 2016</a>"
+        }
+      ],
+      "status": "no eligible six-sector split",
+      "available": [
+        {
+          "tic": 12666215,
+          "sector": 91,
+          "cadence_seconds": 120,
+          "product": "tess2025099153000-s0091-0000000012666215-0288-s_lc.fits"
+        }
+      ]
+    },
+    {
+      "host": "K2-352",
+      "tic": 86130229,
+      "tmag": 10.6699,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "TOI-713",
+      "tic": 167600516,
+      "tmag": 10.6925,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    },
+    {
+      "host": "Kepler-100",
+      "tic": 159654016,
+      "tmag": 10.6983,
+      "companions": [],
+      "status": "prior use or incomplete catalogue"
+    }
+  ]
+}
