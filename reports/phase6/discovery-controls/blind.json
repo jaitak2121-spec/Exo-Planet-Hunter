@@ -1,0 +1,120 @@
+{
+  "manifest_sha256": "87b48f10996c95203798dcd94e11128fef9ac24f2bfb5924476cb02640e2376c",
+  "hosts": [
+    {
+      "host": "TOI-237",
+      "training": [
+        {
+          "coverage": {
+            "sector": 2,
+            "sha256": "bf6f530212730bdc3df19f17eed7c986469ac73e01dae4e54b14da92f05392d6",
+            "retained": 17931,
+            "total": 18300,
+            "mask_flags": []
+          },
+          "midt": 1367.1009982880448,
+          "peaks": [
+            {
+              "period_days": 1.7456190731368395,
+              "epoch_btjd": 1355.5852955092073,
+              "duration_hours": 0.75,
+              "depth_fraction": 0.002608713833118845,
+              "depth_formal_error_fraction": 0.0005058021002974105,
+              "observed_events": 14,
+              "bls_power": 13.533675872972356,
+              "score": 5.157578095434809
+            },
+            {
+              "period_days": 2.0111850386165298,
+              "epoch_btjd": 1356.0540455092073,
+              "duration_hours": 0.75,
+              "depth_fraction": 0.0027544809476111832,
+              "depth_formal_error_fraction": 0.0005658309876496859,
+              "observed_events": 11,
+              "bls_power": 12.013795126391535,
+              "score": 4.868027746328594
+            },
+            {
+              "period_days": 0.5297285647796927,
+              "epoch_btjd": 1354.3165455092073,
+              "duration_hours": 1.2500000000000002,
+              "depth_fraction": 0.001002879310426542,
+              "depth_formal_error_fraction": 0.00021917952083854285,
+              "observed_events": 49,
+              "bls_power": 11.635215007262502,
+              "score": 4.575606820334763
+            }
+          ],
+          "grid_count": 11045
+        },
+        {
+          "coverage": {
+            "sector": 29,
+            "sha256": "6b2d957392ce3b3125f67407b37f2a9290d181e6c1d67ac5bd817ae5d05f3631",
+            "retained": 14332,
+            "total": 14632,
+            "mask_flags": []
+          },
+          "midt": 2098.4277287694827,
+          "peaks": [
+            {
+              "period_days": 1.7443707107192428,
+              "epoch_btjd": 2088.4481976564766,
+              "duration_hours": 1.2500000000000002,
+              "depth_fraction": 0.002101133989077872,
+              "depth_formal_error_fraction": 0.00042494630657477907,
+              "observed_events": 12,
+              "bls_power": 12.623598294371954,
+              "score": 4.944469351937124
+            },
+            {
+              "period_days": 0.6980309728271513,
+              "epoch_btjd": 2088.786739323143,
+              "duration_hours": 2.5000000000000004,
+              "depth_fraction": 0.0009328445511586918,
+              "depth_formal_error_fraction": 0.00020992904551266913,
+              "observed_events": 28,
+              "bls_power": 11.578987545192616,
+              "score": 4.443618313419116
+            },
+            {
+              "period_days": 0.5926295871846966,
+              "epoch_btjd": 2088.3856976564766,
+              "duration_hours": 0.75,
+              "depth_fraction": 0.001508487836500014,
+              "depth_formal_error_fraction": 0.0003327214496133349,
+              "observed_events": 34,
+              "bls_power": 10.850542253394309,
+              "score": 4.533785958954767
+            }
+          ],
+          "grid_count": 8625
+        }
+      ],
+      "pairs": [
+        {
+          "ranks": [
+            1,
+            1
+          ],
+          "cycles": 419,
+          "period_days": 1.7448921071590136,
+          "epoch_btjd": 1367.8046290211653,
+          "duration_hours": 1.0,
+          "smaller_score": 4.944469351937124
+        }
+      ],
+      "forecast": {
+        "ranks": [
+          1,
+          1
+        ],
+        "cycles": 419,
+        "period_days": 1.7448921071590136,
+        "epoch_btjd": 1367.8046290211653,
+        "duration_hours": 1.0,
+        "smaller_score": 4.944469351937124
+      }
+    }
+  ]
+}
