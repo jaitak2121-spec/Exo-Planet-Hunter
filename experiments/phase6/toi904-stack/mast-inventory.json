@@ -1,0 +1,162 @@
+{
+  "query": {
+    "obs_collection": "TESS",
+    "target_name": "261257684",
+    "dataproduct_type": "timeseries",
+    "dataRights": "PUBLIC"
+  },
+  "rows": [
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2020186164531-s0027-0000000261257684-0189-s",
+      "sequence_number": 27,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2020186164531-s0027-0000000261257684-0189-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2020186164531-s0027-0000000261257684-0189-a_fast",
+      "sequence_number": 27,
+      "t_exptime": 20.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2020186164531-s0027-0000000261257684-0189-a_fast-lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2021118034608-s0038-0000000261257684-0209-s",
+      "sequence_number": 38,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2021118034608-s0038-0000000261257684-0209-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0036-0000000261257684",
+      "sequence_number": 36,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0036-0000000261257684-00471_dvt.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2021146024351-s0039-0000000261257684-0210-s",
+      "sequence_number": 39,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2021146024351-s0039-0000000261257684-0210-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0039-0000000261257684",
+      "sequence_number": 39,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0039-0000000261257684-00493_dvt.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2019140104343-s0012-0000000261257684-0144-s",
+      "sequence_number": 12,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2019140104343-s0012-0000000261257684-0144-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0013-0000000261257684",
+      "sequence_number": 13,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0013-0000000261257684-00226_dvt.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2019169103026-s0013-0000000261257684-0146-s",
+      "sequence_number": 13,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2019169103026-s0013-0000000261257684-0146-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2023181235917-s0067-0000000261257684-0261-s",
+      "sequence_number": 67,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2023181235917-s0067-0000000261257684-0261-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2023153011303-s0066-0000000261257684-0260-s",
+      "sequence_number": 66,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2023153011303-s0066-0000000261257684-0260-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0069-0000000261257684",
+      "sequence_number": 69,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0069-0000000261257684-00810_dvt.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2025014115807-s0088-0000000261257684-0285-s",
+      "sequence_number": 88,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2025014115807-s0088-0000000261257684-0285-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2023018032328-s0061-0000000261257684-0250-s",
+      "sequence_number": 61,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2023018032328-s0061-0000000261257684-0250-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2023124020739-s0065-0000000261257684-0259-s",
+      "sequence_number": 65,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2023124020739-s0065-0000000261257684-0259-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0065-0000000261257684",
+      "sequence_number": 65,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0065-0000000261257684-00728_dvt.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2025154050500-s0093-0000000261257684-0290-s",
+      "sequence_number": 93,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2025154050500-s0093-0000000261257684-0290-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2025180145000-s0094-0000000261257684-0291-s",
+      "sequence_number": 94,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2025180145000-s0094-0000000261257684-0291-s_lc.fits"
+    },
+    {
+      "provenance_name": "SPOC",
+      "obs_id": "tess2018206190142-s0001-s0096-0000000261257684",
+      "sequence_number": 96,
+      "t_exptime": 120.0,
+      "dataRights": "PUBLIC",
+      "dataURL": "mast:TESS/product/tess2018206190142-s0001-s0096-0000000261257684-01071_dvt.fits"
+    }
+  ]
+}

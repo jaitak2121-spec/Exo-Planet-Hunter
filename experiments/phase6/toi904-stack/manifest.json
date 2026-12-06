@@ -1,0 +1,98 @@
+{
+  "sources": {
+    "experiments/phase6/toi904-stack/PROTOCOL.md": "31da5d50289fe5b4530ac3594c7d703401cc9c61ae097edf4ec1b00793b0e96a",
+    "experiments/phase6/toi904-stack/mast-inventory.json": "f5e934d98a1eca0d5b501653b683931fadb243ab6c512554deecb006b8892489",
+    "experiments/phase6/archival-weak-repeat/forecasts.json": "d995f46edffe09bce4d62958e8c6fa5d0278900d4a18d7f9c92894df82a5ad5f"
+  },
+  "prior_sectors": [
+    12,
+    13,
+    27,
+    38
+  ],
+  "products": [
+    {
+      "sector": 39,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2021146024351-s0039-0000000261257684-0210-s_lc.fits"
+    },
+    {
+      "sector": 61,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2023018032328-s0061-0000000261257684-0250-s_lc.fits"
+    },
+    {
+      "sector": 65,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2023124020739-s0065-0000000261257684-0259-s_lc.fits"
+    },
+    {
+      "sector": 66,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2023153011303-s0066-0000000261257684-0260-s_lc.fits"
+    },
+    {
+      "sector": 67,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2023181235917-s0067-0000000261257684-0261-s_lc.fits"
+    },
+    {
+      "sector": 88,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2025014115807-s0088-0000000261257684-0285-s_lc.fits"
+    },
+    {
+      "sector": 93,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2025154050500-s0093-0000000261257684-0290-s_lc.fits"
+    },
+    {
+      "sector": 94,
+      "tic": 261257684,
+      "cadence_seconds": 120,
+      "product": "tess2025180145000-s0094-0000000261257684-0291-s_lc.fits"
+    }
+  ],
+  "excluded_inventory": [
+    {
+      "obs_id": "tess2020186164531-s0027-0000000261257684-0189-a_fast",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0036-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0039-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0013-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0069-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0065-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    },
+    {
+      "obs_id": "tess2018206190142-s0001-s0096-0000000261257684",
+      "reason": "not a public single-sector two-minute SPOC light curve"
+    }
+  ],
+  "clock": {
+    "period_days": 2.543012784787149,
+    "epoch_btjd": 1631.4800840277576,
+    "duration_hours": 0.75
+  }
+}
