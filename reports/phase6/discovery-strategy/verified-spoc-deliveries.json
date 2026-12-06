@@ -1,0 +1,1107 @@
+[
+  {
+    "host": "GJ 3470",
+    "tic": 19028197,
+    "sector": 44,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0044%2F0000%2F0000%2F1902%2F8197%2F",
+    "products": [
+      {
+        "file": "tess2021284114741-s0044-0000000019028197-0215-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0044/0000/0000/1902/8197/tess2021284114741-s0044-0000000019028197-0215-s_lc.fits",
+        "bytes": 1776960
+      }
+    ]
+  },
+  {
+    "host": "GJ 3470",
+    "tic": 19028197,
+    "sector": 45,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0045%2F0000%2F0000%2F1902%2F8197%2F",
+    "products": [
+      {
+        "file": "tess2021310001228-s0045-0000000019028197-0216-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0045/0000/0000/1902/8197/tess2021310001228-s0045-0000000019028197-0216-s_lc.fits",
+        "bytes": 1840320
+      }
+    ]
+  },
+  {
+    "host": "GJ 3470",
+    "tic": 19028197,
+    "sector": 46,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0046%2F0000%2F0000%2F1902%2F8197%2F",
+    "products": [
+      {
+        "file": "tess2021336043614-s0046-0000000019028197-0217-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0046/0000/0000/1902/8197/tess2021336043614-s0046-0000000019028197-0217-s_lc.fits",
+        "bytes": 1984320
+      }
+    ]
+  },
+  {
+    "host": "GJ 3470",
+    "tic": 19028197,
+    "sector": 71,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0071%2F0000%2F0000%2F1902%2F8197%2F",
+    "products": [
+      {
+        "file": "tess2023289093419-s0071-0000000019028197-0266-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0071/0000/0000/1902/8197/tess2023289093419-s0071-0000000019028197-0266-s_lc.fits",
+        "bytes": 1897920
+      }
+    ]
+  },
+  {
+    "host": "GJ 3470",
+    "tic": 19028197,
+    "sector": 72,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0072%2F0000%2F0000%2F1902%2F8197%2F",
+    "products": [
+      {
+        "file": "tess2023315124025-s0072-0000000019028197-0267-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0072/0000/0000/1902/8197/tess2023315124025-s0072-0000000019028197-0267-s_lc.fits",
+        "bytes": 1860480
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 14,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0014%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2019198215352-s0014-0000000103633434-0150-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0014/0000/0001/0363/3434/tess2019198215352-s0014-0000000103633434-0150-s_lc.fits",
+        "bytes": 1964160
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 20,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0020%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2019357164649-s0020-0000000103633434-0165-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0020/0000/0001/0363/3434/tess2019357164649-s0020-0000000103633434-0165-s_lc.fits",
+        "bytes": 1926720
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 21,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0021%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2020020091053-s0021-0000000103633434-0167-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0021/0000/0001/0363/3434/tess2020020091053-s0021-0000000103633434-0167-s_lc.fits",
+        "bytes": 1998720
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 40,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0040%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2021175071901-s0040-0000000103633434-0211-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0001/0363/3434/tess2021175071901-s0040-0000000103633434-0211-s_lc.fits",
+        "bytes": 2062080
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 41,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0041%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2021204101404-s0041-0000000103633434-0212-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0041/0000/0001/0363/3434/tess2021204101404-s0041-0000000103633434-0212-s_lc.fits",
+        "bytes": 1944000
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 47,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0047%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2021364111932-s0047-0000000103633434-0218-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0047/0000/0001/0363/3434/tess2021364111932-s0047-0000000103633434-0218-s_lc.fits",
+        "bytes": 1984320
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 60,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0060%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2022357055054-s0060-0000000103633434-0249-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0060/0000/0001/0363/3434/tess2022357055054-s0060-0000000103633434-0249-s_lc.fits",
+        "bytes": 1880640
+      }
+    ]
+  },
+  {
+    "host": "TOI-1235",
+    "tic": 103633434,
+    "sector": 74,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0074%2F0000%2F0001%2F0363%2F3434%2F",
+    "products": [
+      {
+        "file": "tess2024003055635-s0074-0000000103633434-0269-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0001/0363/3434/tess2024003055635-s0074-0000000103633434-0269-s_lc.fits",
+        "bytes": 1952640
+      }
+    ]
+  },
+  {
+    "host": "TOI-672",
+    "tic": 151825527,
+    "sector": 9,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0009%2F0000%2F0001%2F5182%2F5527%2F",
+    "products": [
+      {
+        "file": "tess2019058134432-s0009-0000000151825527-0139-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/5182/5527/tess2019058134432-s0009-0000000151825527-0139-s_lc.fits",
+        "bytes": 1848960
+      }
+    ]
+  },
+  {
+    "host": "TOI-672",
+    "tic": 151825527,
+    "sector": 10,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0010%2F0000%2F0001%2F5182%2F5527%2F",
+    "products": [
+      {
+        "file": "tess2019085135100-s0010-0000000151825527-0140-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0001/5182/5527/tess2019085135100-s0010-0000000151825527-0140-s_lc.fits",
+        "bytes": 1920960
+      }
+    ]
+  },
+  {
+    "host": "TOI-672",
+    "tic": 151825527,
+    "sector": 36,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0036%2F0000%2F0001%2F5182%2F5527%2F",
+    "products": [
+      {
+        "file": "tess2021065132309-s0036-0000000151825527-0207-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0001/5182/5527/tess2021065132309-s0036-0000000151825527-0207-s_lc.fits",
+        "bytes": 1837440
+      }
+    ]
+  },
+  {
+    "host": "TOI-672",
+    "tic": 151825527,
+    "sector": 63,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0063%2F0000%2F0001%2F5182%2F5527%2F",
+    "products": [
+      {
+        "file": "tess2023069172124-s0063-0000000151825527-0255-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0001/5182/5527/tess2023069172124-s0063-0000000151825527-0255-s_lc.fits",
+        "bytes": 1941120
+      }
+    ]
+  },
+  {
+    "host": "TOI-672",
+    "tic": 151825527,
+    "sector": 90,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0090%2F0000%2F0001%2F5182%2F5527%2F",
+    "products": [
+      {
+        "file": "tess2025071122000-s0090-0000000151825527-0287-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0090/0000/0001/5182/5527/tess2025071122000-s0090-0000000151825527-0287-s_lc.fits",
+        "bytes": 2041920
+      }
+    ]
+  },
+  {
+    "host": "TOI-674",
+    "tic": 158588995,
+    "sector": 9,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0009%2F0000%2F0001%2F5858%2F8995%2F",
+    "products": [
+      {
+        "file": "tess2019058134432-s0009-0000000158588995-0139-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0001/5858/8995/tess2019058134432-s0009-0000000158588995-0139-s_lc.fits",
+        "bytes": 1848960
+      }
+    ]
+  },
+  {
+    "host": "TOI-674",
+    "tic": 158588995,
+    "sector": 10,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0010%2F0000%2F0001%2F5858%2F8995%2F",
+    "products": [
+      {
+        "file": "tess2019085135100-s0010-0000000158588995-0140-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0001/5858/8995/tess2019085135100-s0010-0000000158588995-0140-s_lc.fits",
+        "bytes": 1920960
+      }
+    ]
+  },
+  {
+    "host": "TOI-674",
+    "tic": 158588995,
+    "sector": 36,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0036%2F0000%2F0001%2F5858%2F8995%2F",
+    "products": [
+      {
+        "file": "tess2021065132309-s0036-0000000158588995-0207-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0001/5858/8995/tess2021065132309-s0036-0000000158588995-0207-s_lc.fits",
+        "bytes": 1837440
+      }
+    ]
+  },
+  {
+    "host": "TOI-674",
+    "tic": 158588995,
+    "sector": 63,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0063%2F0000%2F0001%2F5858%2F8995%2F",
+    "products": [
+      {
+        "file": "tess2023069172124-s0063-0000000158588995-0255-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0001/5858/8995/tess2023069172124-s0063-0000000158588995-0255-s_lc.fits",
+        "bytes": 1941120
+      }
+    ]
+  },
+  {
+    "host": "TOI-674",
+    "tic": 158588995,
+    "sector": 90,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0090%2F0000%2F0001%2F5858%2F8995%2F",
+    "products": [
+      {
+        "file": "tess2025071122000-s0090-0000000158588995-0287-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0090/0000/0001/5858/8995/tess2025071122000-s0090-0000000158588995-0287-s_lc.fits",
+        "bytes": 2041920
+      }
+    ]
+  },
+  {
+    "host": "Ross 176",
+    "tic": 193336820,
+    "sector": 56,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0056%2F0000%2F0001%2F9333%2F6820%2F",
+    "products": [
+      {
+        "file": "tess2022244194134-s0056-0000000193336820-0243-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0056/0000/0001/9333/6820/tess2022244194134-s0056-0000000193336820-0243-s_lc.fits",
+        "bytes": 2039040
+      }
+    ]
+  },
+  {
+    "host": "Ross 176",
+    "tic": 193336820,
+    "sector": 75,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0075%2F0000%2F0001%2F9333%2F6820%2F",
+    "products": [
+      {
+        "file": "tess2024030031500-s0075-0000000193336820-0270-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0075/0000/0001/9333/6820/tess2024030031500-s0075-0000000193336820-0270-s_lc.fits",
+        "bytes": 2024640
+      }
+    ]
+  },
+  {
+    "host": "Ross 176",
+    "tic": 193336820,
+    "sector": 76,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0076%2F0000%2F0001%2F9333%2F6820%2F",
+    "products": [
+      {
+        "file": "tess2024058030222-s0076-0000000193336820-0271-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0076/0000/0001/9333/6820/tess2024058030222-s0076-0000000193336820-0271-s_lc.fits",
+        "bytes": 1981440
+      }
+    ]
+  },
+  {
+    "host": "Ross 176",
+    "tic": 193336820,
+    "sector": 82,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0082%2F0000%2F0001%2F9333%2F6820%2F",
+    "products": [
+      {
+        "file": "tess2024223182411-s0082-0000000193336820-0278-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0082/0000/0001/9333/6820/tess2024223182411-s0082-0000000193336820-0278-s_lc.fits",
+        "bytes": 1892160
+      }
+    ]
+  },
+  {
+    "host": "Ross 176",
+    "tic": 193336820,
+    "sector": 83,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0083%2F0000%2F0001%2F9333%2F6820%2F",
+    "products": [
+      {
+        "file": "tess2024249191853-s0083-0000000193336820-0280-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0083/0000/0001/9333/6820/tess2024249191853-s0083-0000000193336820-0280-s_lc.fits",
+        "bytes": 1825920
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 26,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0026%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2020160202036-s0026-0000000336128819-0188-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0003/3612/8819/tess2020160202036-s0026-0000000336128819-0188-s_lc.fits",
+        "bytes": 1820160
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 40,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0040%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2021175071901-s0040-0000000336128819-0211-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0003/3612/8819/tess2021175071901-s0040-0000000336128819-0211-s_lc.fits",
+        "bytes": 2062080
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 54,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0054%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2022190063128-s0054-0000000336128819-0227-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0054/0000/0003/3612/8819/tess2022190063128-s0054-0000000336128819-0227-s_lc.fits",
+        "bytes": 1918080
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 74,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0074%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2024003055635-s0074-0000000336128819-0269-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0074/0000/0003/3612/8819/tess2024003055635-s0074-0000000336128819-0269-s_lc.fits",
+        "bytes": 1952640
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 80,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0080%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2024170053053-s0080-0000000336128819-0275-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0080/0000/0003/3612/8819/tess2024170053053-s0080-0000000336128819-0275-s_lc.fits",
+        "bytes": 1935360
+      }
+    ]
+  },
+  {
+    "host": "TOI-2136",
+    "tic": 336128819,
+    "sector": 81,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0081%2F0000%2F0003%2F3612%2F8819%2F",
+    "products": [
+      {
+        "file": "tess2024196212429-s0081-0000000336128819-0276-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0081/0000/0003/3612/8819/tess2024196212429-s0081-0000000336128819-0276-s_lc.fits",
+        "bytes": 1946880
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 16,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0016%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2019253231442-s0016-0000000372207328-0152-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0016/0000/0003/7220/7328/tess2019253231442-s0016-0000000372207328-0152-s_lc.fits",
+        "bytes": 1805760
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 17,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0017%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2019279210107-s0017-0000000372207328-0161-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0017/0000/0003/7220/7328/tess2019279210107-s0017-0000000372207328-0161-s_lc.fits",
+        "bytes": 1831680
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 18,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0018%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2019306063752-s0018-0000000372207328-0162-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0003/7220/7328/tess2019306063752-s0018-0000000372207328-0162-s_lc.fits",
+        "bytes": 1785600
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 24,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0024%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2020106103520-s0024-0000000372207328-0180-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0024/0000/0003/7220/7328/tess2020106103520-s0024-0000000372207328-0180-s_lc.fits",
+        "bytes": 1938240
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 58,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0058%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2022302161335-s0058-0000000372207328-0247-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0003/7220/7328/tess2022302161335-s0058-0000000372207328-0247-s_lc.fits",
+        "bytes": 2027520
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 77,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0077%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2024085201119-s0077-0000000372207328-0272-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0077/0000/0003/7220/7328/tess2024085201119-s0077-0000000372207328-0272-s_lc.fits",
+        "bytes": 2050560
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 78,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0078%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2024114025118-s0078-0000000372207328-0273-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0078/0000/0003/7220/7328/tess2024114025118-s0078-0000000372207328-0273-s_lc.fits",
+        "bytes": 1330560
+      }
+    ]
+  },
+  {
+    "host": "TOI-6324",
+    "tic": 372207328,
+    "sector": 85,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0085%2F0000%2F0003%2F7220%2F7328%2F",
+    "products": [
+      {
+        "file": "tess2024300212641-s0085-0000000372207328-0282-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0085/0000/0003/7220/7328/tess2024300212641-s0085-0000000372207328-0282-s_lc.fits",
+        "bytes": 1866240
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 18,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0018%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2019306063752-s0018-0000000396562848-0162-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0018/0000/0003/9656/2848/tess2019306063752-s0018-0000000396562848-0162-s_lc.fits",
+        "bytes": 1785600
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 19,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0019%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2019331140908-s0019-0000000396562848-0164-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0003/9656/2848/tess2019331140908-s0019-0000000396562848-0164-s_lc.fits",
+        "bytes": 1834560
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 25,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0025%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2020133194932-s0025-0000000396562848-0182-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0025/0000/0003/9656/2848/tess2020133194932-s0025-0000000396562848-0182-s_lc.fits",
+        "bytes": 1877760
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 26,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0026%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2020160202036-s0026-0000000396562848-0188-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0003/9656/2848/tess2020160202036-s0026-0000000396562848-0188-s_lc.fits",
+        "bytes": 1820160
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 52,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0052%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2022138205153-s0052-0000000396562848-0224-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0003/9656/2848/tess2022138205153-s0052-0000000396562848-0224-s_lc.fits",
+        "bytes": 1791360
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 53,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0053%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2022164095748-s0053-0000000396562848-0226-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0053/0000/0003/9656/2848/tess2022164095748-s0053-0000000396562848-0226-s_lc.fits",
+        "bytes": 1828800
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 59,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0059%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2022330142927-s0059-0000000396562848-0248-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0059/0000/0003/9656/2848/tess2022330142927-s0059-0000000396562848-0248-s_lc.fits",
+        "bytes": 1932480
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 73,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0073%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2023341045131-s0073-0000000396562848-0268-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0073/0000/0003/9656/2848/tess2023341045131-s0073-0000000396562848-0268-s_lc.fits",
+        "bytes": 1964160
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 79,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0079%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2024142205832-s0079-0000000396562848-0274-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0079/0000/0003/9656/2848/tess2024142205832-s0079-0000000396562848-0274-s_lc.fits",
+        "bytes": 1984320
+      }
+    ]
+  },
+  {
+    "host": "LHS 1478",
+    "tic": 396562848,
+    "sector": 86,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0086%2F0000%2F0003%2F9656%2F2848%2F",
+    "products": [
+      {
+        "file": "tess2024326142117-s0086-0000000396562848-0283-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0086/0000/0003/9656/2848/tess2024326142117-s0086-0000000396562848-0283-s_lc.fits",
+        "bytes": 1944000
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 12,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0012%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2019140104343-s0012-0000000406941612-0144-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0012/0000/0004/0694/1612/tess2019140104343-s0012-0000000406941612-0144-s_lc.fits",
+        "bytes": 2041920
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 13,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0013%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2019169103026-s0013-0000000406941612-0146-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0013/0000/0004/0694/1612/tess2019169103026-s0013-0000000406941612-0146-s_lc.fits",
+        "bytes": 2079360
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 39,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0039%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2021146024351-s0039-0000000406941612-0210-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0039/0000/0004/0694/1612/tess2021146024351-s0039-0000000406941612-0210-s_lc.fits",
+        "bytes": 2041920
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 65,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0065%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2023124020739-s0065-0000000406941612-0259-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0065/0000/0004/0694/1612/tess2023124020739-s0065-0000000406941612-0259-s_lc.fits",
+        "bytes": 2039040
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 66,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0066%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2023153011303-s0066-0000000406941612-0260-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0066/0000/0004/0694/1612/tess2023153011303-s0066-0000000406941612-0260-s_lc.fits",
+        "bytes": 2099520
+      }
+    ]
+  },
+  {
+    "host": "TOI-912",
+    "tic": 406941612,
+    "sector": 93,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0093%2F0000%2F0004%2F0694%2F1612%2F",
+    "products": [
+      {
+        "file": "tess2025154050500-s0093-0000000406941612-0290-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0093/0000/0004/0694/1612/tess2025154050500-s0093-0000000406941612-0290-s_lc.fits",
+        "bytes": 1915200
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 1,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0001%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2018206045859-s0001-0000000410153553-0120-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0001/0000/0004/1015/3553/tess2018206045859-s0001-0000000410153553-0120-s_lc.fits",
+        "bytes": 2039040
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 27,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0027%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2020186164531-s0027-0000000410153553-0189-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0027/0000/0004/1015/3553/tess2020186164531-s0027-0000000410153553-0189-s_lc.fits",
+        "bytes": 1785600
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 28,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0028%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2020212050318-s0028-0000000410153553-0190-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0028/0000/0004/1015/3553/tess2020212050318-s0028-0000000410153553-0190-s_lc.fits",
+        "bytes": 1848960
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 67,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0067%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2023181235917-s0067-0000000410153553-0261-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0067/0000/0004/1015/3553/tess2023181235917-s0067-0000000410153553-0261-s_lc.fits",
+        "bytes": 2027520
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 68,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0068%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2023209231226-s0068-0000000410153553-0262-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0068/0000/0004/1015/3553/tess2023209231226-s0068-0000000410153553-0262-s_lc.fits",
+        "bytes": 2013120
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 94,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0094%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2025180145000-s0094-0000000410153553-0291-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0094/0000/0004/1015/3553/tess2025180145000-s0094-0000000410153553-0291-s_lc.fits",
+        "bytes": 1892160
+      }
+    ]
+  },
+  {
+    "host": "LHS 3844",
+    "tic": 410153553,
+    "sector": 95,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0095%2F0000%2F0004%2F1015%2F3553%2F",
+    "products": [
+      {
+        "file": "tess2025206162959-s0095-0000000410153553-0292-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0095/0000/0004/1015/3553/tess2025206162959-s0095-0000000410153553-0292-s_lc.fits",
+        "bytes": 1846080
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 19,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0019%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2019331140908-s0019-0000000418343229-0164-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0004/1834/3229/tess2019331140908-s0019-0000000418343229-0164-s_lc.fits",
+        "bytes": 1834560
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 20,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0020%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2019357164649-s0020-0000000418343229-0165-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0020/0000/0004/1834/3229/tess2019357164649-s0020-0000000418343229-0165-s_lc.fits",
+        "bytes": 1926720
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 26,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0026%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2020160202036-s0026-0000000418343229-0188-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0026/0000/0004/1834/3229/tess2020160202036-s0026-0000000418343229-0188-s_lc.fits",
+        "bytes": 1820160
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 40,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0040%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2021175071901-s0040-0000000418343229-0211-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0040/0000/0004/1834/3229/tess2021175071901-s0040-0000000418343229-0211-s_lc.fits",
+        "bytes": 2062080
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 52,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0052%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2022138205153-s0052-0000000418343229-0224-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0052/0000/0004/1834/3229/tess2022138205153-s0052-0000000418343229-0224-s_lc.fits",
+        "bytes": 1791360
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 53,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0053%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2022164095748-s0053-0000000418343229-0226-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0053/0000/0004/1834/3229/tess2022164095748-s0053-0000000418343229-0226-s_lc.fits",
+        "bytes": 1828800
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 59,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0059%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2022330142927-s0059-0000000418343229-0248-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0059/0000/0004/1834/3229/tess2022330142927-s0059-0000000418343229-0248-s_lc.fits",
+        "bytes": 1932480
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 60,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0060%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2022357055054-s0060-0000000418343229-0249-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0060/0000/0004/1834/3229/tess2022357055054-s0060-0000000418343229-0249-s_lc.fits",
+        "bytes": 1880640
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 73,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0073%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2023341045131-s0073-0000000418343229-0268-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0073/0000/0004/1834/3229/tess2023341045131-s0073-0000000418343229-0268-s_lc.fits",
+        "bytes": 1964160
+      }
+    ]
+  },
+  {
+    "host": "TOI-6662",
+    "tic": 418343229,
+    "sector": 79,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0079%2F0000%2F0004%2F1834%2F3229%2F",
+    "products": [
+      {
+        "file": "tess2024142205832-s0079-0000000418343229-0274-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0079/0000/0004/1834/3229/tess2024142205832-s0079-0000000418343229-0274-s_lc.fits",
+        "bytes": 1984320
+      }
+    ]
+  },
+  {
+    "host": "TOI-1695",
+    "tic": 422756130,
+    "sector": 19,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0019%2F0000%2F0004%2F2275%2F6130%2F",
+    "products": [
+      {
+        "file": "tess2019331140908-s0019-0000000422756130-0164-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0019/0000/0004/2275/6130/tess2019331140908-s0019-0000000422756130-0164-s_lc.fits",
+        "bytes": 1834560
+      }
+    ]
+  },
+  {
+    "host": "TOI-1695",
+    "tic": 422756130,
+    "sector": 24,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0024%2F0000%2F0004%2F2275%2F6130%2F",
+    "products": [
+      {
+        "file": "tess2020106103520-s0024-0000000422756130-0180-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0024/0000/0004/2275/6130/tess2020106103520-s0024-0000000422756130-0180-s_lc.fits",
+        "bytes": 1938240
+      }
+    ]
+  },
+  {
+    "host": "TOI-1695",
+    "tic": 422756130,
+    "sector": 58,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0058%2F0000%2F0004%2F2275%2F6130%2F",
+    "products": [
+      {
+        "file": "tess2022302161335-s0058-0000000422756130-0247-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0058/0000/0004/2275/6130/tess2022302161335-s0058-0000000422756130-0247-s_lc.fits",
+        "bytes": 2027520
+      }
+    ]
+  },
+  {
+    "host": "TOI-1695",
+    "tic": 422756130,
+    "sector": 59,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0059%2F0000%2F0004%2F2275%2F6130%2F",
+    "products": [
+      {
+        "file": "tess2022330142927-s0059-0000000422756130-0248-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0059/0000/0004/2275/6130/tess2022330142927-s0059-0000000422756130-0248-s_lc.fits",
+        "bytes": 1932480
+      }
+    ]
+  },
+  {
+    "host": "TOI-1695",
+    "tic": 422756130,
+    "sector": 86,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0086%2F0000%2F0004%2F2275%2F6130%2F",
+    "products": [
+      {
+        "file": "tess2024326142117-s0086-0000000422756130-0283-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0086/0000/0004/2275/6130/tess2024326142117-s0086-0000000422756130-0283-s_lc.fits",
+        "bytes": 1944000
+      }
+    ]
+  },
+  {
+    "host": "TOI-1231",
+    "tic": 447061717,
+    "sector": 9,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0009%2F0000%2F0004%2F4706%2F1717%2F",
+    "products": [
+      {
+        "file": "tess2019058134432-s0009-0000000447061717-0139-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0009/0000/0004/4706/1717/tess2019058134432-s0009-0000000447061717-0139-s_lc.fits",
+        "bytes": 1848960
+      }
+    ]
+  },
+  {
+    "host": "TOI-1231",
+    "tic": 447061717,
+    "sector": 10,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0010%2F0000%2F0004%2F4706%2F1717%2F",
+    "products": [
+      {
+        "file": "tess2019085135100-s0010-0000000447061717-0140-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0010/0000/0004/4706/1717/tess2019085135100-s0010-0000000447061717-0140-s_lc.fits",
+        "bytes": 1920960
+      }
+    ]
+  },
+  {
+    "host": "TOI-1231",
+    "tic": 447061717,
+    "sector": 36,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0036%2F0000%2F0004%2F4706%2F1717%2F",
+    "products": [
+      {
+        "file": "tess2021065132309-s0036-0000000447061717-0207-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0036/0000/0004/4706/1717/tess2021065132309-s0036-0000000447061717-0207-s_lc.fits",
+        "bytes": 1837440
+      }
+    ]
+  },
+  {
+    "host": "TOI-1231",
+    "tic": 447061717,
+    "sector": 63,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0063%2F0000%2F0004%2F4706%2F1717%2F",
+    "products": [
+      {
+        "file": "tess2023069172124-s0063-0000000447061717-0255-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0063/0000/0004/4706/1717/tess2023069172124-s0063-0000000447061717-0255-s_lc.fits",
+        "bytes": 1941120
+      }
+    ]
+  },
+  {
+    "host": "TOI-1231",
+    "tic": 447061717,
+    "sector": 90,
+    "listing": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0090%2F0000%2F0004%2F4706%2F1717%2F",
+    "products": [
+      {
+        "file": "tess2025071122000-s0090-0000000447061717-0287-s_lc.fits",
+        "url": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0090/0000/0004/4706/1717/tess2025071122000-s0090-0000000447061717-0287-s_lc.fits",
+        "bytes": 2041920
+      }
+    ]
+  }
+]
