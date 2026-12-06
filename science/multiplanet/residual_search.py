@@ -24,6 +24,8 @@ CACHE = Path("data/phase6-residual-search-expanded")
 PROTOCOL = BASE / "PROTOCOL.md"
 MANIFEST = BASE / "manifest.json"
 FORECASTS = OUT / "forecasts.json"
+WEAK_PROTOCOL = BASE.with_name("residual-search-weak") / "PROTOCOL.md"
+WEAK_OUT = OUT.with_name("residual-search-weak")
 POOL = ("TOI-270", "TOI-1235", "TOI-1233", "TOI-125", "TOI-178", "TOI-431",
         "TOI-500", "TOI-561", "TOI-763", "TOI-836", "TOI-1064", "TOI-1201",
         "TOI-1246", "TOI-1468", "TOI-2076", "TOI-2084", "TOI-2095", "TOI-2136",
@@ -168,7 +170,20 @@ def attempt(fn, host, *args):
         return dict(host=host["host"], status="incomplete", error=str(exc))
 
 
-def main(stage):
+def freeze_weak(primary):
+    if any(row.get("forecast") for row in primary["hosts"]):
+        raise ValueError("Primary search advanced a forecast")
+    forecasts = []
+    for row in primary["hosts"]:
+        usable = (peak for peak in row.get("peaks", []) if not peak["known_matches"] and
+                  sum(valid_depth(event) is not None and event["median_ppm"] > 0
+                      for event in peak["training"]) >= 2)
+        forecasts.append(dict(host=row["host"], forecast=next(usable, None)))
+    write_json(WEAK_OUT / "forecasts.json", dict(manifest_sha256=digest(MANIFEST),
+               primary_sha256=digest(FORECASTS), protocol_sha256=digest(WEAK_PROTOCOL), hosts=forecasts))
+
+
+def main(stage, weak=False):
     if stage == "inventory":
         inventory()
         return
@@ -185,19 +200,29 @@ def main(stage):
         write_json(FORECASTS, dict(manifest_sha256=digest(MANIFEST),
                                    hosts=[attempt(discover, host) for host in hosts]))
         return
-    forecasts = read(FORECASTS)
-    if forecasts["manifest_sha256"] != digest(MANIFEST):
+    primary = read(FORECASTS)
+    if primary["manifest_sha256"] != digest(MANIFEST):
         raise ValueError("Frozen manifest changed")
+    if stage == "freeze-weak":
+        freeze_weak(primary)
+        return
+    out = WEAK_OUT if weak else OUT
+    forecast_path = out / "forecasts.json"
+    forecasts = read(forecast_path) if weak else primary
+    if weak and (forecasts["primary_sha256"] != digest(FORECASTS) or
+                 forecasts["protocol_sha256"] != digest(WEAK_PROTOCOL) or
+                 forecasts["manifest_sha256"] != digest(MANIFEST)):
+        raise ValueError("Frozen weak-peak inputs changed")
     selected = {row["host"]: row["forecast"] for row in forecasts["hosts"] if row.get("forecast")}
     if stage == "download":
         specs = [spec for host in hosts if host["host"] in selected for spec in host["reserved_specs"]]
         with ThreadPoolExecutor(4) as pool:
             receipts = list(pool.map(lambda spec: fetch(spec, CACHE)[1], specs))
-        write_json(OUT / "reserved-receipts.json", dict(forecasts_sha256=digest(FORECASTS), products=receipts))
+        write_json(out / "reserved-receipts.json", dict(forecasts_sha256=digest(forecast_path), products=receipts))
         return
-    receipts = OUT / "reserved-receipts.json"
+    receipts = out / "reserved-receipts.json"
     receipt_data = read(receipts)
-    if receipt_data["forecasts_sha256"] != digest(FORECASTS):
+    if receipt_data["forecasts_sha256"] != digest(forecast_path):
         raise ValueError("Frozen forecasts changed")
     expected = {row["product"]: row["sha256"] for row in receipt_data["products"]}
     for host in hosts:
@@ -208,11 +233,14 @@ def main(stage):
     limit = .05 / len(selected) if selected else None
     results = [attempt(validate, host, selected[host["host"]], limit) if host["host"] in selected
                else dict(host=host["host"], status="no forecast advanced") for host in hosts]
-    write_json(OUT / "validation.json", dict(forecasts_sha256=digest(FORECASTS),
+    write_json(out / "validation.json", dict(forecasts_sha256=digest(forecast_path),
                  receipts_sha256=digest(receipts), phase_tail_limit=limit, hosts=results))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stage", choices=("inventory", "download-training", "search", "download", "evaluate"))
-    main(parser.parse_args().stage)
+    parser.add_argument("stage", choices=("inventory", "download-training", "search", "freeze-weak",
+                                         "download", "evaluate"))
+    parser.add_argument("--weak", action="store_true", help="Use the separately frozen weak forecasts")
+    args = parser.parse_args()
+    main(args.stage, args.weak)
