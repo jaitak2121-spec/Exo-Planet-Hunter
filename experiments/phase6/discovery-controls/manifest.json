@@ -1,0 +1,43 @@
+{
+  "mask_catalogue_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "hosts": [
+    {
+      "host": "TOI-237",
+      "tic": 305048087,
+      "companions": [
+        {
+          "name": "TOI-237 b",
+          "period": 5.43613914,
+          "epoch": 1697.7207999997772,
+          "hours": 1.213,
+          "period_error": 2.9e-06,
+          "epoch_error": 0.00047,
+          "reference": "<a refstr=TIMMERMANS_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag710T/abstract target=ref>Timmermans et al. 2026</a>"
+        }
+      ],
+      "products": [
+        {
+          "tic": 305048087,
+          "sector": 2,
+          "cadence_seconds": 120,
+          "product": "tess2018234235059-s0002-0000000305048087-0121-s_lc.fits",
+          "inventory_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0002%2F0000%2F0003%2F0504%2F8087%2F"
+        },
+        {
+          "tic": 305048087,
+          "sector": 29,
+          "cadence_seconds": 120,
+          "product": "tess2020238165205-s0029-0000000305048087-0193-s_lc.fits",
+          "inventory_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0029%2F0000%2F0003%2F0504%2F8087%2F"
+        },
+        {
+          "tic": 305048087,
+          "sector": 69,
+          "cadence_seconds": 120,
+          "product": "tess2023237165326-s0069-0000000305048087-0264-s_lc.fits",
+          "inventory_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=tess%2Fpublic%2Ftid%2Fs0069%2F0000%2F0003%2F0504%2F8087%2F"
+        }
+      ]
+    }
+  ]
+}
