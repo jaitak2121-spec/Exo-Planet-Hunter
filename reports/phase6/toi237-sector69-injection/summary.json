@@ -1,0 +1,107 @@
+{
+  "fingerprints": {
+    "experiments/phase6/toi237-sector69-injection/PROTOCOL.md": "18c077f4a1feb4ca51977a66dd9c7803f4a7dd0542578843d5fe3424e7d4f7d4",
+    "reports/phase6/toi237-sector69-flux/audit.json": "0470d7a3360623c7f09519c044f720db37da62e6ccc1c8fd16dccc1aa7b86682",
+    "reports/phase6/toi237-joint-timing/training.json": "3df9dc751f68213646f462304bc9606f4f66b24389be755db261dc960fd08aed"
+  },
+  "sector": 69,
+  "depth_ppm": 3140,
+  "injected_duration_hours": 0.827,
+  "impact": 0.25,
+  "published_source": "https://doi.org/10.1093/mnras/stag710",
+  "frozen_clock": {
+    "period_days": 1.7448622742234527,
+    "epoch_btjd": 1367.8018512433875,
+    "duration_hours": 1.0,
+    "anchor_shifts_minutes": [
+      -4.0,
+      -22.0
+    ]
+  },
+  "results": {
+    "SAP": {
+      "shifted": {
+        "schedules": 63,
+        "eligible": 63,
+        "recovered": 34,
+        "recovered_and_top_5pct": 34,
+        "uninjected_passes": 0,
+        "uninjected_passes_and_top_5pct": 0,
+        "median_depth_change_ppm": 2520.4316127147576,
+        "depth_change_range_ppm": [
+          1293.6133266830964,
+          3225.1565590986074
+        ],
+        "windows_range": [
+          10,
+          13
+        ]
+      },
+      "frozen_overlay": {
+        "product": "SAP",
+        "phase_index": 0,
+        "phase_fraction": 0.0,
+        "injected_cadences": 279,
+        "depth_ppm": 3754.1856660257554,
+        "contrast": 3.3805090503084965,
+        "windows": 10,
+        "rank": 1,
+        "valid_offsets": 64,
+        "tail_fraction": 0.015625,
+        "recovered": true,
+        "strong": true,
+        "prior_depth_ppm": 945.7230874228006,
+        "prior_contrast": 0.833337887460688,
+        "prior_windows": 10,
+        "prior_rank": 4,
+        "prior_valid_offsets": 64,
+        "prior_tail_fraction": 0.0625,
+        "prior_recovered": false,
+        "prior_strong": false,
+        "depth_change_ppm": 2808.4625786029546
+      }
+    },
+    "PDCSAP": {
+      "shifted": {
+        "schedules": 63,
+        "eligible": 63,
+        "recovered": 31,
+        "recovered_and_top_5pct": 31,
+        "uninjected_passes": 0,
+        "uninjected_passes_and_top_5pct": 0,
+        "median_depth_change_ppm": 2378.857200454776,
+        "depth_change_range_ppm": [
+          1249.3693798746322,
+          3334.0666502936765
+        ],
+        "windows_range": [
+          10,
+          13
+        ]
+      },
+      "frozen_overlay": {
+        "product": "PDCSAP",
+        "phase_index": 0,
+        "phase_fraction": 0.0,
+        "injected_cadences": 279,
+        "depth_ppm": 4222.309604723307,
+        "contrast": 4.000911697382937,
+        "windows": 10,
+        "rank": 1,
+        "valid_offsets": 64,
+        "tail_fraction": 0.015625,
+        "recovered": true,
+        "strong": true,
+        "prior_depth_ppm": 1191.9165911543073,
+        "prior_contrast": 1.0636595397940736,
+        "prior_windows": 10,
+        "prior_rank": 5,
+        "prior_valid_offsets": 64,
+        "prior_tail_fraction": 0.078125,
+        "prior_recovered": false,
+        "prior_strong": false,
+        "depth_change_ppm": 3030.3930135689993
+      }
+    }
+  }
+}
