@@ -1,0 +1,23 @@
+{
+  "forecasts_sha256": "f5f6f38da89c944c606e0299d2ce120f841c43735940c0f586eed604edb0dfda",
+  "receipts_sha256": "26fdca1e786910963864589077700ce40f0c2687ade6fada7cd8b3aab560b818",
+  "phase_tail_limit": null,
+  "hosts": [
+    {
+      "host": "HD 23472",
+      "status": "no forecast advanced"
+    },
+    {
+      "host": "TOI-1670",
+      "status": "no forecast advanced"
+    },
+    {
+      "host": "TOI-1438",
+      "status": "no forecast advanced"
+    },
+    {
+      "host": "Kepler-10",
+      "status": "no forecast advanced"
+    }
+  ]
+}
