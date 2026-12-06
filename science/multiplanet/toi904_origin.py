@@ -36,10 +36,10 @@ def inputs():
     return target, spec
 
 
-def acquisition(spec):
+def acquisition(spec, *, cache=CACHE, receipt_file=RECEIPT):
     url = product_url(spec["tic"], spec["sector"], spec["product"]).replace("_lc.fits", "_tp.fits")
     url = url.replace("https://archive.stsci.edu/missions/tess/", "https://stpubdata.s3.amazonaws.com/tess/public/")
-    path = CACHE / url.split("/")[-1]
+    path = cache / url.split("/")[-1]
     if not path.exists():
         body, _ = get_public(url, limit=256 * 1024**2)
         with fits.open(BytesIO(body), memmap=False) as hdus:
@@ -47,7 +47,7 @@ def acquisition(spec):
             if (hdus[0].header["TICID"], hdus[0].header["SECTOR"]) != (spec["tic"], spec["sector"]):
                 raise ValueError("Unexpected target pixel identity")
         write_bytes(path, body)
-    write_json(RECEIPT, dict(product=path.name, sha256=digest(path), url=url, gaia_sha256=digest(GAIA)))
+    write_json(receipt_file, dict(product=path.name, sha256=digest(path), url=url, gaia_sha256=digest(GAIA)))
 
 
 def photometry(target, spec):
@@ -96,9 +96,9 @@ def gaia_sources(wcs, year, shape):
     return sources
 
 
-def cube(spec, observation, common):
-    receipt = read(RECEIPT)
-    path = CACHE / receipt["product"]
+def cube(spec, observation, common, *, cache=CACHE, receipt_file=RECEIPT):
+    receipt = read(receipt_file)
+    path = cache / receipt["product"]
     if digest(path) != receipt["sha256"] or digest(GAIA) != receipt["gaia_sha256"]:
         raise ValueError("Pixel or Gaia digest differs")
     cadences = observation.cadence[np.isin(observation.time, common)]

@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "camera": 3,
+    "ccd": 4,
+    "xy": [
+      71.0,
+      1083.0
+    ],
+    "shape": [
+      11,
+      11
+    ]
+  },
+  "calibrations": [
+    {
+      "row": 1025,
+      "col": 45,
+      "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd4/tess2019107181902-prf-3-4-row1025-col0045.fits",
+      "file": "tess2019107181902-prf-3-4-row1025-col0045.fits",
+      "sha256": "dc9b3e4799a0677c1633cc2b94a5abf71e9452621234edd65f12b953149e84ca"
+    },
+    {
+      "row": 1025,
+      "col": 557,
+      "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd4/tess2019107181902-prf-3-4-row1025-col0557.fits",
+      "file": "tess2019107181902-prf-3-4-row1025-col0557.fits",
+      "sha256": "89cdafffbcd70a83bf703503e437ac55cb4431eea0962d4143a1265109a03562"
+    },
+    {
+      "row": 1536,
+      "col": 45,
+      "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd4/tess2019107181902-prf-3-4-row1536-col0045.fits",
+      "file": "tess2019107181902-prf-3-4-row1536-col0045.fits",
+      "sha256": "2ff02b0f07c6030b6b547a879cad8cdacf9abc1dc22cd077047ce18a14f810fe"
+    },
+    {
+      "row": 1536,
+      "col": 557,
+      "url": "https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam3_ccd4/tess2019107181902-prf-3-4-row1536-col0557.fits",
+      "file": "tess2019107181902-prf-3-4-row1536-col0557.fits",
+      "sha256": "9df587dfafacb497de1fda595762551968268dc699ea00b0e8a9857026161e22"
+    }
+  ]
+}

@@ -24,9 +24,9 @@ ROWS = (1, 513, 1025, 1536, 2048)
 COLUMNS = (45, 557, 1069, 1580, 2092)
 
 
-def detector():
-    receipt = read(origin.RECEIPT)
-    pixel_file = origin.CACHE / receipt["product"]
+def detector(*, pixel_cache=origin.CACHE, pixel_receipt=origin.RECEIPT):
+    receipt = read(pixel_receipt)
+    pixel_file = pixel_cache / receipt["product"]
     if digest(pixel_file) != receipt["sha256"]:
         raise ValueError("Frozen target pixel checksum changed")
     with fits.open(pixel_file) as hdus:
@@ -45,8 +45,8 @@ def brackets(info):
     return cols, rows
 
 
-def download():
-    info = detector()
+def download(*, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=origin.CACHE, pixel_receipt=origin.RECEIPT):
+    info = detector(pixel_cache=pixel_cache, pixel_receipt=pixel_receipt)
     cam, ccd = info["camera"], info["ccd"]
     cols, rows = brackets(info)
 
@@ -54,7 +54,7 @@ def download():
         row, col = node
         name = f"tess2019107181902-prf-{cam}-{ccd}-row{row:04d}-col{col:04d}.fits"
         url = f"{ROOT}/cam{cam}_ccd{ccd}/{name}"
-        path = CACHE / name
+        path = cache / name
         if not path.exists():
             body, _ = get_public(url, limit=1024**2)
             if not body.startswith(b"SIMPLE"):
@@ -63,16 +63,16 @@ def download():
         return dict(row=row, col=col, url=url, file=name, sha256=digest(path))
 
     with ThreadPoolExecutor(max_workers=4) as pool:
-        calibrations = list(pool.map(acquire, product(rows, cols)))
-    record = dict(detector=info, calibrations=calibrations)
-    if CALIBRATIONS.exists() and record != read(CALIBRATIONS):
+        nodes = list(pool.map(acquire, product(rows, cols)))
+    record = dict(detector=info, calibrations=nodes)
+    if calibrations.exists() and record != read(calibrations):
         raise ValueError("Frozen calibration changed")
-    write_json(CALIBRATIONS, record)
+    write_json(calibrations, record)
 
 
-def templates(sources):
-    record = read(CALIBRATIONS)
-    info = detector()
+def templates(sources, *, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=origin.CACHE, pixel_receipt=origin.RECEIPT):
+    record = read(calibrations)
+    info = detector(pixel_cache=pixel_cache, pixel_receipt=pixel_receipt)
     if info != record["detector"]:
         raise ValueError("Calibration detector differs")
     cols, rows = brackets(info)
@@ -82,7 +82,7 @@ def templates(sources):
     blend = np.zeros((117, 117))
     fractions = []
     for row in record["calibrations"]:
-        path = CACHE / row["file"]
+        path = cache / row["file"]
         if digest(path) != row["sha256"]:
             raise ValueError("Calibration checksum changed")
         data, header = fits.getdata(path, header=True)
