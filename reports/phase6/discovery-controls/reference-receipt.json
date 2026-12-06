@@ -1,0 +1,4 @@
+{
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+hostname%2Cpl_name%2Cdefault_flag%2Cpl_orbper%2Cpl_orbpererr1%2Cpl_orbpererr2%2Cpl_tranmid%2Cpl_tranmiderr1%2Cpl_tranmiderr2%2Cpl_trandur%2Cpl_tsystemref%2Cpl_refname+from+ps+where+pl_name+in+%28%27TOI-237+c%27%2C%27TOI-4336+A+c%27%29&format=csv",
+  "sha256": "0cdbbab5cbc31b0bc70003e3fc9a22f8b4a116981d25426aefcf6cb15f7d8673"
+}

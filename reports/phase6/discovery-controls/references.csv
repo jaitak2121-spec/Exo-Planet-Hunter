@@ -1,0 +1,4 @@
+hostname,pl_name,default_flag,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_trandur,pl_tsystemref,pl_refname
+"TOI-4336 A","TOI-4336 A c",1,7.58726600000,0.00001200000,-0.00001200000,2459333.29310000,0.00150000,-0.00150000,1.7400000,"JD","<a refstr=PARC_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026A&A...708A..81P/abstract target=ref>Parc et al. 2026</a>"
+"TOI-4336 A","TOI-4336 A c",0,7.58727000000,0.00001500000,-0.00001300000,2459333.29293000,0.00200000,-0.00200000,1.7660000,"BJD-TDB","<a refstr=TIMMERMANS_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag710T/abstract target=ref>Timmermans et al. 2026</a>"
+"TOI-237","TOI-237 c",1,1.74486147000,0.00000130000,-0.00000100000,2459540.35059000,0.00023000,-0.00024000,0.8270000,"BJD-TDB","<a refstr=TIMMERMANS_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026MNRAS.549ag710T/abstract target=ref>Timmermans et al. 2026</a>"

@@ -1,0 +1,42 @@
+[
+  {
+    "data_kind": "observational",
+    "mission": "TESS",
+    "author": "SPOC",
+    "product": "tess2023237165326-s0069-0000000305048087-0264-s_lc.fits",
+    "source_url": "https://archive.stsci.edu/missions/tess/tid/s0069/0000/0003/0504/8087/tess2023237165326-s0069-0000000305048087-0264-s_lc.fits",
+    "retrieved_url": "https://archive.stsci.edu/missions/tess/tid/s0069/0000/0003/0504/8087/tess2023237165326-s0069-0000000305048087-0264-s_lc.fits",
+    "retrieved_at_utc": "2026-12-06T06:47:21.579803+00:00",
+    "sha256": "639e9d4fea0c722b85345385802e691744cda033c5f5b4c4e9d6c59d5fd11a91",
+    "size_bytes": 1886400,
+    "fits_headers": {
+      "TELESCOP": "TESS",
+      "ORIGIN": "NASA/Ames",
+      "PROCVER": "spoc-5.0.100-20230922",
+      "DATA_REL": 96,
+      "TICID": 305048087,
+      "SECTOR": 69,
+      "CAMERA": 1,
+      "CCD": 1,
+      "OBJECT": "TIC 305048087",
+      "RA_OBJ": 353.242791548842,
+      "DEC_OBJ": -29.4150524465489,
+      "DATE-OBS": "2023-08-25T20:36:00.313",
+      "DATE-END": "2023-09-20T15:25:45.608",
+      "TIMESYS": "TDB",
+      "TIMEREF": "SOLARSYSTEM",
+      "BJDREFI": 2457000,
+      "BJDREFF": 0.0,
+      "TIMEDEL": 0.001388888888888889,
+      "TIMEUNIT": "d",
+      "TSTART": 3182.359137698565,
+      "TSTOP": 3208.143689727732,
+      "FRAMETIM": 2.0,
+      "NUM_FRM": 60,
+      "EXPOSURE": 20.421365390434,
+      "CROWDSAP": 0.98957539,
+      "FLFRCSAP": 0.64630383,
+      "nominal_cadence_seconds": 120.0
+    }
+  }
+]
