@@ -1,0 +1,4 @@
+{
+  "url": "https://irsa.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2Cra%2Cdec%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaia_dr3_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C55.459996445454%2C-62.7670776592764%2C0.10%29%29+AND+phot_g_mean_mag+IS+NOT+NULL+ORDER+BY+phot_g_mean_mag%2Csource_id",
+  "sha256": "3028974e7abbe3fe0136da567dfbbe8588e94817e58601eb734206ac9c51e86d"
+}

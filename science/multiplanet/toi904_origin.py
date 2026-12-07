@@ -36,7 +36,7 @@ def inputs():
     return target, spec
 
 
-def acquisition(spec, *, cache=CACHE, receipt_file=RECEIPT):
+def acquisition(spec, *, cache=CACHE, receipt_file=RECEIPT, gaia_file=GAIA):
     url = product_url(spec["tic"], spec["sector"], spec["product"]).replace("_lc.fits", "_tp.fits")
     url = url.replace("https://archive.stsci.edu/missions/tess/", "https://stpubdata.s3.amazonaws.com/tess/public/")
     path = cache / url.split("/")[-1]
@@ -47,7 +47,7 @@ def acquisition(spec, *, cache=CACHE, receipt_file=RECEIPT):
             if (hdus[0].header["TICID"], hdus[0].header["SECTOR"]) != (spec["tic"], spec["sector"]):
                 raise ValueError("Unexpected target pixel identity")
         write_bytes(path, body)
-    write_json(receipt_file, dict(product=path.name, sha256=digest(path), url=url, gaia_sha256=digest(GAIA)))
+    write_json(receipt_file, dict(product=path.name, sha256=digest(path), url=url, gaia_sha256=digest(gaia_file)))
 
 
 def photometry(target, spec):
@@ -82,9 +82,9 @@ def photometry(target, spec):
     return observation, common
 
 
-def gaia_sources(wcs, year, shape):
+def gaia_sources(wcs, year, shape, gaia_file=GAIA):
     sources = []
-    with GAIA.open() as stream:
+    with gaia_file.open() as stream:
         for row in csv.DictReader(stream):
             ra, dec = float(row["ra"]), float(row["dec"])
             if row["pmra"] and row["pmdec"]:
@@ -96,10 +96,10 @@ def gaia_sources(wcs, year, shape):
     return sources
 
 
-def cube(spec, observation, common, *, cache=CACHE, receipt_file=RECEIPT):
+def cube(spec, observation, common, *, cache=CACHE, receipt_file=RECEIPT, gaia_file=GAIA):
     receipt = read(receipt_file)
     path = cache / receipt["product"]
-    if digest(path) != receipt["sha256"] or digest(GAIA) != receipt["gaia_sha256"]:
+    if digest(path) != receipt["sha256"] or digest(gaia_file) != receipt["gaia_sha256"]:
         raise ValueError("Pixel or Gaia digest differs")
     cadences = observation.cadence[np.isin(observation.time, common)]
     with fits.open(path, memmap=True) as hdus:
@@ -119,7 +119,8 @@ def cube(spec, observation, common, *, cache=CACHE, receipt_file=RECEIPT):
         aper = (aperture_hdu.data & 2) != 0
         wcs = WCS(aperture_hdu.header).celestial
         target_xy = [float(v) for v in wcs.world_to_pixel_values(h["RA_OBJ"], h["DEC_OBJ"])]
-    sources = gaia_sources(wcs, Time(2457000 + np.median(times), format="jd", scale="tdb").jyear, aper.shape)
+    sources = gaia_sources(wcs, Time(2457000 + np.median(times), format="jd", scale="tdb").jyear,
+                           aper.shape, gaia_file)
     nearest = min(sources, key=lambda s: np.linalg.norm(np.subtract(s["xy"], target_xy)))
     if np.linalg.norm(np.subtract(nearest["xy"], target_xy)) > .25:
         raise ValueError("No Gaia counterpart within five arcseconds")
@@ -132,11 +133,11 @@ def pixel_rank(values):
     return result
 
 
-def difference(t, flux, clock, aperture, region, sources, minimum):
+def difference(t, flux, clock, aperture, region, sources, minimum, *, offsets=OFFSETS):
     model = dict(coefficients=[clock["epoch_btjd"], clock["period_days"], 0., 0.], frequency=0.)
     width = clock["duration_hours"] / 24
     rows = []
-    for index, shift in enumerate(OFFSETS):
+    for index, shift in enumerate(offsets):
         events = event_images(t, flux, model, width, shift)
         if len(events):
             events = events[np.isfinite(events[:, aperture]).all(axis=1)]
