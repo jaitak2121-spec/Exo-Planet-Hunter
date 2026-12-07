@@ -70,7 +70,8 @@ def download(*, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=origin.CACHE
     write_json(calibrations, record)
 
 
-def templates(sources, *, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=origin.CACHE, pixel_receipt=origin.RECEIPT):
+def templates(sources, *, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=origin.CACHE,
+              pixel_receipt=origin.RECEIPT, source_ids=SOURCES):
     record = read(calibrations)
     info = detector(pixel_cache=pixel_cache, pixel_receipt=pixel_receipt)
     if info != record["detector"]:
@@ -96,7 +97,7 @@ def templates(sources, *, cache=CACHE, calibrations=CALIBRATIONS, pixel_cache=or
         blend += fx * fy * data
     yy, xx = np.indices(info["shape"])
     positions = {label: next(src["xy"] for src in sources if src["source_id"] == source_id)
-                 for label, source_id in SOURCES.items()}
+                 for label, source_id in source_ids.items()}
     responses = []
     for sx, sy in positions.values():
         sampled = map_coordinates(blend, [58 + 9 * (yy - sy), 58 + 9 * (xx - sx)],
@@ -113,11 +114,12 @@ def tail(values):
     return rank
 
 
-def fit(t, flux, clock, aperture, region, responses, prior, minimum):
+def fit(t, flux, clock, aperture, region, responses, prior, minimum, *, offsets=origin.OFFSETS,
+        leave_one_event_out=False):
     model = dict(coefficients=[clock["epoch_btjd"], clock["period_days"], 0., 0.], frequency=0.)
     width = clock["duration_hours"] / 24
     stacks, phases, on_events, counts = [], [], None, []
-    for index, phase in enumerate(origin.OFFSETS):
+    for index, phase in enumerate(offsets):
         events = origin.event_images(t, flux, model, width, phase)
         if len(events):
             events = events[np.isfinite(events[:, aperture]).all(axis=1)]
@@ -160,7 +162,7 @@ def fit(t, flux, clock, aperture, region, responses, prior, minimum):
 
     amps, scores, backgrounds = evaluate(stack)
     differences = scores[:, 0] - scores[:, 1]
-    records = dict.fromkeys(range(64))
+    records = dict.fromkeys(range(len(offsets)))
     for j, i in enumerate(phases):
         fits_by_source = {name: dict(amplitude_e_per_s=float(amps[j, k]), improvement=float(scores[j, k]),
                                      background_e_per_s=float(backgrounds[j, k]))
@@ -180,15 +182,20 @@ def fit(t, flux, clock, aperture, region, responses, prior, minimum):
     selection = None
     if best_rank["tail_fraction"] <= .05 and delta_rank["tail_fraction"] <= .05 and lower * upper > 0:
         selection = "target" if lower > 0 else "neighbor"
-    return dict(status="inconclusive" if selection is None else "spatially consistent under tested models",
+    result = dict(status="inconclusive" if selection is None else "spatially consistent under tested models",
                 preferred_source=selection, events=len(images), pixels=int(use.sum()),
                 pixel_mask=use.tolist(), template_correlation=float(correlation),
-                on=records[0], phase_controls=[dict(index=i, phase=i / 64, events=counts[i], outcome=records[i])
-                                               for i in range(64)],
+                on=records[0], phase_controls=[dict(index=i, phase=phase, events=counts[i], outcome=records[i])
+                                               for i, phase in enumerate(offsets)],
                 best_score_rank=best_rank, absolute_delta_rank=delta_rank, fixed_source_ranks=fixed,
                 bootstrap_delta_95=[float(lower), float(upper)],
                 bootstrap_target_fraction=float(np.mean(boot_delta > 0)),
                 bootstrap_tie_fraction=float(np.mean(boot_delta == 0)))
+    if leave_one_event_out:
+        omitted = np.array([np.median(np.delete(images, i, axis=0), axis=0) for i in range(len(images))])
+        _, omission_scores, _ = evaluate(omitted)
+        result["leave_one_event_out_delta"] = (omission_scores[:, 0] - omission_scores[:, 1]).tolist()
+    return result
 
 
 def run():
