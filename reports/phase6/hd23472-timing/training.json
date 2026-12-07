@@ -1,0 +1,177 @@
+{
+  "sources": {
+    "experiments/phase6/hd23472-timing/PROTOCOL.md": "9b083608958786b5fe9c727cf46218e69521261652e056e1eee2d06445cd95b7",
+    "configs/phase3.toml": "43eac6bb8c646ff92b995fcfcbcb3fb08c0ca0d1532b5a32b22130514157f43e",
+    "experiments/phase6/residual-search-expanded/manifest.json": "ba3f7fd23ebec2d908cc63235487483c96271cfdfa2ca093ec3f1ac8fcb8b1a1",
+    "reports/phase6/residual-search-expanded/forecasts.json": "f5f6f38da89c944c606e0299d2ce120f841c43735940c0f586eed604edb0dfda",
+    "reports/phase6/residual-search-weak/forecasts.json": "ad1c3413f51d5592d0ffe3516069207cb27aadef996d0d227c97ffdbbed3833b"
+  },
+  "grid_sha256": "7e03ad3689a3e893f09be8fea8e3b643a5a2894c0c377e071c38b1b9de591c6f",
+  "training": [
+    {
+      "sector": 1,
+      "sha256": "82d8da24bfab8036dea1f87e8a91a16a0645ec0951fb5920a2839e0717d6fd0f",
+      "retained": 16209,
+      "cadences": 18276,
+      "mask_flags": [],
+      "phase_noise_ppm": 64.4488303554893,
+      "original_depth_ppm": 186.62318906104147,
+      "usable_control_phases": 113,
+      "selected_measurement": {
+        "period_days": 6.562220007556288,
+        "epoch_btjd": 1328.6541110418373,
+        "cycles": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "depths_ppm": [
+          182.89872375443218,
+          80.75425487630295,
+          329.15946062694877,
+          351.613788425742
+        ],
+        "count": 4,
+        "median_ppm": 256.02909219069045,
+        "contrast": 3.1979878611157795,
+        "passes": true
+      }
+    },
+    {
+      "sector": 2,
+      "sha256": "4a747fa5b139eb5e500c6c5d43fd8a9502bf0d60b196980a34171c3c947a7d82",
+      "retained": 16051,
+      "cadences": 18297,
+      "mask_flags": [],
+      "phase_noise_ppm": 67.73748718286554,
+      "original_depth_ppm": 59.15232222708511,
+      "usable_control_phases": 112,
+      "selected_measurement": {
+        "period_days": 6.562220007556288,
+        "epoch_btjd": 1328.6541110418373,
+        "cycles": [
+          4,
+          5,
+          7,
+          8
+        ],
+        "depths_ppm": [
+          47.455648241157,
+          7.984698289664749,
+          114.0858278366741,
+          -137.3762104837084
+        ],
+        "count": 4,
+        "median_ppm": 27.720173265410875,
+        "contrast": 0.41585546505998733,
+        "passes": false
+      }
+    },
+    {
+      "sector": 3,
+      "sha256": "6d9bcdeace6733f45341b64c7f3eead6adf68b2c291edfaabb57a938d940f975",
+      "retained": 11485,
+      "cadences": 12901,
+      "mask_flags": [],
+      "phase_noise_ppm": 69.31006615990971,
+      "original_depth_ppm": null,
+      "usable_control_phases": 53,
+      "selected_measurement": {
+        "period_days": 6.562220007556288,
+        "epoch_btjd": 1328.6541110418373,
+        "cycles": [
+          9,
+          10,
+          11
+        ],
+        "depths_ppm": [
+          -63.30642803686892,
+          48.3920508276281,
+          45.235922446318355
+        ],
+        "count": 3,
+        "median_ppm": 45.235922446318355,
+        "contrast": 0.9829877135012389,
+        "passes": false
+      }
+    }
+  ],
+  "anchor_cycles": [
+    1,
+    10
+  ],
+  "original": {
+    "period_days": 6.5558542668155475,
+    "epoch_btjd": 1328.6813101159112,
+    "duration_hours": 1.75
+  },
+  "original_training": {
+    "shift_at_1_minutes": 0.0,
+    "shift_at_3_minutes": 0.0,
+    "period_days": 6.5558542668155475,
+    "epoch_btjd": 1328.6813101159112,
+    "duration_hours": 1.75,
+    "depth_1_ppm": 186.62318906104147,
+    "depth_2_ppm": 59.15232222708511,
+    "depth_3_ppm": null,
+    "standardized_mean": null
+  },
+  "selected": {
+    "shift_at_1_minutes": -30.0,
+    "shift_at_3_minutes": 52.5,
+    "period_days": 6.562220007556288,
+    "epoch_btjd": 1328.6541110418373,
+    "duration_hours": 1.75,
+    "depth_1_ppm": 256.02909219069045,
+    "depth_2_ppm": 27.720173265410875,
+    "depth_3_ppm": 45.235922446318355,
+    "standardized_mean": 1.6781615004503134
+  },
+  "leave_one_sector_out": {
+    "1": {
+      "shift_at_1_minutes": -32.5,
+      "shift_at_3_minutes": 52.5,
+      "period_days": 6.562412908790856,
+      "epoch_btjd": 1328.6521820294915,
+      "duration_hours": 1.75,
+      "depth_1_ppm": 200.1727469763126,
+      "depth_2_ppm": 50.047584287948865,
+      "depth_3_ppm": 35.738226956461006,
+      "standardized_mean": 0.6272372113208261
+    },
+    "2": {
+      "shift_at_1_minutes": -30.0,
+      "shift_at_3_minutes": 52.5,
+      "period_days": 6.562220007556288,
+      "epoch_btjd": 1328.6541110418373,
+      "duration_hours": 1.75,
+      "depth_1_ppm": 256.02909219069045,
+      "depth_2_ppm": 27.720173265410875,
+      "depth_3_ppm": 45.235922446318355,
+      "standardized_mean": 2.31262753570548
+    },
+    "3": {
+      "shift_at_1_minutes": -15.0,
+      "shift_at_3_minutes": -52.5,
+      "period_days": 6.552960748297029,
+      "epoch_btjd": 1328.673786967763,
+      "duration_hours": 1.75,
+      "depth_1_ppm": 311.23244065311974,
+      "depth_2_ppm": 106.41675736039468,
+      "depth_3_ppm": null,
+      "standardized_mean": 3.2000787237093844
+    }
+  },
+  "evaluation_sectors": [
+    30,
+    31,
+    34,
+    64,
+    68,
+    69,
+    95,
+    96,
+    97
+  ]
+}
