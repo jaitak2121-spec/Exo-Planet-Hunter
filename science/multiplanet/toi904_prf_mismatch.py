@@ -26,19 +26,19 @@ SCENARIOS = (
 DOSES = ("measured_prf", "measured_aperture")
 
 
-def perturb(prior, nominal):
+def perturb(prior, nominal, *, calibrations=inj.prf.CALIBRATIONS, cache=inj.prf.CACHE, names=inj.NAMES):
     """Use the archived detector interpolation before shifting the oversampled PRF."""
-    records = read(inj.prf.CALIBRATIONS)["calibrations"]
+    records = read(calibrations)["calibrations"]
     weights = {row["file"]: row["weight"] for row in prior["interpolation"]}
     if set(weights) != {row["file"] for row in records} or not np.isclose(sum(weights.values()), 1.):
         raise ValueError("Archived interpolation weights are invalid")
     blend = np.zeros((117, 117))
     for row in records:
-        path = inj.prf.CACHE / row["file"]
+        path = cache / row["file"]
         if digest(path) != row["sha256"]:
             raise ValueError("Calibrated response changed")
         blend += weights[row["file"]] * fits.getdata(path)
-    positions = np.array([prior["positions"][source] for source in inj.NAMES])
+    positions = np.array([prior["positions"][source] for source in names])
     along = positions[1] - positions[0]
     along /= np.linalg.norm(along)
     across = np.array([-along[1], along[0]])
