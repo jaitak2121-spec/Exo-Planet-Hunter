@@ -21,12 +21,12 @@ KNOWN_DEPTH = 7.236831901097609
 NAMES = tuple(prf.SOURCES)
 
 
-def sample_windows(t, flux, clock, aperture):
+def sample_windows(t, flux, clock, aperture, *, offsets=origin.OFFSETS, minimum=3):
     """Keep the exact calibrated pixel samples for each usable event's three windows."""
     p, e, width = (clock[k] for k in ("period_days", "epoch_btjd", "duration_hours"))
     model = dict(coefficients=[e, p, 0., 0.], frequency=0.)
     samples = []
-    for phase in origin.OFFSETS:
+    for phase in offsets:
         events = []
         windows = list(event_windows(t, model, width / 24, phase))
         transit = np.zeros(len(t), dtype=bool)
@@ -41,7 +41,7 @@ def sample_windows(t, flux, clock, aperture):
             core_med, before, after = [np.nanmedian(a, axis=0) for a in exposures]
             if all(np.isfinite(a[aperture]).all() for a in (core_med, before, after)):
                 events.append((exposures[0], (before + after) / 2))
-        if len(events) < 3:
+        if len(events) < minimum:
             raise ValueError(f"Insufficient windows at frozen control offset {phase}")
         samples.append(events)
     return samples
@@ -71,9 +71,10 @@ def classify(events, other, templates, weights, bootstrap_indices):
     lo, hi = map(float, np.percentile(delta_boot, [2.5, 97.5]))
     rank_best = int(1 + np.count_nonzero(controls.max(axis=1) >= max(on)))
     rank_delta = int(1 + np.count_nonzero(abs(controls[:, 0] - controls[:, 1]) >= abs(delta)))
+    phase_count = len(controls) + 1
     winner = "target" if delta > 0 else "neighbor" if delta < 0 else "tie"
     supported = "none"
-    if rank_best <= 3 and rank_delta <= 3 and lo * hi > 0:
+    if rank_best / phase_count <= .05 and rank_delta / phase_count <= .05 and lo * hi > 0:
         supported = "target" if lo > 0 else "neighbor"
     return dict(target_score=float(on[0]), neighbor_score=float(on[1]), delta=delta,
                 best_rank=rank_best, abs_delta_rank=rank_delta, lower_95=lo, upper_95=hi,

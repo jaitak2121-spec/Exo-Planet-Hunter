@@ -1,0 +1,201 @@
+{
+  "source_sha256": {
+    "experiments/phase6/hd23472-sector69-prf-injection/PROTOCOL.md": "61c32ab585c754c061e25906aefb3d46d435883b9364b2813efb43b63987fa65",
+    "reports/phase6/hd23472-sector69-prf/results.json": "4eb6a3f1a1552081261704ed08f8d6b370df10bacc5f22160c78a1c9019d1d7d",
+    "reports/phase6/hd23472-sector69-origin/pixels.json": "56dea4ee1efe70ef888db3f71a18599968d16dacb42c710679bb07ef681b5380",
+    "reports/phase6/hd23472-sector69-origin/photometry.json": "8d6560538538eebd050c27672f33c893137073ebaf5dac7cdc1cd6ee966d781a",
+    "reports/phase6/hd23472-sector69-origin/pixel-receipt.json": "2979c88a28b09236f18edc766662c0c21a656c5ad35061eb6eb046066016eee2",
+    "experiments/phase6/hd23472-sector69-prf/calibrations.json": "33c6ed5569db799ff62413d0df798ff67a224d2ad7e5a7c2463492f4579fa395"
+  },
+  "source_ids": {
+    "target": "4674216245427964416",
+    "neighbor": "4674216245427964672"
+  },
+  "fit_pixels": 51,
+  "aperture_depth_ppm": 72.7326503403014,
+  "continuum_e_per_s": 48771.48490142822,
+  "aperture_loss_e_per_s": 3.5472793579128683,
+  "source_aperture_throughputs": {
+    "target": 0.9512960686788442,
+    "neighbor": 0.9426557677577877
+  },
+  "source_cutout_losses_e_per_s": {
+    "target": 3.7288910095458654,
+    "neighbor": 3.7630697007779093
+  },
+  "phase_count": 128,
+  "usable_phases": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    92,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    116,
+    117,
+    118,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "bootstrap_draws": 500,
+  "shifted": [
+    {
+      "injected_source": "none",
+      "trials": 67,
+      "nominal": {
+        "target": 19,
+        "neighbor": 26,
+        "tie": 22
+      },
+      "supported": {
+        "target": 0,
+        "neighbor": 0,
+        "none": 67
+      },
+      "direction_disagreements": 0
+    },
+    {
+      "injected_source": "target",
+      "trials": 67,
+      "nominal": {
+        "target": 26,
+        "neighbor": 27,
+        "tie": 14
+      },
+      "supported": {
+        "target": 0,
+        "neighbor": 0,
+        "none": 67
+      },
+      "direction_disagreements": 0
+    },
+    {
+      "injected_source": "neighbor",
+      "trials": 67,
+      "nominal": {
+        "target": 20,
+        "neighbor": 38,
+        "tie": 9
+      },
+      "supported": {
+        "target": 0,
+        "neighbor": 1,
+        "none": 66
+      },
+      "direction_disagreements": 0
+    }
+  ],
+  "frozen_phase_overlays": [
+    {
+      "phase_index": 0,
+      "phase_fraction": 0.0,
+      "events": 4,
+      "core_cadences": 211,
+      "injected_source": "none",
+      "cutout_loss_e_per_s": 0.0,
+      "aperture_loss_e_per_s": 0.0,
+      "target_score": 0.5062873911760174,
+      "neighbor_score": 0.5579630634530579,
+      "delta": -0.05167567227704051,
+      "best_rank": 20,
+      "abs_delta_rank": 39,
+      "lower_95": -1.803620386821667,
+      "upper_95": 0.6660761282993901,
+      "winner": "neighbor",
+      "supported": "none"
+    },
+    {
+      "phase_index": 0,
+      "phase_fraction": 0.0,
+      "events": 4,
+      "core_cadences": 211,
+      "injected_source": "target",
+      "cutout_loss_e_per_s": 3.7288910095458654,
+      "aperture_loss_e_per_s": 3.5472793579128683,
+      "target_score": 1.334651437820674,
+      "neighbor_score": 1.2474365787716972,
+      "delta": 0.08721485904897675,
+      "best_rank": 10,
+      "abs_delta_rank": 38,
+      "lower_95": -2.912213211014065,
+      "upper_95": 1.350232714567812,
+      "winner": "target",
+      "supported": "none"
+    },
+    {
+      "phase_index": 0,
+      "phase_fraction": 0.0,
+      "events": 4,
+      "core_cadences": 211,
+      "injected_source": "neighbor",
+      "cutout_loss_e_per_s": 3.7630697007779093,
+      "aperture_loss_e_per_s": 3.5472793579128683,
+      "target_score": 1.4216470525378155,
+      "neighbor_score": 1.7521746309970188,
+      "delta": -0.3305275784592032,
+      "best_rank": 9,
+      "abs_delta_rank": 19,
+      "lower_95": -3.6511519566680617,
+      "upper_95": 1.3459652670913789,
+      "winner": "neighbor",
+      "supported": "none"
+    }
+  ]
+}
