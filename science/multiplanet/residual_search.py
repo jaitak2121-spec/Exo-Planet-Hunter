@@ -113,10 +113,10 @@ def inventory():
                               catalogue_sha256=digest(catalogue), prior_cache_tics=sorted(prior), excluded_names=sorted(prior_names), hosts=roster))
 
 
-def prepared(host, specs, expected=None):
+def prepared(host, specs, expected=None, *, cache=CACHE):
     curves, coverage = [], []
     for i, spec in enumerate(specs):
-        obs, receipt = fetch(spec, CACHE, offline=True)
+        obs, receipt = fetch(spec, cache, offline=True)
         if expected and receipt["sha256"] != expected[i]["sha256"]:
             raise ValueError("Discovery FITS changed")
         curve, _ = preprocess(obs, CONF, "reflect")
