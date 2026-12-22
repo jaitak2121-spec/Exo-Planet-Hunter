@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "configuration.toml": "55ab64c5b08525025832b2cb3cfb6f460fd4bde25b495c438f0a27ee36d60c25",
+    "observation.json": "b73cf5a582b58a80d7d509ba5f2f136dc598110993add09f7f2a37db92c47185",
+    "tap-provenance.json": "e5f4c0857fce6a0a78e6294412168fb985af566dd8b30776559db73cab28e09a",
+    "tap-ps-schema.csv": "980059cd62f5be143ecc865948526b360ab4be152c462efc9de798d4128004f6",
+    "tap-reference.csv": "997d30105f6706afc991361285ebd7486a7134109977f5aa3da890854282508a",
+    "blind-search.json": "283c0aabdc31b86c7e70ec2b41e04d029524a4efcd00010bb0b59438ff99dc72",
+    "catalogue-comparison.json": "85012227f3f51f5abbcadfbf8abae32880cc45af38e6118add51d107e5bdcd51"
+  }
+}

@@ -1,6 +1,7 @@
 """MAST SPOC target light curves and original FITS photometry."""
 
 from dataclasses import dataclass
+from hashlib import sha256
 from io import BytesIO
 import json
 import re
@@ -76,19 +77,24 @@ def read_fits(source, spec):
         )
 
 
-def fetch(spec, cache, *, offline=False):
+def fetch(spec, cache, *, offline=False, expected_sha256=None):
     product = spec["product"]
     url = product_url(spec["tic"], spec["sector"], product)
     path = cache / product
     sidecar = cache / f"{product}.json"
     if path.exists() and sidecar.exists():
         meta = json.loads(sidecar.read_text())
-        if meta["source_url"] != url or meta["sha256"] != digest(path):
+        actual = digest(path)
+        if meta["source_url"] != url or meta["sha256"] != actual:
             raise ValueError(f"Cache identity or checksum mismatch for {path}")
+        if expected_sha256 is not None and actual != expected_sha256:
+            raise ValueError(f"Archived FITS checksum mismatch for {product}")
         return read_fits(path, spec), meta
     if offline:
         raise FileNotFoundError(f"No verified FITS and provenance in {cache}")
     content, retrieved_url = get_public(url, limit=32 * 1024**2)
+    if expected_sha256 is not None and sha256(content).hexdigest() != expected_sha256:
+        raise ValueError(f"Archived FITS checksum mismatch for {product}")
     observation = read_fits(BytesIO(content), spec)
     write_bytes(path, content)
     meta = {
