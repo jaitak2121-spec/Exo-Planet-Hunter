@@ -1,6 +1,26 @@
 # Quickstart
 
-Run these commands from the project root with Python and uv available.
+## Reproduce WASP-18 b from a clean checkout
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), clone this repository, and run these commands from its root. Select a checkout containing this quickstart.
+
+```sh
+uv sync --locked --python 3.13
+uv run --locked python -m science.reproduce_wasp18 --out reports/runs/wasp18-replay
+```
+
+The first run downloads the exact 2 MB sector 2 TESS light curve from MAST into `data/raw`. It verifies the archived SHA-256 before caching a new download and checks the local receipt on cache reuse. The search uses the archived configuration and NASA reference snapshot. It writes plots, measurements, and `reproduction-check.json` into the new output folder. A nonzero exit signals a missing or changed input or a failed numerical check.
+
+After the first run, use a different output folder to repeat the check without archive requests. Dependency installation is a separate step.
+
+```sh
+uv run --offline --no-sync python -m science.reproduce_wasp18 --offline \
+  --out reports/runs/wasp18-replay-offline
+```
+
+Expect a period of 0.94151541 days, an epoch of 1354.45681976 BTJD, a fitted box depth of 1.03259%, and 28 measurable events out of 29 predicted windows. The check uses absolute tolerances of 0.00000001 days for period, 0.0000001 days for epoch, 0.0000001 hours for duration, and 0.1 ppm for depth. Event counts and in-transit cadence counts must match exactly. These are numerical replay tolerances. The catalogue check applies the original scientific recovery criteria separately. [Reference result](reports/wasp18-sector02/REPORT.md) · [Data sources and reuse](docs/DATA_SOURCES.md)
+
+## Explore or run a live analysis
 
 ```sh
 uv sync --locked --python 3.13
@@ -25,7 +45,7 @@ uv run --locked pytest
 uv run --locked pytest -m network
 ```
 
-The second command requires MAST and NASA connectivity and downloads a new copy to pytest's temporary cache.
+The second command runs the separate public-archive integration suite. It checks a live MAST-to-NASA analysis and the pinned download followed by an offline replay, each using a temporary cache.
 
 ## Phase 3 benchmark replay
 
