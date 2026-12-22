@@ -18,4 +18,4 @@ The audit baseline is public commit `51bf345`. It documented a working archival 
 | 3 | One executable teaching example, researcher-facing output documentation and a citizen-science vetting walkthrough | Reproduce an example and explain the outcome using the documented units and coverage, including one inconclusive repeat. |
 | 4 | Release checklist, contributor intake and an independently run replay | Record outside verification only after someone supplies a commit, environment and measured comparison. Community outreach and publishing require project-owner approval. |
 
-The approved Week 1 changes are on a dedicated local development branch. Earlier results, null experiments, and the separate GSoC workspace remain preserved.
+The final clean checkout passed 44 offline tests. Its replay of the frozen two-host search and later-sector evaluation matched the published files byte for byte. All 174 entries across 53 archived replay checksum manifests matched, including the unsuccessful experiments. The approved changes are on a dedicated local development branch in the ExoHunter workspace. The GSoC workspace remains separate.
