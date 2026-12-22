@@ -19,7 +19,7 @@ Tested on an Apple M2 with 16 GB RAM and Python 3.13.7. The lockfile resolves de
 
 ```sh
 uv sync --locked --python 3.13
-uv run --locked python -m science analyze --out reports/runs/wasp18-live
+uv run --locked python -m science.reproduce_wasp18 --out reports/runs/wasp18-replay
 uv run --locked pytest
 ```
 

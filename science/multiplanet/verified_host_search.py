@@ -23,6 +23,8 @@ INVENTORY = Path("reports/phase6/discovery-strategy/verified-spoc-deliveries.jso
 MANIFEST = BASE / "manifest.json"
 FORECASTS = OUT / "forecasts.json"
 RECEIPTS = OUT / "reserved-receipts.json"
+PRIOR_ML_TICS = BASE / "prior-ml-tics.json"
+PHASE3_RECEIPTS = Path("reports/phase3/acquisition.json")
 SOURCES = (BASE / "PROTOCOL.md", INVENTORY, BASE / "catalogue.csv", CONFIG)
 PHASES = 256
 
@@ -34,8 +36,13 @@ def hashes():
 def prior_tics():
     prior = {int(match[1]) for path in Path("data").rglob("*.fits") if CACHE not in path.parents
              and (match := re.search(r"-s\d{4}-(\d{16})-", path.name))}
-    for path in ("cosmothon_ml/dataset/manifest.json", "cosmothon_ml/spoc_followup/manifest.json",
-                 "experiments/phase6/search.json", "experiments/phase6/fresh/manifest.json",
+    for source in read(PRIOR_ML_TICS)["sources"]:
+        tics = source["tics"]
+        if len(tics) != source["count"] or sorted(set(tics)) != tics:
+            raise ValueError("Invalid frozen ML target inventory")
+        prior.update(tics)
+    prior.update(int(row["tic"]) for row in read(PHASE3_RECEIPTS) if row.get("sha256"))
+    for path in ("experiments/phase6/search.json", "experiments/phase6/fresh/manifest.json",
                  "experiments/phase6/discovery-controls/manifest.json"):
         doc = read(Path(path))
         rows = doc.get("hosts", doc.get("rows")) if isinstance(doc, dict) else doc
@@ -99,7 +106,9 @@ def screen():
             row["status"] = "selected"
         else:
             row["status"] = "discovery crowding screen failed"
-    write_json(MANIFEST, dict(sources=hashes(), catalogue_url=url, hosts=result))
+    history = {str(path): digest(path) for path in (PRIOR_ML_TICS, PHASE3_RECEIPTS)}
+    write_json(MANIFEST, dict(sources={**hashes(), **history},
+                              catalogue_url=url, hosts=result))
     for row in result:
         print(row["host"], row["status"], flush=True)
 
@@ -144,7 +153,11 @@ def main(stage):
         screen()
         return
     plan = read(MANIFEST)
-    if plan["sources"] != hashes():
+    expected = hashes()
+    for path in (PRIOR_ML_TICS, PHASE3_RECEIPTS):
+        if str(path) in plan["sources"]:
+            expected[str(path)] = digest(path)
+    if plan["sources"] != expected:
         raise ValueError("Frozen selection sources changed")
     hosts = [row for row in plan["hosts"] if row["status"] == "selected"]
     if stage == "search":
